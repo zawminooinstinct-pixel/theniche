@@ -161,7 +161,7 @@ export default function HomePage() {
             <span className="portrait-note">Zaw Min Oo<br /><small>Designer / Developer</small></span>
           </div>
           <div className="about-copy">
-            <p className="large-copy">I'm Zaw, a designer and developer based in Yangon. I work with founders, teams, and good people to make the internet a little more thoughtful.</p>
+            <p className="large-copy">I'm Zaw Min Oo, a designer and developer based in Yangon. I work with founders, teams, and good people to make the internet a little more thoughtful.</p>
             <p>There is no big agency behind TheNiche. Just me, a deep respect for the craft, and a belief that the best digital work sits somewhere between useful and beautiful.</p>
             <a className="text-link" href="/about">More about me <ArrowDownRight size={17} /></a>
             <div className="about-meta">
