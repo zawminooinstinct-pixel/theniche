@@ -1,7 +1,7 @@
-import nexusVisual from '@/assets/project-nexus.svg';
+import nexusVisual from '@/assets/project-nexus.jpg';
 import morrowVisual from '@/assets/project-morrow.svg';
-import pawVisual from '@/assets/project-paw.svg';
-import aureliaVisual from '@/assets/project-aurelia.svg';
+import pawVisual from '@/assets/project-paw.jpg';
+import aureliaVisual from '@/assets/project-aurelia.jpg';
 
 export type Project = {
   number: string;
