@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" fill="none">
+  <rect width="1200" height="800" fill="#f5f3ed"/>
+  <rect width="200" height="800" fill="#132a3a"/>
+  <text x="28" y="62" font-family="DM Sans,sans-serif" font-size="26" font-weight="700" fill="#ef6b3e">N</text>
+  <text x="52" y="62" font-family="DM Sans,sans-serif" font-size="15" font-weight="400" fill="#ffffff">Nexus</text>
+  <rect x="28" y="100" width="144" height="3" rx="1.5" fill="#ef6b3e"/>
+  <rect x="28" y="130" width="120" height="3" rx="1.5" fill="rgba(255,255,255,.4)"/>
+  <rect x="28" y="158" width="100" height="3" rx="1.5" fill="rgba(255,255,255,.25)"/>
+  <rect x="28" y="186" width="130" height="3" rx="1.5" fill="rgba(255,255,255,.25)"/>
+  <rect x="28" y="214" width="90" height="3" rx="1.5" fill="rgba(255,255,255,.25)"/>
+  <text x="250" y="80" font-family="DM Sans,sans-serif" font-size="14" font-weight="600" fill="#132a3a">Good morning, Zaw</text>
+  <text x="250" y="100" font-family="DM Mono,monospace" font-size="9" fill="#66747a">DASHBOARD / OVERVIEW</text>
+  <text x="1100" y="80" font-family="DM Mono,monospace" font-size="11" fill="#ef6b3e">•••</text>
+  <rect x="250" y="130" width="200" height="70" rx="4" fill="#dce8e6"/>
+  <rect x="470" y="130" width="200" height="70" rx="4" fill="#f6d6c9"/>
+  <rect x="690" y="130" width="200" height="70" rx="4" fill="#dce8e6"/>
+  <text x="268" y="160" font-family="DM Mono,monospace" font-size="8" fill="#66747a">ACTIVE USERS</text>
+  <text x="268" y="184" font-family="DM Sans,sans-serif" font-size="20" font-weight="700" fill="#132a3a">1,248</text>
+  <text x="488" y="160" font-family="DM Mono,monospace" font-size="8" fill="#66747a">REVENUE</text>
+  <text x="488" y="184" font-family="DM Sans,sans-serif" font-size="20" font-weight="700" fill="#132a3a">$8.2k</text>
+  <text x="708" y="160" font-family="DM Mono,monospace" font-size="8" fill="#66747a">GROWTH</text>
+  <text x="708" y="184" font-family="DM Sans,sans-serif" font-size="20" font-weight="700" fill="#ef6b3e">+24%</text>
+  <line x1="250" y1="240" x2="950" y2="240" stroke="#d3cfc5"/>
+  <text x="250" y="270" font-family="DM Mono,monospace" font-size="9" fill="#66747a">WEEKLY ACTIVITY</text>
+  <rect x="270" y="430" width="50" height="120" fill="#ef6b3e" opacity=".75"/>
+  <rect x="370" y="380" width="50" height="170" fill="#ef6b3e" opacity=".75"/>
+  <rect x="470" y="410" width="50" height="140" fill="#ef6b3e" opacity=".75"/>
+  <rect x="570" y="350" width="50" height="200" fill="#ef6b3e" opacity=".75"/>
+  <rect x="670" y="390" width="50" height="160" fill="#ef6b3e" opacity=".75"/>
+  <rect x="770" y="320" width="50" height="230" fill="#ef6b3e" opacity=".75"/>
+  <rect x="870" y="370" width="50" height="180" fill="#ef6b3e" opacity=".75"/>
+  <line x1="250" y1="550" x2="950" y2="550" stroke="#d3cfc5"/>
+  <text x="250" y="580" font-family="DM Mono,monospace" font-size="8" fill="#66747a">RECENT / VIEW ALL</text>
+  <rect x="250" y="600" width="700" height="2" fill="#d3cfc5"/>
+  <rect x="250" y="620" width="500" height="2" fill="#d3cfc5"/>
+  <rect x="250" y="640" width="650" height="2" fill="#d3cfc5"/>
+  <rect x="250" y="660" width="400" height="2" fill="#d3cfc5"/>
+</svg>

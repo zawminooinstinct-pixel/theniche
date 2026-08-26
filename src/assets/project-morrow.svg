@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" fill="none">
+  <rect width="1200" height="800" fill="#e8e3d6"/>
+  <text x="100" y="180" font-family="Playfair Display,serif" font-size="72" font-weight="600" fill="#132a3a" letter-spacing="-3">Make space</text>
+  <text x="100" y="260" font-family="Playfair Display,serif" font-size="72" font-weight="600" font-style="italic" fill="#ef6b3e" letter-spacing="-3">for what's next.</text>
+  <rect x="100" y="300" width="60" height="2" fill="#ef6b3e"/>
+  <text x="100" y="340" font-family="DM Sans,sans-serif" font-size="14" fill="#66747a">Coaching for people who are</text>
+  <text x="100" y="362" font-family="DM Sans,sans-serif" font-size="14" fill="#66747a">ready to move forward.</text>
+  <rect x="100" y="400" width="140" height="42" rx="3" fill="#132a3a"/>
+  <text x="170" y="426" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="12" font-weight="600" fill="#ffffff">Book a session</text>
+  <circle cx="950" cy="500" r="200" stroke="#132a3a" stroke-width="1" fill="none"/>
+  <circle cx="950" cy="500" r="160" stroke="#ef6b3e" stroke-width="1" fill="none"/>
+  <circle cx="950" cy="500" r="120" stroke="#132a3a" stroke-width="1" fill="none" opacity=".4"/>
+  <text x="100" y="720" font-family="DM Mono,monospace" font-size="10" fill="#66747a" letter-spacing="1.5">MORROW COACHING / 01</text>
+  <text x="1100" y="720" text-anchor="end" font-family="DM Mono,monospace" font-size="10" fill="#66747a" letter-spacing="1.5">EST. 2023</text>
+</svg>

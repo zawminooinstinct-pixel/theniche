@@ -1,0 +1,139 @@
+import nexusVisual from '@/assets/project-nexus.svg';
+import morrowVisual from '@/assets/project-morrow.svg';
+import pawVisual from '@/assets/project-paw.svg';
+import aureliaVisual from '@/assets/project-aurelia.svg';
+
+export type Project = {
+  number: string;
+  title: string;
+  category: string;
+  tech: string;
+  description: string;
+  longDescription: string;
+  status: string;
+  visual: string;
+  slug: string;
+  kind: 'dashboard' | 'coaching' | 'commerce' | 'yacht';
+};
+
+export const projects: Project[] = [
+  {
+    number: '01',
+    title: 'Nexus Platform',
+    category: 'Product / Platform',
+    tech: 'Webflow, Figma, React',
+    description: 'A clearer digital home for a platform built to make complex work feel simple.',
+    longDescription: 'Nexus is a platform product that helps teams manage complex, interconnected work without losing the thread. The goal was to make a tool that felt calm even when the work underneath was not. I led the interface design and front-end build, focusing on a clear information hierarchy, generous spacing, and a restrained visual language that let the data do the talking. The result is a dashboard experience that feels less like software and more like a quiet, well-organised desk.',
+    status: 'Live',
+    visual: nexusVisual,
+    slug: 'nexus-platform',
+    kind: 'dashboard',
+  },
+  {
+    number: '02',
+    title: 'Morrow Coaching',
+    category: 'Brand / Website',
+    tech: 'Webflow, CMS, Strategy',
+    description: 'A calm, considered online presence for a coach helping people move forward.',
+    longDescription: 'Morrow Coaching is the practice of a coach who helps people navigate meaningful transitions in their lives and work. The brand needed to feel grounded, warm, and quietly confident. I developed the visual identity and built the site on a flexible CMS so new articles and session offerings could be added without touching code. The layout leans on whitespace and a single accent colour, letting the writing breathe and the coaching feel personal rather than transactional.',
+    status: 'Live',
+    visual: morrowVisual,
+    slug: 'morrow-coaching',
+    kind: 'coaching',
+  },
+  {
+    number: '03',
+    title: 'Paw & Parcel',
+    category: 'E-commerce / Brand',
+    tech: 'Shopify, Art Direction',
+    description: 'A warm, playful shop experience for better things for very good pets. No longer online.',
+    longDescription: 'Paw & Parcel was a small e-commerce brand for thoughtfully made pet essentials. The shop needed to feel warm and playful without becoming cartoonish. I art-directed the product photography, designed the storefront, and built the Shopify theme. The result was a shopping experience that treated pets and their people with equal care. The project is no longer online, but it remains a piece of work I am proud of for its warmth and restraint.',
+    status: 'No longer online',
+    visual: pawVisual,
+    slug: 'paw-and-parcel',
+    kind: 'commerce',
+  },
+  {
+    number: '04',
+    title: 'Aurelia Yachts',
+    category: 'Redesign Concept',
+    tech: 'Figma, UX Direction',
+    description: 'A quieter, more confident digital direction for a world built around the water.',
+    longDescription: 'Aurelia Yachts is a redesign concept exploring how a luxury yacht brand could present itself online with more confidence and less clutter. The existing digital presence was loud and busy. This concept strips everything back to a quiet, editorial layout that lets the craft of the vessels speak first. It is an exploration of direction rather than a shipped product, but it captures a point of view I bring to every premium brand: clarity is the truest luxury.',
+    status: 'Redesign concept',
+    visual: aureliaVisual,
+    slug: 'aurelia-yachts',
+    kind: 'yacht',
+  },
+];
+
+export type Service = {
+  number: string;
+  title: string;
+  description: string;
+  points: string[];
+};
+
+export const services: Service[] = [
+  {
+    number: '01',
+    title: 'Web design',
+    description: 'Thoughtful interfaces that make the right things feel obvious.',
+    points: ['Interface design', 'Design systems', 'Prototyping', 'Art direction'],
+  },
+  {
+    number: '02',
+    title: 'Web development',
+    description: 'Fast, flexible websites built to last beyond the launch.',
+    points: ['React & Webflow builds', 'CMS integration', 'Performance optimisation', 'Accessibility'],
+  },
+  {
+    number: '03',
+    title: 'Brand direction',
+    description: 'A visual point of view that makes your work feel like yours.',
+    points: ['Visual identity', 'Typography & colour', 'Brand guidelines', 'Asset design'],
+  },
+  {
+    number: '04',
+    title: 'Digital strategy',
+    description: 'A clear path from where you are to where you want to be.',
+    points: ['Discovery & research', 'Information architecture', 'Content strategy', 'Roadmapping'],
+  },
+];
+
+export type ProcessStage = {
+  number: string;
+  title: string;
+  description: string;
+};
+
+export const processStages: ProcessStage[] = [
+  { number: '01', title: 'Listen', description: 'We start with what you know, what you need, and what you want to change.' },
+  { number: '02', title: 'Shape', description: 'Together, we find the idea, voice, and direction that feels most like you.' },
+  { number: '03', title: 'Make', description: 'I turn that direction into a considered, responsive digital experience.' },
+  { number: '04', title: 'Refine', description: 'We look closely, make it better, and make sure it works in the real world.' },
+  { number: '05', title: 'Launch', description: 'You go live with something useful, ownable, and ready for what comes next.' },
+];
+
+export type Principle = {
+  number: string;
+  title: string;
+  description: string;
+};
+
+export const principles: Principle[] = [
+  { number: '01', title: 'Clarity is generous.', description: 'Good design makes room for people. It helps them understand, decide, and move with confidence.' },
+  { number: '02', title: 'Details do the talking.', description: 'The small decisions are often the ones people remember. Nothing is too minor to care about.' },
+  { number: '03', title: 'Build for the long run.', description: 'A website should be a useful tool, not a finished monument. Make it flexible. Make it yours.' },
+];
+
+export const navItems: [string, string][] = [
+  ['Work', 'work'],
+  ['Services', 'services'],
+  ['Process', 'process'],
+  ['About', 'about'],
+  ['Contact', 'contact'],
+];
+
+export const contactEmail = 'zaw@theniche.dev';
+export const whatsappUrl = 'https://wa.me/959000000000';

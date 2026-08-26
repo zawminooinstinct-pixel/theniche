@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" fill="none">
+  <rect width="1200" height="800" fill="#d5e1df"/>
+  <text x="100" y="200" font-family="Playfair Display,serif" font-size="80" font-weight="600" fill="#132a3a" letter-spacing="-3.5">Go</text>
+  <text x="100" y="290" font-family="Playfair Display,serif" font-size="80" font-weight="600" font-style="italic" fill="#ef6b3e" letter-spacing="-3.5">further.</text>
+  <rect x="100" y="325" width="60" height="2" fill="#ef6b3e"/>
+  <text x="100" y="365" font-family="DM Sans,sans-serif" font-size="14" fill="#66747a">A quieter, more confident</text>
+  <text x="100" y="387" font-family="DM Sans,sans-serif" font-size="14" fill="#66747a">direction on the water.</text>
+  <line x1="500" y1="450" x2="1100" y2="450" stroke="#132a3a" stroke-width="1"/>
+  <line x1="520" y1="490" x2="1080" y2="490" stroke="#132a3a" stroke-width="1" opacity=".6"/>
+  <line x1="540" y1="530" x2="1060" y2="530" stroke="#132a3a" stroke-width="1" opacity=".4"/>
+  <line x1="560" y1="570" x2="1040" y2="570" stroke="#132a3a" stroke-width="1" opacity=".25"/>
+  <line x1="580" y1="610" x2="1020" y2="610" stroke="#132a3a" stroke-width="1" opacity=".15"/>
+  <text x="100" y="720" font-family="DM Mono,monospace" font-size="10" fill="#66747a" letter-spacing="1.5">AURELIA / YACHTS</text>
+  <text x="1100" y="720" text-anchor="end" font-family="DM Mono,monospace" font-size="10" fill="#66747a" letter-spacing="1.5">REDESIGN CONCEPT</text>
+</svg>
