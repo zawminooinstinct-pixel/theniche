@@ -25,6 +25,10 @@ export default function Nav() {
   return (
     <header className={`site-nav ${scrolled ? 'is-scrolled' : ''}`}>
       <Link className="wordmark" to="/" aria-label="TheNiche home">
+        <svg viewBox="0 0 100 100" aria-hidden="true">
+          <path d="M 32 20 L 32 78 L 76 78" fill="none" stroke="currentColor" strokeWidth="9" strokeLinecap="round" strokeLinejoin="round" />
+          <rect x="60" y="14" width="19" height="19" rx="3" fill="#ef6b3e" />
+        </svg>
         the<span>niche</span><i>.</i>
       </Link>
       <nav className="desktop-nav" aria-label="Primary navigation">
