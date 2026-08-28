@@ -1,5 +1,5 @@
 import nexusVisual from '@/assets/project-nexus.jpg';
-import morrowVisual from '@/assets/project-morrow.svg';
+import mindfulVisual from '@/assets/project-mindful.jpg';
 import pawVisual from '@/assets/project-paw.jpg';
 import aureliaVisual from '@/assets/project-aurelia.jpg';
 
@@ -14,6 +14,7 @@ export type Project = {
   visual: string;
   slug: string;
   kind: 'dashboard' | 'coaching' | 'commerce' | 'yacht';
+  liveUrl?: string;
 };
 
 export const projects: Project[] = [
@@ -31,15 +32,16 @@ export const projects: Project[] = [
   },
   {
     number: '02',
-    title: 'Morrow Coaching',
-    category: 'Brand / Website',
-    tech: 'Webflow, CMS, Strategy',
-    description: 'A calm, considered online presence for a coach helping people move forward.',
-    longDescription: 'Morrow Coaching is the practice of a coach who helps people navigate meaningful transitions in their lives and work. The brand needed to feel grounded, warm, and quietly confident. I developed the visual identity and built the site on a flexible CMS so new articles and session offerings could be added without touching code. The layout leans on whitespace and a single accent colour, letting the writing breathe and the coaching feel personal rather than transactional.',
+    title: 'Mindful by Zaw',
+    category: 'Coaching / Website',
+    tech: 'PHP, Custom Build, Bilingual (EN/MY)',
+    description: 'A calm, bilingual coaching practice for Myanmar people living far from home.',
+    longDescription: 'Mindful by Zaw is the coaching practice of Zaw Win Htun, offering mindfulness and life coaching for Myanmar people living in Japan — often a first, private step toward talking about something difficult. I built the site bilingual in English and Myanmar from the ground up, with a quiet, unhurried layout, a credentials section grounded in real retreats and training, and a running journal so new writing can go up without touching code.',
     status: 'Live',
-    visual: morrowVisual,
-    slug: 'morrow-coaching',
+    visual: mindfulVisual,
+    slug: 'mindful-by-zaw',
     kind: 'coaching',
+    liveUrl: 'https://zawwinhtun.com',
   },
   {
     number: '03',

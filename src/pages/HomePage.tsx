@@ -29,11 +29,19 @@ function ProjectItem({ project }: { project: (typeof projects)[number] }) {
   return (
     <article className="project-item">
       <div className={`project-visual visual-${project.kind}`}>
-        <div className="browser-bar">
-          <span><i /><i /><i /></span>
-          <b>{project.title.toLowerCase().replace(/ /g, '')}.com</b>
-          <ArrowUpRight size={14} />
-        </div>
+        {project.liveUrl ? (
+          <a className="browser-bar" href={project.liveUrl} target="_blank" rel="noreferrer" aria-label={`Visit the live ${project.title} site`}>
+            <span><i /><i /><i /></span>
+            <b>{project.liveUrl.replace(/^https?:\/\//, '')}</b>
+            <ArrowUpRight size={14} />
+          </a>
+        ) : (
+          <div className="browser-bar">
+            <span><i /><i /><i /></span>
+            <b>{project.title.toLowerCase().replace(/ /g, '')}.com</b>
+            <ArrowUpRight size={14} />
+          </div>
+        )}
         <img src={project.visual} alt={`${project.title} project visual`} loading="lazy" />
       </div>
       <div className="project-details">
