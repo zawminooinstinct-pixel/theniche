@@ -1,8 +1,10 @@
 import { Link } from 'react-router-dom';
 import { ArrowDownRight } from 'lucide-react';
 import SectionHeading from '@/components/SectionHeading';
+import { usePageTitle } from '@/hooks/usePageTitle';
 
 export default function AboutPage() {
+  usePageTitle('About', 'Meet Zaw Min Oo, the designer and developer behind TheNiche, an independent web studio based in Yangon.');
   return (
     <>
       <section className="page-hero section-pad">

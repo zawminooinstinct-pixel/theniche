@@ -2,8 +2,10 @@ import { Link } from 'react-router-dom';
 import { ArrowDownRight } from 'lucide-react';
 import { processStages } from '@/data/content';
 import SectionHeading from '@/components/SectionHeading';
+import { usePageTitle } from '@/hooks/usePageTitle';
 
 export default function ProcessPage() {
+  usePageTitle('Process', 'A five-stage, human-centred process for design-led, developer-built websites — from first conversation to launch.');
   return (
     <>
       <section className="page-hero section-pad">

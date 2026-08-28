@@ -1,8 +1,10 @@
 import { useState, type FormEvent } from 'react';
 import { ArrowUpRight } from 'lucide-react';
 import { contactEmail, whatsappUrl } from '@/data/content';
+import { usePageTitle } from '@/hooks/usePageTitle';
 
 export default function ContactPage() {
+  usePageTitle('Contact', 'Start a project with TheNiche — email, WhatsApp, or send a note directly.');
   const [sent, setSent] = useState(false);
   const handleSubmit = (event: FormEvent<HTMLFormElement>) => {
     event.preventDefault();

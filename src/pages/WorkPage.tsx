@@ -2,8 +2,10 @@ import { Link } from 'react-router-dom';
 import { ArrowDownRight, ArrowUpRight } from 'lucide-react';
 import { projects } from '@/data/content';
 import SectionHeading from '@/components/SectionHeading';
+import { usePageTitle } from '@/hooks/usePageTitle';
 
 export default function WorkPage() {
+  usePageTitle('Work', 'Selected web design and development case studies from TheNiche, the independent studio of Zaw Min Oo.');
   return (
     <>
       <section className="page-hero section-pad">
@@ -36,14 +38,17 @@ export default function WorkPage() {
               <div className="project-details">
                 <div className="project-number">{project.number}</div>
                 <div>
-                  <h3>{project.title}</h3>
+                  <Link to={`/work/${project.slug}`}><h3>{project.title}</h3></Link>
                   <div className="project-meta">
                     <span>{project.category}</span>
                     <span>{project.tech}</span>
                     <span>{project.status}</span>
                   </div>
                   <p>{project.longDescription}</p>
-                  <Link className="arrow-link" to="/contact" aria-label={`Enquire about ${project.title}`}>Start a project like this <ArrowUpRight size={17} /></Link>
+                  <div className="project-links">
+                    <Link className="arrow-link" to={`/work/${project.slug}`}>View case study <ArrowUpRight size={17} /></Link>
+                    <Link className="arrow-link" to="/contact" aria-label={`Enquire about ${project.title}`}>Start a project like this <ArrowUpRight size={17} /></Link>
+                  </div>
                 </div>
               </div>
             </article>

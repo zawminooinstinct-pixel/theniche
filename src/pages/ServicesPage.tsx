@@ -2,8 +2,10 @@ import { Link } from 'react-router-dom';
 import { ArrowDownRight, ArrowUpRight } from 'lucide-react';
 import { services, principles, pricingPackages, maintenanceNote } from '@/data/content';
 import SectionHeading from '@/components/SectionHeading';
+import { usePageTitle } from '@/hooks/usePageTitle';
 
 export default function ServicesPage() {
+  usePageTitle('Services & Pricing', 'Web design, development, and custom PHP app packages from TheNiche, with transparent pricing and delivery timelines.');
   return (
     <>
       <section className="page-hero section-pad">

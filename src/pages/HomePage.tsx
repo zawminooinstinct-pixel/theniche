@@ -1,4 +1,5 @@
 import { useState, type FormEvent } from 'react';
+import { Link as RouterLink } from 'react-router-dom';
 import { ArrowDownRight, ArrowUpRight, ChevronDown } from 'lucide-react';
 import { projects, services, processStages, principles, contactEmail, whatsappUrl } from '@/data/content';
 import SectionHeading from '@/components/SectionHeading';
@@ -50,7 +51,7 @@ function ProjectItem({ project }: { project: (typeof projects)[number] }) {
           <h3>{project.title}</h3>
           <div className="project-meta"><span>{project.category}</span><span>{project.tech}</span></div>
           <p>{project.description}</p>
-          <a className="arrow-link" href="/work" aria-label={`View ${project.title} project`}>View project <ArrowUpRight size={17} /></a>
+          <RouterLink className="arrow-link" to={`/work/${project.slug}`} aria-label={`View ${project.title} project`}>View project <ArrowUpRight size={17} /></RouterLink>
         </div>
       </div>
     </article>

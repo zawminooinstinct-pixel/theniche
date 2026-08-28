@@ -1,5 +1,6 @@
 import nexusVisual from '@/assets/project-nexus.jpg';
 import mindfulVisual from '@/assets/project-mindful.jpg';
+import mindfulVisual2 from '@/assets/project-mindful-2.jpg';
 import pawVisual from '@/assets/project-paw.jpg';
 import aureliaVisual from '@/assets/project-aurelia.jpg';
 
@@ -16,6 +17,7 @@ export type Project = {
   kind: 'dashboard' | 'coaching' | 'commerce' | 'yacht';
   liveUrl?: string;
   confidential?: boolean;
+  gallery?: string[];
 };
 
 export const projects: Project[] = [
@@ -44,6 +46,7 @@ export const projects: Project[] = [
     slug: 'mindful-by-zaw',
     kind: 'coaching',
     liveUrl: 'https://zawwinhtun.com',
+    gallery: [mindfulVisual2],
   },
   {
     number: '03',
