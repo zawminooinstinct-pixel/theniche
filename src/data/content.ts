@@ -177,4 +177,4 @@ export const navItems: [string, string][] = [
 ];
 
 export const contactEmail = 'zaw@theniche.dev';
-export const whatsappUrl = 'https://wa.me/959000000000';
+export const whatsappUrl = 'https://wa.me/66816194875';
