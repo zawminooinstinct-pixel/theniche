@@ -38,8 +38,8 @@ function ProjectItem({ project }: { project: (typeof projects)[number] }) {
         ) : (
           <div className="browser-bar">
             <span><i /><i /><i /></span>
-            <b>{project.title.toLowerCase().replace(/ /g, '')}.com</b>
-            <ArrowUpRight size={14} />
+            <b>{project.confidential ? 'Confidential — NDA' : `${project.title.toLowerCase().replace(/ /g, '')}.com`}</b>
+            {!project.confidential && <ArrowUpRight size={14} />}
           </div>
         )}
         <img src={project.visual} alt={`${project.title} project visual`} loading="lazy" />
@@ -169,11 +169,11 @@ export default function HomePage() {
             <span className="portrait-note">Zaw Min Oo<br /><small>Designer / Developer</small></span>
           </div>
           <div className="about-copy">
-            <p className="large-copy">I'm Zaw Min Oo, a designer and developer based in Yangon. I work with founders, teams, and good people to make the internet a little more thoughtful.</p>
+            <p className="large-copy">I'm Zaw Min Oo, a designer and developer from Yangon, currently working out of Bangkok. I work with founders, teams, and good people to make the internet a little more thoughtful.</p>
             <p>There is no big agency behind TheNiche. Just me, a deep respect for the craft, and a belief that the best digital work sits somewhere between useful and beautiful.</p>
             <a className="text-link" href="/about">More about me <ArrowDownRight size={17} /></a>
             <div className="about-meta">
-              <div><span>Based in</span><strong>Yangon, Myanmar</strong></div>
+              <div><span>Based in</span><strong>Yangon · currently Bangkok</strong></div>
               <div><span>Working with</span><strong>People everywhere</strong></div>
               <div><span>Currently</span><strong>Taking on new work</strong></div>
             </div>

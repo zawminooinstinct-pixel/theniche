@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom';
 import { ArrowDownRight, ArrowUpRight } from 'lucide-react';
-import { services, principles } from '@/data/content';
+import { services, principles, pricingPackages, maintenanceNote } from '@/data/content';
 import SectionHeading from '@/components/SectionHeading';
 
 export default function ServicesPage() {
@@ -29,6 +29,26 @@ export default function ServicesPage() {
             </div>
           ))}
         </div>
+      </section>
+
+      <section className="pricing-section section-pad">
+        <SectionHeading number="03" label="Pricing" intro="Straightforward packages, no hidden scope." />
+        <div className="pricing-list">
+          {pricingPackages.map((pkg) => (
+            <div className="pricing-row" key={pkg.number}>
+              <span>{pkg.number}</span>
+              <div>
+                <h3>{pkg.type}</h3>
+                <p>{pkg.audience}</p>
+                <div className="pricing-meta">
+                  <span className="pricing-price">{pkg.price}</span>
+                  <span className="pricing-speed">{pkg.speed}</span>
+                </div>
+              </div>
+            </div>
+          ))}
+        </div>
+        <p className="pricing-note">{maintenanceNote}</p>
       </section>
 
       <section className="philosophy-section" aria-labelledby="philosophy-heading">

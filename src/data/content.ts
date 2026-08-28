@@ -15,6 +15,7 @@ export type Project = {
   slug: string;
   kind: 'dashboard' | 'coaching' | 'commerce' | 'yacht';
   liveUrl?: string;
+  confidential?: boolean;
 };
 
 export const projects: Project[] = [
@@ -24,11 +25,12 @@ export const projects: Project[] = [
     category: 'Product / Platform',
     tech: 'Webflow, Figma, React',
     description: 'A clearer digital home for a platform built to make complex work feel simple.',
-    longDescription: 'Nexus is a platform product that helps teams manage complex, interconnected work without losing the thread. The goal was to make a tool that felt calm even when the work underneath was not. I led the interface design and front-end build, focusing on a clear information hierarchy, generous spacing, and a restrained visual language that let the data do the talking. The result is a dashboard experience that feels less like software and more like a quiet, well-organised desk.',
-    status: 'Live',
+    longDescription: 'Nexus is a platform product that helps teams manage complex, interconnected work without losing the thread. The goal was to make a tool that felt calm even when the work underneath was not. I led the interface design and front-end build, focusing on a clear information hierarchy, generous spacing, and a restrained visual language that let the data do the talking. The result is a dashboard experience that feels less like software and more like a quiet, well-organised desk. This project is under an active NDA, so I am not able to name the client or link to the live site.',
+    status: 'Live — Confidential',
     visual: nexusVisual,
     slug: 'nexus-platform',
     kind: 'dashboard',
+    confidential: true,
   },
   {
     number: '02',
@@ -102,6 +104,40 @@ export const services: Service[] = [
     points: ['Discovery & research', 'Information architecture', 'Content strategy', 'Roadmapping'],
   },
 ];
+
+export type PricingPackage = {
+  number: string;
+  type: string;
+  audience: string;
+  price: string;
+  speed: string;
+};
+
+export const pricingPackages: PricingPackage[] = [
+  {
+    number: '01',
+    type: 'Premium One-Page / Landing Page',
+    audience: 'Personal brands, consultants, event launches',
+    price: '$500 – $1,200',
+    speed: '2 – 4 days',
+  },
+  {
+    number: '02',
+    type: 'Standard Core Business Site (3–5 pages)',
+    audience: 'Local businesses — clinics, contractors, law firms',
+    price: '$1,500 – $3,500',
+    speed: '1 – 2 weeks',
+  },
+  {
+    number: '03',
+    type: 'Custom Web App with PHP Database',
+    audience: 'Dynamic startups, custom dashboards, inventory systems',
+    price: '$4,000 – $8,000+',
+    speed: '3 – 6 weeks',
+  },
+];
+
+export const maintenanceNote = 'Ongoing maintenance, bug fixes, and updates start at $99/month, scaling to $199/month for larger or more active sites.';
 
 export type ProcessStage = {
   number: string;
