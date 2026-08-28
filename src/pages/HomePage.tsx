@@ -40,7 +40,6 @@ function ProjectItem({ project }: { project: (typeof projects)[number] }) {
           <div className="browser-bar">
             <span><i /><i /><i /></span>
             <b>{project.confidential ? 'Confidential — NDA' : `${project.title.toLowerCase().replace(/ /g, '')}.com`}</b>
-            {!project.confidential && <ArrowUpRight size={14} />}
           </div>
         )}
         <img src={project.visual} alt={`${project.title} project visual`} loading="lazy" />
