@@ -1,6 +1,6 @@
 import { useState, type FormEvent } from 'react';
 import { ArrowDownRight, ArrowUpRight, ChevronDown } from 'lucide-react';
-import { projects, services, processStages, principles, navItems, contactEmail, whatsappUrl } from '@/data/content';
+import { projects, services, processStages, principles, contactEmail, whatsappUrl } from '@/data/content';
 import SectionHeading from '@/components/SectionHeading';
 
 function HeroVisual() {

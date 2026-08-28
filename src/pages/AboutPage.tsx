@@ -22,7 +22,7 @@ export default function AboutPage() {
             <p className="large-copy">I'm Zaw Min Oo, a designer and developer from Yangon, currently working out of Bangkok. I work with founders, teams, and good people to make the internet a little more thoughtful.</p>
             <p>There is no big agency behind TheNiche. Just me, a deep respect for the craft, and a belief that the best digital work sits somewhere between useful and beautiful.</p>
             <p>My work spans web design, development, brand direction, and digital strategy. I believe in clarity over cleverness, in details that respect people's time, and in building things that last beyond the launch. Whether you're starting from scratch or refining something that already exists, the goal is the same: to make something useful, honest, and quietly confident.</p>
-            <a className="text-link" href="/#contact">More about me <ArrowDownRight size={17} /></a>
+            <Link className="text-link" to="/contact">Get in touch <ArrowDownRight size={17} /></Link>
             <div className="about-meta">
               <div><span>Based in</span><strong>Yangon · currently Bangkok</strong></div>
               <div><span>Working with</span><strong>People everywhere</strong></div>

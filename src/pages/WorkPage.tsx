@@ -43,7 +43,7 @@ export default function WorkPage() {
                     <span>{project.status}</span>
                   </div>
                   <p>{project.longDescription}</p>
-                  <a className="arrow-link" href="/#contact" aria-label={`Enquire about ${project.title}`}>Start a project like this <ArrowUpRight size={17} /></a>
+                  <Link className="arrow-link" to="/contact" aria-label={`Enquire about ${project.title}`}>Start a project like this <ArrowUpRight size={17} /></Link>
                 </div>
               </div>
             </article>

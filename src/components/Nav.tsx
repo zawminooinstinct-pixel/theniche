@@ -7,7 +7,6 @@ export default function Nav() {
   const [menuOpen, setMenuOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const location = useLocation();
-  const isHome = location.pathname === '/';
 
   useEffect(() => {
     const handleScroll = () => setScrolled(window.scrollY > 24);
@@ -20,8 +19,6 @@ export default function Nav() {
     setMenuOpen(false);
   }, [location.pathname]);
 
-  const linkHref = (href: string) => (isHome ? `#${href}` : `/#${href}`);
-
   return (
     <header className={`site-nav ${scrolled ? 'is-scrolled' : ''}`}>
       <Link className="wordmark" to="/" aria-label="TheNiche home">
@@ -33,10 +30,10 @@ export default function Nav() {
       </Link>
       <nav className="desktop-nav" aria-label="Primary navigation">
         {navItems.map(([label, href]) => (
-          <a key={href} href={linkHref(href)}>{label}</a>
+          <Link key={href} to={`/${href}`}>{label}</Link>
         ))}
       </nav>
-      <a className="nav-cta" href={linkHref('contact')}>Start a project <ArrowUpRight size={15} /></a>
+      <Link className="nav-cta" to="/contact">Start a project <ArrowUpRight size={15} /></Link>
       <button
         className="menu-toggle"
         type="button"
@@ -49,9 +46,9 @@ export default function Nav() {
       {menuOpen && (
         <div className="mobile-menu">
           {navItems.map(([label, href], index) => (
-            <a key={href} href={linkHref(href)}>
+            <Link key={href} to={`/${href}`}>
               <span>0{index + 1}</span>{label}<ArrowUpRight size={18} />
-            </a>
+            </Link>
           ))}
           <a className="mobile-menu-contact" href={`mailto:${contactEmail}`}>{contactEmail}</a>
         </div>
