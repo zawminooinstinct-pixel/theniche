@@ -1,0 +1,43 @@
+:root { --navy:#132a3a; --ivory:#f4f0e8; --surface:#ebe6dc; --ink:#15232b; --muted:#66747a; --line:#d3cfc5; --orange:#ef6b3e; --white:#fffdf8; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--ivory); color:var(--ink); font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif; font-size:15px; line-height:1.5; }
+a { color:var(--navy); }
+h1 { margin:0 0 24px; font-size:26px; letter-spacing:-.02em; }
+
+.admin-auth { display:flex; align-items:center; justify-content:center; min-height:100vh; padding:20px; }
+.admin-card { width:100%; max-width:380px; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:10px; }
+.admin-card h1 { font-size:20px; }
+
+.admin-header { display:flex; align-items:center; justify-content:space-between; padding:16px 28px; background:var(--navy); color:var(--white); }
+.admin-header span { font-weight:600; }
+.admin-header nav { display:flex; gap:18px; }
+.admin-header a { color:rgba(255,255,255,.75); text-decoration:none; font-size:13px; }
+.admin-header a:hover { color:var(--white); }
+
+.admin-main { max-width:900px; margin:0 auto; padding:36px 24px 80px; }
+
+form label { display:block; margin-bottom:16px; font-size:13px; font-weight:600; color:var(--muted); }
+form input[type="text"], form input[type="password"], form textarea {
+  display:block; width:100%; margin-top:6px; padding:10px 12px;
+  border:1px solid var(--line); border-radius:6px; background:var(--white);
+  color:var(--ink); font-family:inherit; font-size:14px;
+}
+form textarea { resize:vertical; }
+.admin-checkbox { display:flex; align-items:center; gap:8px; font-weight:400; }
+.admin-checkbox input { width:auto; margin:0; }
+
+button, input[type="submit"] {
+  padding:10px 20px; background:var(--orange); color:var(--white);
+  border:0; border-radius:6px; font-size:14px; font-weight:600; cursor:pointer;
+}
+button:hover { opacity:.9; }
+
+.admin-error { padding:10px 14px; margin-bottom:18px; background:#fdecea; border:1px solid #f3c8c2; border-radius:6px; color:#a33; font-size:13px; }
+.admin-success { padding:10px 14px; margin-bottom:18px; background:#e9f6ec; border:1px solid #bfe3c8; border-radius:6px; color:#25683a; font-size:13px; }
+
+.admin-table { width:100%; border-collapse:collapse; background:var(--white); border:1px solid var(--line); border-radius:8px; overflow:hidden; }
+.admin-table th, .admin-table td { padding:12px 16px; text-align:left; border-bottom:1px solid var(--line); font-size:13px; }
+.admin-table th { background:var(--surface); font-weight:600; }
+.admin-table td a { margin-right:12px; font-size:13px; }
+.admin-table td form { display:inline; }
+.admin-table td form button { padding:4px 10px; font-size:12px; background:transparent; color:#a33; border:1px solid #f3c8c2; }

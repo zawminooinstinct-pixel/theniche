@@ -173,6 +173,7 @@ export const navItems: [string, string][] = [
   ['Services', 'services'],
   ['Process', 'process'],
   ['About', 'about'],
+  ['Journal', 'journal'],
   ['Contact', 'contact'],
 ];
 

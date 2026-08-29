@@ -13,7 +13,7 @@ export default function Footer() {
           <div>
             <span className="footer-label">Explore</span>
             {navItems.map(([label, href]) => (
-              <a key={href} href={`/#${href}`}>{label}</a>
+              <Link key={href} to={`/${href}`}>{label}</Link>
             ))}
           </div>
           <div>

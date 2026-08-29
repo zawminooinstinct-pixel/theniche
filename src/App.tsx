@@ -6,6 +6,8 @@ import ProjectPage from '@/pages/ProjectPage';
 import ServicesPage from '@/pages/ServicesPage';
 import ProcessPage from '@/pages/ProcessPage';
 import AboutPage from '@/pages/AboutPage';
+import JournalPage from '@/pages/JournalPage';
+import JournalPostPage from '@/pages/JournalPostPage';
 import ContactPage from '@/pages/ContactPage';
 
 export default function App() {
@@ -19,6 +21,8 @@ export default function App() {
           <Route path="/services" element={<ServicesPage />} />
           <Route path="/process" element={<ProcessPage />} />
           <Route path="/about" element={<AboutPage />} />
+          <Route path="/journal" element={<JournalPage />} />
+          <Route path="/journal/:slug" element={<JournalPostPage />} />
           <Route path="/contact" element={<ContactPage />} />
         </Route>
       </Routes>

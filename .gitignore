@@ -21,3 +21,6 @@ dist-ssr
 *.sln
 *.sw?
 .env
+
+# Real DB credentials — created directly on the server, never through git
+public/includes/config.php
