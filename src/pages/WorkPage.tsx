@@ -43,7 +43,9 @@ export default function WorkPage() {
                     <span>{project.tech}</span>
                     <span>{project.status}</span>
                   </div>
-                  <p>{project.longDescription}</p>
+                  {project.longDescription.split(/\n{2,}/).map((paragraph, index) => (
+                    <p key={index}>{paragraph}</p>
+                  ))}
                   <div className="project-links">
                     <Link className="arrow-link" to={`/work/${project.slug}`}>View case study <ArrowUpRight size={17} /></Link>
                     <Link className="arrow-link" to="/contact" aria-label={`Enquire about ${project.title}`}>Start a project like this <ArrowUpRight size={17} /></Link>

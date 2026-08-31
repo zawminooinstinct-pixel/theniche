@@ -40,7 +40,7 @@ export const projects: Project[] = [
     category: 'Coaching / Website',
     tech: 'PHP, Custom Build, Bilingual (EN/MY)',
     description: 'A calm, bilingual coaching practice for Myanmar people living far from home.',
-    longDescription: 'Mindful by Zaw is the coaching practice of Zaw Win Htun, offering mindfulness and life coaching for Myanmar people living in Japan — often a first, private step toward talking about something difficult. I built the site bilingual in English and Myanmar from the ground up, with a quiet, unhurried layout, a credentials section grounded in real retreats and training, and a running journal so new writing can go up without touching code.',
+    longDescription: "For someone reaching out to Mindful by Zaw, this is often the first time they have admitted — even to themselves — that they need to talk to someone. The site's only job was to make that moment feel safe before a single word is exchanged. That shaped almost every decision: a quiet, unhurried layout instead of the usual 'book now' urgency, and bilingual English and Myanmar from the ground up, because the language someone reaches for when something is genuinely difficult is not always the one they use day to day.\n\nMindful by Zaw is the coaching practice of Zaw Win Htun, offering mindfulness and life coaching for Myanmar people living far from home, many in Japan. Trust needed to be earned through specifics, not adjectives, so the credentials section is grounded in real retreats and training rather than vague claims. A running journal lets new writing go live without ever touching code.",
     status: 'Live',
     visual: mindfulVisual,
     slug: 'mindful-by-zaw',

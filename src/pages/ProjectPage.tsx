@@ -51,7 +51,11 @@ export default function ProjectPage() {
           <div><span>Status</span><strong>{project.status}</strong></div>
         </div>
 
-        <p className="project-detail-copy">{project.longDescription}</p>
+        <div className="project-detail-copy">
+          {project.longDescription.split(/\n{2,}/).map((paragraph, index) => (
+            <p key={index}>{paragraph}</p>
+          ))}
+        </div>
 
         {project.gallery && project.gallery.length > 0 && (
           <div className="project-gallery">
