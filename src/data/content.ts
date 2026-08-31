@@ -1,6 +1,5 @@
 import nexusVisual from '@/assets/project-nexus.jpg';
-import mindfulVisual from '@/assets/project-mindful.jpg';
-import mindfulVisual2 from '@/assets/project-mindful-2.jpg';
+import zawWinHtunVisual from '@/assets/project-zawwinhtun.jpg';
 import pawVisual from '@/assets/project-paw.jpg';
 import aureliaVisual from '@/assets/project-aurelia.jpg';
 
@@ -42,11 +41,10 @@ export const projects: Project[] = [
     description: 'A private, bilingual space for Myanmar people abroad to pause, be heard, and find their next step.',
     longDescription: "For someone reaching out to Zaw Win Htun, this is often the first time they have admitted — even to themselves — that they need to talk to someone. The site's only job was to make that moment feel safe before a single word is exchanged. That shaped almost every decision: a quiet, unhurried layout instead of the usual 'book now' urgency, and bilingual English and Myanmar from the ground up, because the language someone reaches for when something is genuinely difficult is not always the one they use day to day.\n\nZaw Win Htun offers mindfulness and life coaching for Myanmar people living far from home, many in Japan. Trust needed to be earned through specifics, not adjectives, so the credentials section is grounded in real retreats and training rather than vague claims. A running journal lets new writing go live without ever touching code.",
     status: 'Live',
-    visual: mindfulVisual,
+    visual: zawWinHtunVisual,
     slug: 'zaw-win-htun',
     kind: 'coaching',
     liveUrl: 'https://zawwinhtun.com',
-    gallery: [mindfulVisual2],
   },
   {
     number: '03',
