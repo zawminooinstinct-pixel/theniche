@@ -6,7 +6,7 @@ export default function Footer() {
     <footer className="footer">
       <div className="footer-top">
         <div>
-          <Link className="wordmark wordmark-light" to="/">the<span>niche</span><i>.</i></Link>
+          <Link className="wordmark wordmark-light" to="/">The<span>Niche</span><i>.</i></Link>
           <p>Independent web studio<br />for people with an edge.</p>
         </div>
         <div className="footer-links">

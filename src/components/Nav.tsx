@@ -33,7 +33,7 @@ export default function Nav() {
             fill="none" stroke="currentColor" strokeWidth="28" strokeLinecap="round" strokeLinejoin="round" />
           <circle cx="422" cy="300" r="18" fill="#ef6b3e" />
         </svg>
-        the<span>niche</span><i>.</i>
+        The<span>Niche</span><i>.</i>
       </Link>
       <nav className="desktop-nav" aria-label="Primary navigation">
         {navItems.map(([label, href]) => (
