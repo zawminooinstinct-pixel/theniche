@@ -17,7 +17,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .site-nav.is-scrolled { height:68px; background:rgba(19,42,58,.94); border-bottom:1px solid rgba(255,255,255,.12); backdrop-filter:blur(16px); }
 .wordmark { display:flex; align-items:center; gap:9px; font-size:22px; font-weight:700; letter-spacing:-1.3px; line-height:1; }
 .wordmark svg { display:block; width:22px; height:22px; flex-shrink:0; }
-.wordmark span { font-weight:400; }
+.wordmark-regular { font-weight:400; color:var(--orange); }
 .wordmark i { color:var(--orange); font-style:normal; }
 .desktop-nav { display:flex; align-items:center; gap:28px; margin-left:auto; }
 .desktop-nav a, .nav-cta { font-size:13px; font-weight:500; color:rgba(255,255,255,.75); transition:color .2s; }
