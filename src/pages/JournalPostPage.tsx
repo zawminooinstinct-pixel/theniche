@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { useParams, Link } from 'react-router-dom';
+import { useParams, useNavigate, Link } from 'react-router-dom';
 import { ArrowDownRight, ArrowUpRight } from 'lucide-react';
 import { usePageTitle } from '@/hooks/usePageTitle';
 import { useLanguage } from '@/lib/LanguageContext';
@@ -17,6 +17,7 @@ type Post = {
 
 export default function JournalPostPage() {
   const { slug } = useParams();
+  const navigate = useNavigate();
   const { lang } = useLanguage();
   const [post, setPost] = useState<Post | null>(null);
   const [notFound, setNotFound] = useState(false);
@@ -32,6 +33,15 @@ export default function JournalPostPage() {
       .then(setPost)
       .catch(() => setNotFound(true));
   }, [slug]);
+
+  // If the site-wide language toggle is flipped while reading a post that
+  // has a translation, jump straight to that translation instead of just
+  // relabeling the surrounding buttons around unchanged content.
+  useEffect(() => {
+    if (post && post.lang !== lang && post.translation_slug) {
+      navigate(`/journal/${post.translation_slug}`, { replace: true });
+    }
+  }, [lang, post, navigate]);
 
   usePageTitle(post ? post.title : 'Journal', post ? post.excerpt : undefined);
 
