@@ -1,10 +1,13 @@
 import { useParams, Link } from 'react-router-dom';
 import { ArrowDownRight, ArrowUpRight } from 'lucide-react';
-import { projects } from '@/data/content';
+import { localizedProjects } from '@/data/content';
 import { usePageTitle } from '@/hooks/usePageTitle';
+import { useLanguage } from '@/lib/LanguageContext';
 
 export default function ProjectPage() {
   const { slug } = useParams();
+  const { lang } = useLanguage();
+  const projects = localizedProjects(lang);
   const project = projects.find((p) => p.slug === slug);
 
   usePageTitle(project ? project.title : 'Case study not found', project?.description);
@@ -12,10 +15,14 @@ export default function ProjectPage() {
   if (!project) {
     return (
       <section className="page-hero section-pad">
-        <p className="eyebrow"><span className="orange-dot" /> Not found</p>
-        <h1>That project<br />isn't here.</h1>
-        <p className="page-intro">It may have moved, or the link is off. Have a look at everything I've made instead.</p>
-        <Link className="button button-light" to="/work">See selected work <ArrowUpRight size={17} /></Link>
+        <p className="eyebrow"><span className="orange-dot" /> {lang === 'my' ? 'ရှာမတွေ့ပါ' : 'Not found'}</p>
+        <h1>{lang === 'my' ? <>ဒီပရောဂျက်<br />ဒီနေရာတွင် မရှိပါ။</> : <>That project<br />isn't here.</>}</h1>
+        <p className="page-intro">
+          {lang === 'my'
+            ? 'ရွှေ့ပြောင်းသွားခြင်း (သို့) လင့်ခ် ပျက်နေခြင်း ဖြစ်နိုင်ပါသည်။ ကျွန်တော် ပြုလုပ်ခဲ့သော အခြားအရာများကို ကြည့်ရှုပါ။'
+            : "It may have moved, or the link is off. Have a look at everything I've made instead."}
+        </p>
+        <Link className="button button-light" to="/work">{lang === 'my' ? 'ရွေးချယ်ထားသော လက်ရာများ ကြည့်ရန်' : 'See selected work'} <ArrowUpRight size={17} /></Link>
       </section>
     );
   }
@@ -39,16 +46,16 @@ export default function ProjectPage() {
           ) : (
             <div className="browser-bar">
               <span><i /><i /><i /></span>
-              <b>{project.confidential ? 'Confidential — NDA' : `${project.title.toLowerCase().replace(/ /g, '')}.com`}</b>
+              <b>{project.confidential ? (lang === 'my' ? 'လျှို့ဝှက် — NDA' : 'Confidential — NDA') : `${project.title.toLowerCase().replace(/ /g, '')}.com`}</b>
             </div>
           )}
           <img src={project.visual} alt={`${project.title} project visual`} />
         </div>
 
         <div className="project-detail-meta">
-          <div><span>Category</span><strong>{project.category}</strong></div>
-          <div><span>Tech</span><strong>{project.tech}</strong></div>
-          <div><span>Status</span><strong>{project.status}</strong></div>
+          <div><span>{lang === 'my' ? 'အမျိုးအစား' : 'Category'}</span><strong>{project.category}</strong></div>
+          <div><span>{lang === 'my' ? 'နည်းပညာ' : 'Tech'}</span><strong>{project.tech}</strong></div>
+          <div><span>{lang === 'my' ? 'အခြေအနေ' : 'Status'}</span><strong>{project.status}</strong></div>
         </div>
 
         <div className="project-detail-copy">
@@ -67,16 +74,16 @@ export default function ProjectPage() {
 
         {project.liveUrl && (
           <a className="arrow-link" href={project.liveUrl} target="_blank" rel="noreferrer">
-            Visit the live site <ArrowUpRight size={17} />
+            {lang === 'my' ? 'Live site ကို ကြည့်ရှုရန်' : 'Visit the live site'} <ArrowUpRight size={17} />
           </a>
         )}
       </section>
 
       <section className="contact-cta section-pad">
         <div className="contact-cta-inner">
-          <p className="eyebrow eyebrow-light"><span className="orange-dot" /> Next</p>
-          <h2>Want something<br />like this?</h2>
-          <Link className="button button-light" to="/contact">Start a conversation <ArrowDownRight size={17} /></Link>
+          <p className="eyebrow eyebrow-light"><span className="orange-dot" /> {lang === 'my' ? 'နောက်တစ်ဆင့်' : 'Next'}</p>
+          <h2>{lang === 'my' ? <>ဒီလို အရာမျိုး<br />လိုချင်ပါသလား။</> : <>Want something<br />like this?</>}</h2>
+          <Link className="button button-light" to="/contact">{lang === 'my' ? 'စကားပြောစတင်ရန်' : 'Start a conversation'} <ArrowDownRight size={17} /></Link>
         </div>
       </section>
     </>

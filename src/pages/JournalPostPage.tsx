@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import { useParams, Link } from 'react-router-dom';
 import { ArrowDownRight, ArrowUpRight } from 'lucide-react';
 import { usePageTitle } from '@/hooks/usePageTitle';
+import { useLanguage } from '@/lib/LanguageContext';
 
 type Post = {
   title: string;
@@ -15,6 +16,7 @@ type Post = {
 
 export default function JournalPostPage() {
   const { slug } = useParams();
+  const { lang } = useLanguage();
   const [post, setPost] = useState<Post | null>(null);
   const [notFound, setNotFound] = useState(false);
 
@@ -35,10 +37,14 @@ export default function JournalPostPage() {
   if (notFound) {
     return (
       <section className="page-hero section-pad">
-        <p className="eyebrow"><span className="orange-dot" /> Not found</p>
-        <h1>That post<br />isn't here.</h1>
-        <p className="page-intro">It may have moved, or been unpublished. Have a look at everything I've written instead.</p>
-        <Link className="button button-light" to="/journal">See the journal <ArrowUpRight size={17} /></Link>
+        <p className="eyebrow"><span className="orange-dot" /> {lang === 'my' ? 'ရှာမတွေ့ပါ' : 'Not found'}</p>
+        <h1>{lang === 'my' ? <>ဒီပို့စ်<br />ဒီနေရာတွင် မရှိပါ။</> : <>That post<br />isn't here.</>}</h1>
+        <p className="page-intro">
+          {lang === 'my'
+            ? 'ရွှေ့ပြောင်းသွားခြင်း (သို့) ထုတ်ဝေမှု ရုတ်သိမ်းခံရခြင်း ဖြစ်နိုင်ပါသည်။ ကျွန်တော် ရေးသားခဲ့သော အခြားအရာများကို ကြည့်ရှုပါ။'
+            : "It may have moved, or been unpublished. Have a look at everything I've written instead."}
+        </p>
+        <Link className="button button-light" to="/journal">{lang === 'my' ? 'ဂျာနယ် ကြည့်ရန်' : 'See the journal'} <ArrowUpRight size={17} /></Link>
       </section>
     );
   }
@@ -46,8 +52,8 @@ export default function JournalPostPage() {
   if (!post) {
     return (
       <section className="page-hero section-pad">
-        <p className="eyebrow"><span className="orange-dot" /> Journal</p>
-        <h1>Loading…</h1>
+        <p className="eyebrow"><span className="orange-dot" /> {lang === 'my' ? 'ဂျာနယ်' : 'Journal'}</p>
+        <h1>{lang === 'my' ? 'ဖွင့်နေသည်…' : 'Loading…'}</h1>
       </section>
     );
   }
@@ -55,7 +61,7 @@ export default function JournalPostPage() {
   return (
     <>
       <section className="page-hero section-pad">
-        <p className="eyebrow"><span className="orange-dot" /> Journal</p>
+        <p className="eyebrow"><span className="orange-dot" /> {lang === 'my' ? 'ဂျာနယ်' : 'Journal'}</p>
         <h1 lang={post.lang}>{post.title}</h1>
       </section>
 
@@ -70,14 +76,14 @@ export default function JournalPostPage() {
             <p key={index}>{paragraph}</p>
           ))}
         </div>
-        <Link className="arrow-link" to="/journal">Back to the journal <ArrowUpRight size={17} /></Link>
+        <Link className="arrow-link" to="/journal">{lang === 'my' ? 'ဂျာနယ်သို့ ပြန်သွားရန်' : 'Back to the journal'} <ArrowUpRight size={17} /></Link>
       </section>
 
       <section className="contact-cta section-pad">
         <div className="contact-cta-inner">
-          <p className="eyebrow eyebrow-light"><span className="orange-dot" /> Next</p>
-          <h2>Want something<br />like this?</h2>
-          <Link className="button button-light" to="/contact">Start a conversation <ArrowDownRight size={17} /></Link>
+          <p className="eyebrow eyebrow-light"><span className="orange-dot" /> {lang === 'my' ? 'နောက်တစ်ဆင့်' : 'Next'}</p>
+          <h2>{lang === 'my' ? <>ဒီလို အရာမျိုး<br />လိုချင်ပါသလား။</> : <>Want something<br />like this?</>}</h2>
+          <Link className="button button-light" to="/contact">{lang === 'my' ? 'စကားပြောစတင်ရန်' : 'Start a conversation'} <ArrowDownRight size={17} /></Link>
         </div>
       </section>
     </>

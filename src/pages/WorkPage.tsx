@@ -1,21 +1,33 @@
 import { Link } from 'react-router-dom';
 import { ArrowDownRight, ArrowUpRight } from 'lucide-react';
-import { projects } from '@/data/content';
+import { localizedProjects } from '@/data/content';
 import SectionHeading from '@/components/SectionHeading';
 import { usePageTitle } from '@/hooks/usePageTitle';
+import { useLanguage } from '@/lib/LanguageContext';
 
 export default function WorkPage() {
+  const { lang } = useLanguage();
+  const projects = localizedProjects(lang);
   usePageTitle('Work', 'Selected web design and development case studies from TheNiche, the independent studio of Zaw Min Oo.');
+
   return (
     <>
       <section className="page-hero section-pad">
-        <p className="eyebrow"><span className="orange-dot" /> Selected work</p>
-        <h1>Things I've<br /><em>made.</em></h1>
-        <p className="page-intro">A selection of projects spanning product, brand, and commerce. Each one started with a conversation and ended with something I'm proud to show.</p>
+        <p className="eyebrow"><span className="orange-dot" /> {lang === 'my' ? 'ရွေးချယ်ထားသော လက်ရာများ' : 'Selected work'}</p>
+        <h1>{lang === 'my' ? <>ကျွန်တော် <em>ပြုလုပ်ခဲ့သော</em><br />အရာများ။</> : <>Things I've<br /><em>made.</em></>}</h1>
+        <p className="page-intro">
+          {lang === 'my'
+            ? 'ထုတ်ကုန်၊ ကုန်အမှတ်တံဆိပ်နှင့် ကုန်သွယ်မှုကို ကျယ်ပြန့်စွာ ဖုံးအုပ်ထားသော ပရောဂျက်များစုစည်းမှု။ တစ်ခုစီသည် စကားဝိုင်းတစ်ခုမှ စတင်ခဲ့ပြီး ကျွန်တော် ဂုဏ်ယူစွာ ပြသနိုင်သော အရာတစ်ခုနှင့် အဆုံးသတ်ခဲ့သည်။'
+            : "A selection of projects spanning product, brand, and commerce. Each one started with a conversation and ended with something I'm proud to show."}
+        </p>
       </section>
 
       <section className="work-section section-pad">
-        <SectionHeading number="01" label="Selected work" intro="A few things I've had the pleasure of making." />
+        <SectionHeading
+          number="01"
+          label={lang === 'my' ? 'ရွေးချယ်ထားသော လက်ရာများ' : 'Selected work'}
+          intro={lang === 'my' ? 'ကျွန်တော် ပြုလုပ်ခွင့်ရခဲ့သော အရာအချို့။' : "A few things I've had the pleasure of making."}
+        />
         <div className="project-list">
           {projects.map((project) => (
             <article className="project-item" key={project.number}>
@@ -29,7 +41,7 @@ export default function WorkPage() {
                 ) : (
                   <div className="browser-bar">
                     <span><i /><i /><i /></span>
-                    <b>{project.confidential ? 'Confidential — NDA' : `${project.title.toLowerCase().replace(/ /g, '')}.com`}</b>
+                    <b>{project.confidential ? (lang === 'my' ? 'လျှို့ဝှက် — NDA' : 'Confidential — NDA') : `${project.title.toLowerCase().replace(/ /g, '')}.com`}</b>
                   </div>
                 )}
                 <img src={project.visual} alt={`${project.title} project visual`} loading="lazy" />
@@ -47,8 +59,8 @@ export default function WorkPage() {
                     <p key={index}>{paragraph}</p>
                   ))}
                   <div className="project-links">
-                    <Link className="arrow-link" to={`/work/${project.slug}`}>View case study <ArrowUpRight size={17} /></Link>
-                    <Link className="arrow-link" to="/contact" aria-label={`Enquire about ${project.title}`}>Start a project like this <ArrowUpRight size={17} /></Link>
+                    <Link className="arrow-link" to={`/work/${project.slug}`}>{lang === 'my' ? 'ပရောဂျက် အသေးစိတ် ကြည့်ရန်' : 'View case study'} <ArrowUpRight size={17} /></Link>
+                    <Link className="arrow-link" to="/contact" aria-label={`Enquire about ${project.title}`}>{lang === 'my' ? 'ဒီလို ပရောဂျက်တစ်ခု စတင်ရန်' : 'Start a project like this'} <ArrowUpRight size={17} /></Link>
                   </div>
                 </div>
               </div>
@@ -59,9 +71,9 @@ export default function WorkPage() {
 
       <section className="contact-cta section-pad">
         <div className="contact-cta-inner">
-          <p className="eyebrow eyebrow-light"><span className="orange-dot" /> Next</p>
-          <h2>Have a project<br />in mind?</h2>
-          <Link className="button button-light" to="/contact">Start a conversation <ArrowDownRight size={17} /></Link>
+          <p className="eyebrow eyebrow-light"><span className="orange-dot" /> {lang === 'my' ? 'နောက်တစ်ဆင့်' : 'Next'}</p>
+          <h2>{lang === 'my' ? <>ပရောဂျက်တစ်ခု<br />စိတ်ကူးရှိပါသလား။</> : <>Have a project<br />in mind?</>}</h2>
+          <Link className="button button-light" to="/contact">{lang === 'my' ? 'စကားပြောစတင်ရန်' : 'Start a conversation'} <ArrowDownRight size={17} /></Link>
         </div>
       </section>
     </>

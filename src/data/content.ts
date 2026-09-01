@@ -1,7 +1,19 @@
+import type { Lang } from '@/lib/LanguageContext';
 import nexusVisual from '@/assets/project-nexus.jpg';
 import zawWinHtunVisual from '@/assets/project-zawwinhtun.jpg';
 import pawVisual from '@/assets/project-paw.jpg';
 import aureliaVisual from '@/assets/project-aurelia.jpg';
+
+/** Merges a Myanmar translation (keyed by `key`) over an English item when lang is 'my'. Falls back to English for any field the translation doesn't cover. */
+function applyLang<T extends Record<string, unknown>>(
+  items: T[],
+  key: keyof T,
+  translations: Record<string, Partial<T>>,
+  lang: Lang
+): T[] {
+  if (lang !== 'my') return items;
+  return items.map((item) => ({ ...item, ...(translations[String(item[key])] ?? {}) }));
+}
 
 export type Project = {
   number: string;
@@ -72,6 +84,37 @@ export const projects: Project[] = [
   },
 ];
 
+const projectsMy: Record<string, Partial<Project>> = {
+  'nexus-platform': {
+    category: 'ထုတ်ကုန် / ပလက်ဖောင်း',
+    description: 'ရှုပ်ထွေးတဲ့ အလုပ်များကို ရိုးရှင်းစွာ ဖြစ်စေရန် တည်ဆောက်ထားသော ပလက်ဖောင်းတစ်ခုအတွက် ပိုမိုရှင်းလင်းသော ဒစ်ဂျစ်တယ် နေအိမ်တစ်ခု။',
+    longDescription: 'ရှုပ်ထွေးပြီး တစ်ခုနှင့်တစ်ခု ဆက်စပ်နေသော အလုပ်များသည် ဆူညံနေသကဲ့သို့ ခံစားရတတ်ပါသည် — panel များ၊ ကိန်းဂဏန်းများ၊ တစ်ဦးတည်း ထိန်းချုပ်နိုင်သည်ထက် ပိုမို အရေးပေါ်ဖြစ်လာသည်များ။ Nexus ၏ အခြေခံအယူအဆမှာ ထိုနှင့် ဆန့်ကျင်ဘက် — အောက်ခံအလုပ်များ ဆူညံနေသော်လည်း တိတ်ဆိတ်နေသည့် interface တစ်ခုကို ဒီဇိုင်းဆွဲရန်ဖြစ်သည်။\n\nNexus သည် အဖွဲ့အစည်းများအား ရှုပ်ထွေးသော အလုပ်များကို လမ်းကြောင်းမပျောက်ဘဲ စီမံခန့်ခွဲနိုင်ရန် ကူညီပေးသော ပလက်ဖောင်း ထုတ်ကုန်တစ်ခုဖြစ်သည်။ ကျွန်တော်သည် interface ဒီဇိုင်းနှင့် front-end တည်ဆောက်မှုကို ဦးဆောင်ခဲ့ပြီး၊ ရှင်းလင်းသော အချက်အလက် အဆင့်ဆင့်စီစဉ်မှု၊ နေရာလွတ်များစွာ ချန်ထားမှု၊ ဒေတာကိုသာ အဓိကထားပြသပေးသည့် ချုပ်ထိန်းထားသော ရုပ်ပုံဗန်းကို အလေးထားခဲ့သည်။ ရလဒ်မှာ software တစ်ခုလို မဟုတ်ဘဲ စနစ်တကျရှိသော စားပွဲတစ်ခုကဲ့သို့ ခံစားရသည့် dashboard အတွေ့အကြုံဖြစ်သည်။ ဤပရောဂျက်သည် NDA လက်မှတ်ရေးထိုးထားခြင်းကြောင့် client အမည်ကို ဖော်ပြခြင်း (သို့) live site ကို လင့်ခ်တွဲပေးခြင်း မပြုနိုင်ပါ။',
+    status: 'အသုံးပြုနေဆဲ — လျှို့ဝှက်ချက်',
+  },
+  'zaw-win-htun': {
+    category: 'နှစ်သိမ့်ဆွေးနွေးမှု / ဝဘ်ဆိုက်',
+    description: 'အိမ်ခြားနိုင်ငံရပ်ခြားရောက် မြန်မာများအတွက် ခဏရပ်၍ နားထောင်ပေးမည့်၊ နောက်လှမ်းစားလှမ်းရန် ရှာဖွေပေးမည့် ကိုယ်ပိုင်နှင့် နှစ်ဘာသာဖြင့် တည်ဆောက်ထားသော နေရာတစ်ခု။',
+    status: 'အသုံးပြုနေဆဲ',
+    longDescription: 'Zaw Win Htun ထံ ဆက်သွယ်လာသူတစ်ဦးအတွက် ၎င်းသည် မိမိကိုယ်တိုင်ပင် တစ်စုံတစ်ယောက်နှင့် စကားပြောရန် လိုအပ်ကြောင်း ပထမဆုံး အသိအမှတ်ပြုမိသည့် အချိန်ဖြစ်လေ့ရှိသည်။ ဤဝဘ်ဆိုက်၏ တာဝန်တစ်ခုတည်းမှာ တစ်လုံးမျှ စကားမပြောမီ ထိုအချိန်ကို လုံခြုံသည်ဟု ခံစားရအောင် ပြုလုပ်ရန်ဖြစ်သည်။ ၎င်းက ဆုံးဖြတ်ချက် အားလုံးနီးပါးကို ပုံသွင်းပေးခဲ့သည် — ပုံမှန် "ယခုပင် စာရင်းပေးမည်" ဟူသော အလျင်စလိုမှုအစား တိတ်ဆိတ်ငြိမ်သက်သော layout တစ်ခု၊ ပြီးတော့ အင်္ဂလိပ်နှင့် မြန်မာ နှစ်ဘာသာဖြင့် အခြေခံအဆင့်မှစ၍ တည်ဆောက်ထားခြင်း — အကြောင်းမှာ တစ်စုံတစ်ခု တကယ်ပင် ခက်ခဲသောအခါ လူတစ်ဦး ရွေးချယ်မည့် ဘာသာစကားသည် နေ့စဉ်သုံးနေကျ ဘာသာစကားနှင့် မတူတတ်သောကြောင့်ဖြစ်သည်။\n\nZaw Win Htun သည် ဂျပန်နိုင်ငံအပါအဝင် နေရပ်ဝေးရာ ရောက်ရှိနေသော မြန်မာများအတွက် mindfulness နှင့် life coaching ဝန်ဆောင်မှုပေးသည်။ ယုံကြည်မှုကို အသေးစိတ်ချက်များဖြင့် ရရှိရမည်ဖြစ်သောကြောင့်၊ အထူးအားဖြင့် နာမဝိသေသနများဖြင့်မဟုတ်ဘဲ၊ credentials အပိုင်းကို တကယ့် retreat များနှင့် training များအပေါ် အခြေခံ၍ တည်ဆောက်ထားသည်။ လည်ပတ်နေသော ဂျာနယ်တစ်ခုက code ကို လက်ဖြင့်မထိဘဲ စာအသစ်များ ထုတ်ဝေနိုင်စေသည်။',
+  },
+  'paw-and-parcel': {
+    category: 'အီးကွန်မတ်စ် / ကုန်အမှတ်တံဆိပ်',
+    description: 'အလွန်ကောင်းမွန်သော အိမ်မွေးတိရစ္ဆာန်များအတွက် ပိုမိုကောင်းမွန်သည့် ပစ္စည်းများအတွက် နွေးထွေးပျော်ရွှင်ဖွယ် စျေးဝယ်အတွေ့အကြုံ။ ယခုအခါ အွန်လိုင်းတွင် မရှိတော့ပါ။',
+    longDescription: 'အိမ်မွေးတိရစ္ဆာန် ကုန်အမှတ်တံဆိပ်အများစုသည် လမ်းကြောင်းတစ်ခုကို ရွေးချယ်လေ့ရှိသည် — ပညာရှင်ဆန်ပြီး မှတ်မိရန်ခက်ခဲသော ပုံစံ၊ သို့မဟုတ် ကာတွန်းဆန်လွန်းသဖြင့် အဆင့်မြင့်ကြောင်း မခံစားရတော့ခြင်း။ Paw & Parcel သည် ထိုနှစ်ခုကြားတွင် ရပ်တည်ရန် လိုအပ်ခဲ့သည် — ခွေးကို တကယ်ချစ်သူတစ်ဦးက ပြုလုပ်ပေးသကဲ့သို့ ခံစားရလောက်အောင် နွေးထွေးသော်လည်း ရယ်စရာမဖြစ်လွန်းအောင်။\n\nPaw & Parcel သည် စဉ်းစားတွေးခေါ်၍ ပြုလုပ်ထားသော အိမ်မွေးတိရစ္ဆာန် လိုအပ်ချက်များအတွက် အီးကွန်မတ်စ် ကုန်အမှတ်တံဆိပ်ငယ်တစ်ခုဖြစ်သည်။ ကျွန်တော်သည် ကုန်ပစ္စည်း ဓာတ်ပုံရိုက်ကူးမှုကို ညွှန်ကြားပေးခဲ့ပြီး၊ ဆိုင်ရှေ့ဆိုင်ကို ဒီဇိုင်းဆွဲကာ Shopify theme ကို တည်ဆောက်ခဲ့ပြီး၊ အိမ်မွေးတိရစ္ဆာန်များနှင့် ၎င်းတို့ပိုင်ရှင်များကို တန်းတူ ဂရုစိုက်မှုဖြင့် ဆက်ဆံခဲ့သည်။ ဤပရောဂျက်သည် ယခုအခါ အွန်လိုင်းတွင် မရှိတော့သော်လည်း ၎င်း၏ နွေးထွေးမှုနှင့် ချုပ်ထိန်းမှုအတွက် ကျွန်တော် ဂုဏ်ယူမိသည့် လက်ရာတစ်ခု အဖြစ် ကျန်ရှိနေဆဲဖြစ်သည်။',
+    status: 'အွန်လိုင်းတွင် မရှိတော့ပါ',
+  },
+  'aurelia-yachts': {
+    category: 'ပြန်လည်ဒီဇိုင်း အကြံအစည်',
+    description: 'ရေပေါ်ကမ္ဘာတစ်ခုအတွက် တည်ဆောက်ထားသော ပိုမို တိတ်ဆိတ်ငြိမ်သက်၍ ယုံကြည်မှုပြည့်ဝသော ဒစ်ဂျစ်တယ် လမ်းညွှန်ချက်။',
+    longDescription: 'ဇိမ်ခံ ကုန်အမှတ်တံဆိပ်များသည် များလေကောင်းလေဟု မှားယွင်းစွာ ယူဆလေ့ရှိသည် — လှုပ်ရှားမှု ပိုများခြင်း၊ အလှဆင်မှု ပိုများခြင်း၊ အာရုံစိုက်မှုအတွက် ပိုပြိုင်ဆိုင်ခြင်း။ Aurelia Yachts သည် ဆန့်ကျင်ဘက် ယုံကြည်ချက်မှ စတင်ခဲ့သည် — ရှင်းလင်းမှုသည် စစ်မှန်သော ဇိမ်ခံမှုဖြစ်ပြီး၊ တကယ့်လက်ရာဖြင့် တည်ဆောက်ထားသော သင်္ဘောများသည် အသိအမှတ်ပြုခံရရန် အော်ဟစ်စရာ မလိုအပ်ဟူသောအချက်။\n\nAurelia Yachts သည် ဇိမ်ခံ ရွက်လှေ ကုန်အမှတ်တံဆိပ်တစ်ခုအနေဖြင့် အွန်လိုင်းတွင် ယုံကြည်မှုနှင့် ရှုပ်ထွေးမှုနည်းစွာ မိမိကိုယ်ကို မည်သို့ ဖော်ပြနိုင်မည်ကို စူးစမ်းသည့် ပြန်လည်ဒီဇိုင်း အကြံအစည်တစ်ခုဖြစ်သည်။ ယခင် ဒစ်ဂျစ်တယ် ပုံရိပ်သည် ဆူညံပြီး အလုပ်များနေခဲ့သည်၊ ဤအကြံအစည်က အားလုံးကို ပြန်လည်ဖယ်ရှား၍ သင်္ဘောများ၏ လက်ရာကို ဦးစွာ ပြောပြစေမည့် တိတ်ဆိတ်သော အယ်ဒီတာဆန်သည့် layout သို့ ရောက်ရှိစေသည်။ ၎င်းသည် ထုတ်ပြန်ပြီးသား ထုတ်ကုန်တစ်ခုထက် ဦးတည်ချက်တစ်ခုကို စူးစမ်းခြင်းသာ ဖြစ်သည်။',
+    status: 'ပြန်လည်ဒီဇိုင်း အကြံအစည်',
+  },
+};
+
+export function localizedProjects(lang: Lang): Project[] {
+  return applyLang(projects, 'slug', projectsMy, lang);
+}
+
 export type Service = {
   number: string;
   title: string;
@@ -106,6 +149,33 @@ export const services: Service[] = [
   },
 ];
 
+const servicesMy: Record<string, Partial<Service>> = {
+  '01': {
+    title: 'ဝဘ်ဒီဇိုင်း',
+    description: 'မှန်ကန်သော အရာများကို ထင်ရှားစေမည့် ဂရုတစိုက် တွေးထားသော interface များ။',
+    points: ['Interface ဒီဇိုင်း', 'Design system များ', 'Prototype ပြုလုပ်ခြင်း', 'အနုပညာ ညွှန်ကြားမှု'],
+  },
+  '02': {
+    title: 'ဝဘ်ဆိုက် တည်ဆောက်ခြင်း',
+    description: 'ဖွင့်လှစ်ပြီးနောက်လည်း ခံနိုင်ရည်ရှိစေရန် တည်ဆောက်ထားသော မြန်ဆန်၍ ပြောင်းလွယ်ပြင်လွယ်ရှိသော ဝဘ်ဆိုက်များ။',
+    points: ['React & Webflow တည်ဆောက်ခြင်း', 'CMS ချိတ်ဆက်ခြင်း', 'စွမ်းဆောင်ရည် မြှင့်တင်ခြင်း', 'အသုံးပြုနိုင်မှု'],
+  },
+  '03': {
+    title: 'ကုန်အမှတ်တံဆိပ် ညွှန်ကြားမှု',
+    description: 'သင့်လက်ရာကို သင့်ပိုင်ဟု ခံစားရစေမည့် အမြင်ရှုထောင့်တစ်ခု။',
+    points: ['မြင်ကွင်း အထောက်အထား', 'စာလုံးပုံစံ & အရောင်', 'Brand လမ်းညွှန်ချက်များ', 'Asset ဒီဇိုင်း'],
+  },
+  '04': {
+    title: 'ဒစ်ဂျစ်တယ် မဟာဗျူဟာ',
+    description: 'သင်ရှိနေရာမှ သင်ရောက်ချင်ရာသို့ ရှင်းလင်းသော လမ်းကြောင်းတစ်ခု။',
+    points: ['စူးစမ်းလေ့လာမှု', 'အချက်အလက် ဖွဲ့စည်းပုံ', 'အကြောင်းအရာ မဟာဗျူဟာ', 'အစီအစဉ် ချမှတ်ခြင်း'],
+  },
+};
+
+export function localizedServices(lang: Lang): Service[] {
+  return applyLang(services, 'number', servicesMy, lang);
+}
+
 export type PricingPackage = {
   number: string;
   type: string;
@@ -138,7 +208,30 @@ export const pricingPackages: PricingPackage[] = [
   },
 ];
 
+const pricingPackagesMy: Record<string, Partial<PricingPackage>> = {
+  '01': {
+    type: 'Premium တစ်မျက်နှာတည်း / Landing Page',
+    audience: 'ကိုယ်ပိုင် ကုန်အမှတ်တံဆိပ်များ၊ အတိုင်ပင်ခံများ၊ ပွဲအသစ် စတင်ခြင်းများ',
+    speed: '၂ – ၄ ရက်',
+  },
+  '02': {
+    type: 'အခြေခံ လုပ်ငန်းဆိုက် (စာမျက်နှာ ၃–၅ မျက်နှာ)',
+    audience: 'ဒေသတွင်း လုပ်ငန်းများ — ဆေးခန်းများ၊ ကန်ထရိုက်တာများ၊ ရှေ့နေအဖွဲ့များ',
+    speed: '၁ – ၂ ပတ်',
+  },
+  '03': {
+    type: 'PHP ဒေတာဘေ့စ်ပါ ကိုယ်ပိုင် Web App',
+    audience: 'အသစ်စတင်နေသော startup များ၊ ကိုယ်ပိုင် dashboard များ၊ ကုန်ပစ္စည်း စီမံခန့်ခွဲမှု စနစ်များ',
+    speed: '၃ – ၆ ပတ်',
+  },
+};
+
+export function localizedPricingPackages(lang: Lang): PricingPackage[] {
+  return applyLang(pricingPackages, 'number', pricingPackagesMy, lang);
+}
+
 export const maintenanceNote = 'Ongoing maintenance, bug fixes, and updates start at $99/month, scaling to $199/month for larger or more active sites.';
+export const maintenanceNoteMy = 'စဉ်ဆက်မပြတ် ပြုပြင်ထိန်းသိမ်းမှု၊ bug ပြင်ဆင်ခြင်းနှင့် update များကို တစ်လလျှင် $99 မှ စတင်ပြီး၊ ပိုမိုကြီးမား (သို့） အသုံးများသော site များအတွက် တစ်လလျှင် $199 အထိ တိုးမြင့်နိုင်ပါသည်။';
 
 export type ProcessStage = {
   number: string;
@@ -154,6 +247,18 @@ export const processStages: ProcessStage[] = [
   { number: '05', title: 'Launch', description: 'You go live with something useful, ownable, and ready for what comes next.' },
 ];
 
+const processStagesMy: Record<string, Partial<ProcessStage>> = {
+  '01': { title: 'နားထောင်ခြင်း', description: 'သင်သိထားသည်၊ သင်လိုအပ်သည်၊ သင်ပြောင်းလဲလိုသည်များမှ စတင်ပါသည်။' },
+  '02': { title: 'ပုံဖော်ခြင်း', description: 'အတူတကွ သင့်နှင့် အကိုက်ညီဆုံး ခံစားရသော အယူအဆ၊ အသံနှင့် ဦးတည်ချက်ကို ရှာဖွေပါသည်။' },
+  '03': { title: 'ပြုလုပ်ခြင်း', description: 'ထိုဦးတည်ချက်ကို ဂရုတစိုက် တွေးထားသော၊ တုံ့ပြန်မှုကောင်းသော ဒစ်ဂျစ်တယ် အတွေ့အကြုံအဖြစ် ပြောင်းလဲပေးသည်။' },
+  '04': { title: 'ပြန်လည် သုတ်သင်ခြင်း', description: 'သေချာစွာ ကြည့်ရှုပြီး ပိုမိုကောင်းမွန်အောင် ပြင်ဆင်ကာ၊ လက်တွေ့ကမ္ဘာတွင် အလုပ်ဖြစ်ကြောင်း သေချာအောင် လုပ်ဆောင်သည်။' },
+  '05': { title: 'စတင်ဖွင့်လှစ်ခြင်း', description: 'အသုံးဝင်၍ သင်ပိုင်ဆိုင်နိုင်သော၊ နောက်ထပ်ဆက်လက်ဖြစ်ပေါ်မည့်အရာအတွက် အသင့်ဖြစ်နေသော အရာတစ်ခုနှင့် live ဖြစ်သွားသည်။' },
+};
+
+export function localizedProcessStages(lang: Lang): ProcessStage[] {
+  return applyLang(processStages, 'number', processStagesMy, lang);
+}
+
 export type Principle = {
   number: string;
   title: string;
@@ -166,6 +271,16 @@ export const principles: Principle[] = [
   { number: '03', title: 'Build for the long run.', description: 'A website should be a useful tool, not a finished monument. Make it flexible. Make it yours.' },
 ];
 
+const principlesMy: Record<string, Partial<Principle>> = {
+  '01': { title: 'ရှင်းလင်းမှုသည် ရက်ရောမှုပင်။', description: 'ကောင်းမွန်သော ဒီဇိုင်းသည် လူများအတွက် နေရာချထားပေးသည်။ နားလည်ရန်၊ ဆုံးဖြတ်ရန်၊ ယုံကြည်စွာ ရှေ့ဆက်ရန် ကူညီပေးသည်။' },
+  '02': { title: 'အသေးစိတ်ချက်များက ပြောပြသည်။', description: 'သေးငယ်သော ဆုံးဖြတ်ချက်များသည် လူများ မှတ်မိလေ့ရှိသော အရာများ ဖြစ်လေ့ရှိသည်။ ဂရုမစိုက်ရန် သိပ်သေးငယ်သည့် အရာဟူ၍ မရှိပါ။' },
+  '03': { title: 'ကြာရှည်ခံရန် တည်ဆောက်ပါ။', description: 'ဝဘ်ဆိုက်တစ်ခုသည် ပြီးပြည့်စုံသော အထိမ်းအမှတ်တစ်ခု မဟုတ်ဘဲ အသုံးဝင်သော ကိရိယာတစ်ခု ဖြစ်သင့်သည်။ ပြောင်းလွယ်ပြင်လွယ် ဖြစ်စေပါ။ သင့်ပိုင်ဖြစ်စေပါ။' },
+};
+
+export function localizedPrinciples(lang: Lang): Principle[] {
+  return applyLang(principles, 'number', principlesMy, lang);
+}
+
 export const navItems: [string, string][] = [
   ['Work', 'work'],
   ['Services', 'services'],
@@ -174,6 +289,19 @@ export const navItems: [string, string][] = [
   ['Journal', 'journal'],
   ['Contact', 'contact'],
 ];
+
+const navItemsMy: [string, string][] = [
+  ['လက်ရာများ', 'work'],
+  ['ဝန်ဆောင်မှုများ', 'services'],
+  ['လုပ်ငန်းစဉ်', 'process'],
+  ['အကြောင်း', 'about'],
+  ['ဂျာနယ်', 'journal'],
+  ['ဆက်သွယ်ရန်', 'contact'],
+];
+
+export function localizedNavItems(lang: Lang): [string, string][] {
+  return lang === 'my' ? navItemsMy : navItems;
+}
 
 export const contactEmail = 'zaw@theniche.dev';
 export const whatsappUrl = 'https://wa.me/66816194875';
