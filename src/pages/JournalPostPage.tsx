@@ -87,11 +87,6 @@ export default function JournalPostPage() {
           <span>{readingTime(post.content, lang)}</span>
         </div>
 
-        {post.translation_slug && (
-          <Link className="translation-link" to={`/journal/${post.translation_slug}`}>
-            {post.lang === 'en' ? 'ဖတ်ရန် — မြန်မာဘာသာ' : 'Read in English'} <ArrowUpRight size={14} />
-          </Link>
-        )}
         <div className="journal-body" lang={post.lang}>
           {paragraphs.map((paragraph, index) => (
             <p key={index}>{paragraph}</p>

@@ -59,11 +59,6 @@ export default function JournalPage() {
           intro={lang === 'my' ? 'ဒီနေရာမှာ ဖြည့်စွက်စာမရှိပါ — ဖတ်ရသင့်သောအရာသာ ပါဝင်ပါသည်။' : "Nothing here is filler — only what's worth reading."}
         />
 
-        <div className="lang-toggle">
-          <button type="button" className={lang === 'en' ? 'active' : ''} onClick={() => setLang('en')}>English</button>
-          <button type="button" className={lang === 'my' ? 'active' : ''} onClick={() => setLang('my')}>မြန်မာ</button>
-        </div>
-
         {failed && <p className="page-intro">{lang === 'my' ? 'ဂျာနယ်ကို ယခု ဖွင့်၍မရပါ။ ခဏနေ ထပ်စမ်းကြည့်ပါ။' : "Couldn't load the journal right now. Try again shortly."}</p>}
         {!failed && posts === null && <p className="page-intro">{lang === 'my' ? 'ဖွင့်နေသည်…' : 'Loading…'}</p>}
         {!failed && posts && posts.length === 0 && <p className="page-intro">{lang === 'my' ? 'ဘာမှ မထုတ်ဝေရသေးပါ — ခဏနေမှ ပြန်ကြည့်ပါ။' : 'Nothing published yet — check back soon.'}</p>}
