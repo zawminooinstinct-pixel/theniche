@@ -4,6 +4,7 @@ import { ArrowUpRight } from 'lucide-react';
 import SectionHeading from '@/components/SectionHeading';
 import { usePageTitle } from '@/hooks/usePageTitle';
 import { useLanguage } from '@/lib/LanguageContext';
+import { formatDate } from '@/lib/formatDate';
 
 type PostSummary = { title: string; slug: string; excerpt: string; lang: 'en' | 'my'; updated_at: string };
 
@@ -69,11 +70,17 @@ export default function JournalPage() {
 
         {posts && posts.length > 0 && (
           <div className="journal-list" lang={lang}>
-            {posts.map((post) => (
+            {posts.map((post, index) => (
               <Link className="journal-item" key={post.slug} to={`/journal/${post.slug}`}>
-                <h3>{post.title}</h3>
-                {post.excerpt && <p>{post.excerpt}</p>}
-                <span className="arrow-link">{lang === 'my' ? 'ဖတ်ရန်' : 'Read'} <ArrowUpRight size={15} /></span>
+                <span className="journal-item-number">{String(index + 1).padStart(2, '0')}</span>
+                <div>
+                  <h3>{post.title}</h3>
+                  {post.excerpt && <p>{post.excerpt}</p>}
+                  <div className="journal-item-meta">
+                    <span>{formatDate(post.updated_at, lang)}</span>
+                    <span className="arrow-link">{lang === 'my' ? 'ဖတ်ရန်' : 'Read'} <ArrowUpRight size={15} /></span>
+                  </div>
+                </div>
               </Link>
             ))}
           </div>

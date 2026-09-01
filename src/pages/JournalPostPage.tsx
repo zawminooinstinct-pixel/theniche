@@ -3,6 +3,7 @@ import { useParams, Link } from 'react-router-dom';
 import { ArrowDownRight, ArrowUpRight } from 'lucide-react';
 import { usePageTitle } from '@/hooks/usePageTitle';
 import { useLanguage } from '@/lib/LanguageContext';
+import { formatDate, readingTime } from '@/lib/formatDate';
 
 type Post = {
   title: string;
@@ -58,6 +59,11 @@ export default function JournalPostPage() {
     );
   }
 
+  // Content is authored as plain text in the admin panel — a paragraph
+  // break can be a blank line (\n\n) or just a single Enter press (\n),
+  // so split on any run of newlines rather than requiring the blank line.
+  const paragraphs = post.content.split(/\n+/).map((p) => p.trim()).filter(Boolean);
+
   return (
     <>
       <section className="page-hero section-pad">
@@ -66,13 +72,18 @@ export default function JournalPostPage() {
       </section>
 
       <section className="project-detail-section section-pad">
+        <div className="journal-post-meta">
+          <span>{formatDate(post.updated_at, lang)}</span>
+          <span>{readingTime(post.content, lang)}</span>
+        </div>
+
         {post.translation_slug && (
           <Link className="translation-link" to={`/journal/${post.translation_slug}`}>
             {post.lang === 'en' ? 'ဖတ်ရန် — မြန်မာဘာသာ' : 'Read in English'} <ArrowUpRight size={14} />
           </Link>
         )}
         <div className="journal-body" lang={post.lang}>
-          {post.content.split(/\n{2,}/).map((paragraph, index) => (
+          {paragraphs.map((paragraph, index) => (
             <p key={index}>{paragraph}</p>
           ))}
         </div>
