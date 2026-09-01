@@ -5,7 +5,7 @@ require_login();
 
 $pdo = get_db();
 $id = isset($_GET['id']) ? (int) $_GET['id'] : (isset($_POST['id']) ? (int) $_POST['id'] : 0);
-$post = ['title' => '', 'slug' => '', 'excerpt' => '', 'content' => '', 'published' => 0, 'lang' => 'en', 'translation_slug' => ''];
+$post = ['title' => '', 'slug' => '', 'excerpt' => '', 'content' => '', 'published' => 0, 'lang' => 'en', 'translation_slug' => '', 'updated_at' => date('Y-m-d H:i:s')];
 $error = '';
 
 if ($id) {
@@ -41,23 +41,36 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $translationSlug = trim($_POST['translation_slug'] ?? '');
     $translationSlug = $translationSlug === '' ? null : $translationSlug;
 
+    // Published date is editable (defaults to "now" for a brand-new post,
+    // but existing posts can be backdated or corrected) instead of always
+    // being silently stamped to the moment of saving.
+    $publishedDateInput = trim($_POST['published_date'] ?? '');
+    $publishedDate = date('Y-m-d');
+    if ($publishedDateInput !== '') {
+        $parsed = DateTime::createFromFormat('Y-m-d', $publishedDateInput);
+        if ($parsed !== false) {
+            $publishedDate = $parsed->format('Y-m-d');
+        }
+    }
+    $updatedAt = $publishedDate . ' 00:00:00';
+
     if ($title === '' || $content === '') {
         $error = 'Title and content are required.';
-        $post = compact('title', 'slug', 'excerpt', 'content', 'published', 'lang', 'translation_slug');
+        $post = compact('title', 'slug', 'excerpt', 'content', 'published', 'lang', 'translation_slug') + ['updated_at' => $updatedAt];
     } else {
         try {
             if ($id) {
-                $stmt = $pdo->prepare('UPDATE posts SET title=?, slug=?, excerpt=?, content=?, published=?, lang=?, translation_slug=?, updated_at=NOW() WHERE id=?');
-                $stmt->execute([$title, $slug, $excerpt, $content, $published, $lang, $translationSlug, $id]);
+                $stmt = $pdo->prepare('UPDATE posts SET title=?, slug=?, excerpt=?, content=?, published=?, lang=?, translation_slug=?, updated_at=? WHERE id=?');
+                $stmt->execute([$title, $slug, $excerpt, $content, $published, $lang, $translationSlug, $updatedAt, $id]);
             } else {
-                $stmt = $pdo->prepare('INSERT INTO posts (title, slug, excerpt, content, published, lang, translation_slug) VALUES (?, ?, ?, ?, ?, ?, ?)');
-                $stmt->execute([$title, $slug, $excerpt, $content, $published, $lang, $translationSlug]);
+                $stmt = $pdo->prepare('INSERT INTO posts (title, slug, excerpt, content, published, lang, translation_slug, updated_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?)');
+                $stmt->execute([$title, $slug, $excerpt, $content, $published, $lang, $translationSlug, $updatedAt]);
             }
             header('Location: dashboard.php');
             exit;
         } catch (PDOException $e) {
             $error = str_contains($e->getMessage(), 'Duplicate') ? 'That slug is already used by another post — pick a different one.' : 'Could not save the post.';
-            $post = compact('title', 'slug', 'excerpt', 'content', 'published', 'lang', 'translation_slug');
+            $post = compact('title', 'slug', 'excerpt', 'content', 'published', 'lang', 'translation_slug') + ['updated_at' => $updatedAt];
         }
     }
 }
@@ -93,6 +106,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
       <label>Excerpt (shown on the journal list page)<textarea name="excerpt" rows="2"><?= htmlspecialchars($post['excerpt']) ?></textarea></label>
       <label>Content — leave a blank line between paragraphs<textarea name="content" rows="18" required><?= htmlspecialchars($post['content']) ?></textarea></label>
       <label>Translation slug (optional — the slug of this post's English/Myanmar counterpart, if one exists, so readers can switch language)<input type="text" name="translation_slug" value="<?= htmlspecialchars($post['translation_slug'] ?? '') ?>"></label>
+      <label>Published date (shown on the journal list and post page)<input type="date" name="published_date" value="<?= htmlspecialchars(substr($post['updated_at'] ?? date('Y-m-d H:i:s'), 0, 10)) ?>"></label>
       <label class="admin-checkbox"><input type="checkbox" name="published" <?= $post['published'] ? 'checked' : '' ?>> Published (visible on the live site)</label>
       <button type="submit">Save</button>
     </form>
