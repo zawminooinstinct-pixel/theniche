@@ -16,6 +16,14 @@ CREATE TABLE IF NOT EXISTS posts (
   excerpt TEXT,
   content LONGTEXT NOT NULL,
   published TINYINT(1) NOT NULL DEFAULT 0,
+  lang VARCHAR(5) NOT NULL DEFAULT 'en',
+  translation_slug VARCHAR(255) NULL,
   created_at DATETIME DEFAULT CURRENT_TIMESTAMP,
   updated_at DATETIME DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+
+-- If you already created the posts table before lang/translation_slug
+-- existed, run this instead of the CREATE TABLE above:
+--
+-- ALTER TABLE posts ADD COLUMN lang VARCHAR(5) NOT NULL DEFAULT 'en' AFTER published;
+-- ALTER TABLE posts ADD COLUMN translation_slug VARCHAR(255) NULL AFTER lang;

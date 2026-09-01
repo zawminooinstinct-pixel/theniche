@@ -5,7 +5,7 @@ require_login();
 
 $pdo = get_db();
 $id = isset($_GET['id']) ? (int) $_GET['id'] : (isset($_POST['id']) ? (int) $_POST['id'] : 0);
-$post = ['title' => '', 'slug' => '', 'excerpt' => '', 'content' => '', 'published' => 0];
+$post = ['title' => '', 'slug' => '', 'excerpt' => '', 'content' => '', 'published' => 0, 'lang' => 'en', 'translation_slug' => ''];
 $error = '';
 
 if ($id) {
@@ -28,28 +28,36 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     csrf_check();
     $title = trim($_POST['title'] ?? '');
     $slugInput = trim($_POST['slug'] ?? '');
+    // Myanmar titles slugify to nothing (non-Latin script), so fall back to a
+    // timestamp-based slug when that happens instead of failing validation.
     $slug = slugify($slugInput !== '' ? $slugInput : $title);
+    if ($slug === '') {
+        $slug = 'post-' . date('Ymd-His');
+    }
     $excerpt = trim($_POST['excerpt'] ?? '');
     $content = trim($_POST['content'] ?? '');
     $published = isset($_POST['published']) ? 1 : 0;
+    $lang = ($_POST['lang'] ?? 'en') === 'my' ? 'my' : 'en';
+    $translationSlug = trim($_POST['translation_slug'] ?? '');
+    $translationSlug = $translationSlug === '' ? null : $translationSlug;
 
-    if ($title === '' || $content === '' || $slug === '') {
+    if ($title === '' || $content === '') {
         $error = 'Title and content are required.';
-        $post = compact('title', 'slug', 'excerpt', 'content', 'published');
+        $post = compact('title', 'slug', 'excerpt', 'content', 'published', 'lang', 'translation_slug');
     } else {
         try {
             if ($id) {
-                $stmt = $pdo->prepare('UPDATE posts SET title=?, slug=?, excerpt=?, content=?, published=?, updated_at=NOW() WHERE id=?');
-                $stmt->execute([$title, $slug, $excerpt, $content, $published, $id]);
+                $stmt = $pdo->prepare('UPDATE posts SET title=?, slug=?, excerpt=?, content=?, published=?, lang=?, translation_slug=?, updated_at=NOW() WHERE id=?');
+                $stmt->execute([$title, $slug, $excerpt, $content, $published, $lang, $translationSlug, $id]);
             } else {
-                $stmt = $pdo->prepare('INSERT INTO posts (title, slug, excerpt, content, published) VALUES (?, ?, ?, ?, ?)');
-                $stmt->execute([$title, $slug, $excerpt, $content, $published]);
+                $stmt = $pdo->prepare('INSERT INTO posts (title, slug, excerpt, content, published, lang, translation_slug) VALUES (?, ?, ?, ?, ?, ?, ?)');
+                $stmt->execute([$title, $slug, $excerpt, $content, $published, $lang, $translationSlug]);
             }
             header('Location: dashboard.php');
             exit;
         } catch (PDOException $e) {
             $error = str_contains($e->getMessage(), 'Duplicate') ? 'That slug is already used by another post — pick a different one.' : 'Could not save the post.';
-            $post = compact('title', 'slug', 'excerpt', 'content', 'published');
+            $post = compact('title', 'slug', 'excerpt', 'content', 'published', 'lang', 'translation_slug');
         }
     }
 }
@@ -74,10 +82,17 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     <form method="post" class="admin-form">
       <input type="hidden" name="id" value="<?= (int) $id ?>">
       <input type="hidden" name="csrf_token" value="<?= csrf_token() ?>">
+      <label>Language
+        <select name="lang">
+          <option value="en" <?= $post['lang'] === 'en' ? 'selected' : '' ?>>English</option>
+          <option value="my" <?= $post['lang'] === 'my' ? 'selected' : '' ?>>Myanmar</option>
+        </select>
+      </label>
       <label>Title<input type="text" name="title" required value="<?= htmlspecialchars($post['title']) ?>"></label>
-      <label>Slug (used in the URL — leave blank to auto-generate from the title)<input type="text" name="slug" value="<?= htmlspecialchars($post['slug']) ?>"></label>
+      <label>Slug (used in the URL — leave blank to auto-generate from the title. Myanmar titles need a slug typed manually, e.g. "post-name-my")<input type="text" name="slug" value="<?= htmlspecialchars($post['slug']) ?>"></label>
       <label>Excerpt (shown on the journal list page)<textarea name="excerpt" rows="2"><?= htmlspecialchars($post['excerpt']) ?></textarea></label>
       <label>Content — leave a blank line between paragraphs<textarea name="content" rows="18" required><?= htmlspecialchars($post['content']) ?></textarea></label>
+      <label>Translation slug (optional — the slug of this post's English/Myanmar counterpart, if one exists, so readers can switch language)<input type="text" name="translation_slug" value="<?= htmlspecialchars($post['translation_slug'] ?? '') ?>"></label>
       <label class="admin-checkbox"><input type="checkbox" name="published" <?= $post['published'] ? 'checked' : '' ?>> Published (visible on the live site)</label>
       <button type="submit">Save</button>
     </form>

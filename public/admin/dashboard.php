@@ -3,7 +3,7 @@ require_once __DIR__ . '/../includes/db.php';
 require_once __DIR__ . '/includes/auth.php';
 require_login();
 
-$posts = get_db()->query('SELECT id, title, published, updated_at FROM posts ORDER BY updated_at DESC')->fetchAll();
+$posts = get_db()->query('SELECT id, title, published, lang, updated_at FROM posts ORDER BY updated_at DESC')->fetchAll();
 ?>
 <!doctype html>
 <html lang="en">
@@ -22,11 +22,12 @@ $posts = get_db()->query('SELECT id, title, published, updated_at FROM posts ORD
   <main class="admin-main">
     <h1>Journal posts</h1>
     <table class="admin-table">
-      <thead><tr><th>Title</th><th>Status</th><th>Updated</th><th></th></tr></thead>
+      <thead><tr><th>Title</th><th>Lang</th><th>Status</th><th>Updated</th><th></th></tr></thead>
       <tbody>
         <?php foreach ($posts as $post): ?>
         <tr>
           <td><?= htmlspecialchars($post['title']) ?></td>
+          <td><?= $post['lang'] === 'my' ? 'Myanmar' : 'English' ?></td>
           <td><?= $post['published'] ? 'Published' : 'Draft' ?></td>
           <td><?= htmlspecialchars($post['updated_at']) ?></td>
           <td>
@@ -39,7 +40,7 @@ $posts = get_db()->query('SELECT id, title, published, updated_at FROM posts ORD
           </td>
         </tr>
         <?php endforeach; ?>
-        <?php if (!$posts): ?><tr><td colspan="4">No posts yet — start with "New post" above.</td></tr><?php endif; ?>
+        <?php if (!$posts): ?><tr><td colspan="5">No posts yet — start with "New post" above.</td></tr><?php endif; ?>
       </tbody>
     </table>
   </main>

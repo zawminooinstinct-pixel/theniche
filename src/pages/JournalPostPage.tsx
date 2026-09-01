@@ -3,7 +3,15 @@ import { useParams, Link } from 'react-router-dom';
 import { ArrowDownRight, ArrowUpRight } from 'lucide-react';
 import { usePageTitle } from '@/hooks/usePageTitle';
 
-type Post = { title: string; slug: string; excerpt: string; content: string; updated_at: string };
+type Post = {
+  title: string;
+  slug: string;
+  excerpt: string;
+  content: string;
+  lang: 'en' | 'my';
+  translation_slug: string | null;
+  updated_at: string;
+};
 
 export default function JournalPostPage() {
   const { slug } = useParams();
@@ -48,11 +56,16 @@ export default function JournalPostPage() {
     <>
       <section className="page-hero section-pad">
         <p className="eyebrow"><span className="orange-dot" /> Journal</p>
-        <h1>{post.title}</h1>
+        <h1 lang={post.lang}>{post.title}</h1>
       </section>
 
       <section className="project-detail-section section-pad">
-        <div className="journal-body">
+        {post.translation_slug && (
+          <Link className="translation-link" to={`/journal/${post.translation_slug}`}>
+            {post.lang === 'en' ? 'ဖတ်ရန် — မြန်မာဘာသာ' : 'Read in English'} <ArrowUpRight size={14} />
+          </Link>
+        )}
+        <div className="journal-body" lang={post.lang}>
           {post.content.split(/\n{2,}/).map((paragraph, index) => (
             <p key={index}>{paragraph}</p>
           ))}

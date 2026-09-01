@@ -6,7 +6,7 @@ header('Content-Type: application/json; charset=utf-8');
 $pdo = get_db();
 
 if (isset($_GET['slug'])) {
-    $stmt = $pdo->prepare('SELECT title, slug, excerpt, content, updated_at FROM posts WHERE slug = ? AND published = 1');
+    $stmt = $pdo->prepare('SELECT title, slug, excerpt, content, lang, translation_slug, updated_at FROM posts WHERE slug = ? AND published = 1');
     $stmt->execute([$_GET['slug']]);
     $post = $stmt->fetch();
 
@@ -20,5 +20,7 @@ if (isset($_GET['slug'])) {
     exit;
 }
 
-$posts = $pdo->query('SELECT title, slug, excerpt, updated_at FROM posts WHERE published = 1 ORDER BY updated_at DESC')->fetchAll();
-echo json_encode($posts);
+$lang = ($_GET['lang'] ?? 'en') === 'my' ? 'my' : 'en';
+$stmt = $pdo->prepare('SELECT title, slug, excerpt, lang, updated_at FROM posts WHERE published = 1 AND lang = ? ORDER BY updated_at DESC');
+$stmt->execute([$lang]);
+echo json_encode($stmt->fetchAll());

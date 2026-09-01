@@ -17,7 +17,7 @@ h1 { margin:0 0 24px; font-size:26px; letter-spacing:-.02em; }
 .admin-main { max-width:900px; margin:0 auto; padding:36px 24px 80px; }
 
 form label { display:block; margin-bottom:16px; font-size:13px; font-weight:600; color:var(--muted); }
-form input[type="text"], form input[type="password"], form textarea {
+form input[type="text"], form input[type="password"], form textarea, form select {
   display:block; width:100%; margin-top:6px; padding:10px 12px;
   border:1px solid var(--line); border-radius:6px; background:var(--white);
   color:var(--ink); font-family:inherit; font-size:14px;
