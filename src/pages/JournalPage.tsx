@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { Link } from 'react-router-dom';
+import { Link, useSearchParams } from 'react-router-dom';
 import { ArrowUpRight } from 'lucide-react';
 import SectionHeading from '@/components/SectionHeading';
 import { usePageTitle } from '@/hooks/usePageTitle';
@@ -9,9 +9,16 @@ type Lang = 'en' | 'my';
 
 export default function JournalPage() {
   usePageTitle('Journal', 'Notes on web design, development, and building things that last, from TheNiche.');
-  const [lang, setLang] = useState<Lang>('en');
+  const [searchParams, setSearchParams] = useSearchParams();
+  const initialLang: Lang = searchParams.get('lang') === 'my' ? 'my' : 'en';
+  const [lang, setLang] = useState<Lang>(initialLang);
   const [posts, setPosts] = useState<PostSummary[] | null>(null);
   const [failed, setFailed] = useState(false);
+
+  const changeLang = (next: Lang) => {
+    setLang(next);
+    setSearchParams(next === 'en' ? {} : { lang: next }, { replace: true });
+  };
 
   useEffect(() => {
     setPosts(null);
@@ -37,8 +44,8 @@ export default function JournalPage() {
         <SectionHeading number="07" label="Journal" intro="Nothing here is filler — only what's worth reading." />
 
         <div className="lang-toggle">
-          <button type="button" className={lang === 'en' ? 'active' : ''} onClick={() => setLang('en')}>English</button>
-          <button type="button" className={lang === 'my' ? 'active' : ''} onClick={() => setLang('my')}>မြန်မာ</button>
+          <button type="button" className={lang === 'en' ? 'active' : ''} onClick={() => changeLang('en')}>English</button>
+          <button type="button" className={lang === 'my' ? 'active' : ''} onClick={() => changeLang('my')}>မြန်မာ</button>
         </div>
 
         {failed && <p className="page-intro">Couldn't load the journal right now. Try again shortly.</p>}
