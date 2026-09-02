@@ -240,7 +240,7 @@ export type ProcessStage = {
 };
 
 export const processStages: ProcessStage[] = [
-  { number: '01', title: 'Listen', description: 'We start with what you know, what you need, and what you want to change.' },
+  { number: '01', title: 'Listen', description: "We start with your actual goal — then talk honestly about budget and timeline, including where your site gets hosted, since cheap and fast aren't always the same thing." },
   { number: '02', title: 'Shape', description: 'Together, we find the idea, voice, and direction that feels most like you.' },
   { number: '03', title: 'Make', description: 'I turn that direction into a considered, responsive digital experience.' },
   { number: '04', title: 'Refine', description: 'We look closely, make it better, and make sure it works in the real world.' },
@@ -248,7 +248,7 @@ export const processStages: ProcessStage[] = [
 ];
 
 const processStagesMy: Record<string, Partial<ProcessStage>> = {
-  '01': { title: 'နားထောင်ခြင်း', description: 'သင်သိထားသည်၊ သင်လိုအပ်သည်၊ သင်ပြောင်းလဲလိုသည်များမှ စတင်ပါသည်။' },
+  '01': { title: 'နားထောင်ခြင်း', description: 'သင့်ရဲ့ တကယ့် ရည်မှန်းချက်ကနေ စတင်ပါတယ် — ပြီးရင် ဘတ်ဂျက်နဲ့ အချိန်ဇယားအကြောင်း ရိုးသားစွာ ဆွေးနွေးပါတယ်၊ ဆိုက်ကို ဘယ်မှာ hosting လုပ်မလဲဆိုတာပါ အပါအဝင်ပေါ့ — ဈေးချိုတာနဲ့ မြန်တာက အမြဲတမ်း တူညီတာ မဟုတ်လို့ပါ။' },
   '02': { title: 'ပုံဖော်ခြင်း', description: 'အတူတကွ သင့်နှင့် အကိုက်ညီဆုံး ခံစားရသော အယူအဆ၊ အသံနှင့် ဦးတည်ချက်ကို ရှာဖွေပါသည်။' },
   '03': { title: 'ပြုလုပ်ခြင်း', description: 'ထိုဦးတည်ချက်ကို ဂရုတစိုက် တွေးထားသော၊ တုံ့ပြန်မှုကောင်းသော ဒစ်ဂျစ်တယ် အတွေ့အကြုံအဖြစ် ပြောင်းလဲပေးသည်။' },
   '04': { title: 'ပြန်လည် သုတ်သင်ခြင်း', description: 'သေချာစွာ ကြည့်ရှုပြီး ပိုမိုကောင်းမွန်အောင် ပြင်ဆင်ကာ၊ လက်တွေ့ကမ္ဘာတွင် အလုပ်ဖြစ်ကြောင်း သေချာအောင် လုပ်ဆောင်သည်။' },
@@ -266,15 +266,15 @@ export type Principle = {
 };
 
 export const principles: Principle[] = [
-  { number: '01', title: 'Clarity is generous.', description: 'Good design makes room for people. It helps them understand, decide, and move with confidence.' },
+  { number: '01', title: 'Start ugly. Just start.', description: "Don't be afraid of shipping something rough — be afraid of never shipping at all because you're worried what people will think. Start first, improve after." },
   { number: '02', title: 'Details do the talking.', description: 'The small decisions are often the ones people remember. Nothing is too minor to care about.' },
-  { number: '03', title: 'Build for the long run.', description: 'A website should be a useful tool, not a finished monument. Make it flexible. Make it yours.' },
+  { number: '03', title: 'Build for the long run.', description: "A website should earn its keep, not sit as a finished monument. I'd rather ship something real and improve it through actual use than keep polishing something no one's tried yet." },
 ];
 
 const principlesMy: Record<string, Partial<Principle>> = {
-  '01': { title: 'ရှင်းလင်းမှုသည် ရက်ရောမှုပင်။', description: 'ကောင်းမွန်သော ဒီဇိုင်းသည် လူများအတွက် နေရာချထားပေးသည်။ နားလည်ရန်၊ ဆုံးဖြတ်ရန်၊ ယုံကြည်စွာ ရှေ့ဆက်ရန် ကူညီပေးသည်။' },
+  '01': { title: 'အရင်ဆုံး စတင်ပါ။ လှချောနေဖို့ မလို။', description: 'အကုန်လုံး မပြီးမီ မစတင်ဖြစ်မှာကို မကြောက်ပါနဲ့ — တခြားသူတွေ ဘာထင်မလဲဆိုတာ စိုးရိမ်ပြီး လုံးဝ မစတင်ဖြစ်မှာကိုသာ ကြောက်ပါ။ အရင်စမ်း၊ နောက်မှ တိုးတက်အောင် လုပ်ပါ။' },
   '02': { title: 'အသေးစိတ်ချက်များက ပြောပြသည်။', description: 'သေးငယ်သော ဆုံးဖြတ်ချက်များသည် လူများ မှတ်မိလေ့ရှိသော အရာများ ဖြစ်လေ့ရှိသည်။ ဂရုမစိုက်ရန် သိပ်သေးငယ်သည့် အရာဟူ၍ မရှိပါ။' },
-  '03': { title: 'ကြာရှည်ခံရန် တည်ဆောက်ပါ။', description: 'ဝဘ်ဆိုက်တစ်ခုသည် ပြီးပြည့်စုံသော အထိမ်းအမှတ်တစ်ခု မဟုတ်ဘဲ အသုံးဝင်သော ကိရိယာတစ်ခု ဖြစ်သင့်သည်။ ပြောင်းလွယ်ပြင်လွယ် ဖြစ်စေပါ။ သင့်ပိုင်ဖြစ်စေပါ။' },
+  '03': { title: 'ကြာရှည်ခံရန် တည်ဆောက်ပါ။', description: 'ဝဘ်ဆိုက်တစ်ခုသည် ပြီးပြည့်စုံသော အထိမ်းအမှတ်တစ်ခု အဖြစ် ရပ်နေမည့်အစား၊ အသုံးဝင်မှုကို သက်သေပြသင့်သည်။ ဘယ်သူမှ မသုံးကြည့်ရသေးတဲ့ အရာကို ဆက်ပြီး ချောမွေ့အောင်လုပ်နေမည့်အစား၊ တကယ့်အရာတစ်ခုကို စတင်ပြီး တကယ့်အသုံးပြုမှုမှတဆင့် တိုးတက်အောင် လုပ်ချင်ပါတယ်။' },
 };
 
 export function localizedPrinciples(lang: Lang): Principle[] {
