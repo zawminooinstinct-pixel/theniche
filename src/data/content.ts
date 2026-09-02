@@ -1,7 +1,7 @@
 import type { Lang } from '@/lib/LanguageContext';
 import nexusVisual from '@/assets/project-nexus.jpg';
 import zawWinHtunVisual from '@/assets/project-zawwinhtun.jpg';
-import pawVisual from '@/assets/project-paw.jpg';
+import pawVisual from '@/assets/project-petsheaven.jpg';
 import aureliaVisual from '@/assets/project-aurelia.jpg';
 
 /** Merges a Myanmar translation (keyed by `key`) over an English item when lang is 'my'. Falls back to English for any field the translation doesn't cover. */
