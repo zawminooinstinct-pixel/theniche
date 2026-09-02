@@ -3,7 +3,8 @@
 @tailwind components;
 @tailwind utilities;
 
-:root { --navy:#132a3a; --navy-deep:#0c202e; --ivory:#f4f0e8; --surface:#ebe6dc; --ink:#15232b; --muted:#66747a; --line:#d3cfc5; --orange:#ef6b3e; --white:#fffdf8; }
+/* Palette: cream (dominant) / cocoa (secondary — dark sections + body text) / orange (accent, unchanged) / teal (functional accent). Variable names kept as-is to avoid touching every call site. */
+:root { --navy:#562c2c; --navy-deep:#3b1e1e; --ivory:#f5dfbb; --surface:#ebd5b1; --ink:#3b1e1e; --muted:#8c6f56; --line:#e2c79a; --orange:#ef6b3e; --white:#f5dfbb; --teal:#0e9594; --teal-deep:#127475; }
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
 body { margin:0; background:var(--ivory); color:var(--ink); font-family:'DM Sans', sans-serif; font-size:16px; line-height:1.55; }
@@ -24,7 +25,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .desktop-nav a:hover, .nav-cta:hover { color:var(--white); }
 .nav-cta { display:flex; align-items:center; gap:8px; color:var(--white); }
 .nav-lang { display:flex; align-items:center; gap:6px; padding:7px 12px; background:transparent; border:1px solid rgba(255,255,255,.25); border-radius:20px; color:rgba(255,255,255,.75); font-family:'DM Mono',monospace; font-size:11px; letter-spacing:.04em; cursor:pointer; transition:all .2s; }
-.nav-lang:hover { color:var(--white); border-color:var(--orange); }
+.nav-lang:hover { color:var(--white); border-color:var(--teal); }
 .menu-toggle { display:none; margin-left:auto; color:var(--white); background:none; border:0; padding:10px 0 10px 10px; cursor:pointer; }
 .mobile-menu { position:absolute; top:68px; left:0; right:0; padding:14px 24px 24px; background:var(--navy); border-top:1px solid rgba(255,255,255,.12); box-shadow:0 18px 30px rgba(0,0,0,.14); }
 .mobile-menu a, .mobile-menu-lang { display:flex; align-items:center; gap:14px; width:100%; padding:17px 0; background:transparent; border:0; border-bottom:1px solid rgba(255,255,255,.15); color:var(--white); font-family:inherit; font-size:18px; text-align:left; cursor:pointer; }
