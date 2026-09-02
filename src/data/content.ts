@@ -241,18 +241,18 @@ export type ProcessStage = {
 
 export const processStages: ProcessStage[] = [
   { number: '01', title: 'Listen', description: "We start with your actual goal — then talk honestly about budget and timeline, including where your site gets hosted, since cheap and fast aren't always the same thing." },
-  { number: '02', title: 'Shape', description: 'Together, we find the idea, voice, and direction that feels most like you.' },
-  { number: '03', title: 'Make', description: 'I turn that direction into a considered, responsive digital experience.' },
-  { number: '04', title: 'Refine', description: 'We look closely, make it better, and make sure it works in the real world.' },
-  { number: '05', title: 'Launch', description: 'You go live with something useful, ownable, and ready for what comes next.' },
+  { number: '02', title: 'Shape', description: "A sundial and a smartwatch both answer the same question — what time is it? Your idea is the question that doesn't change; its shape depends on the tools available today. We set the foundation together, then I shape it into form." },
+  { number: '03', title: 'Make', description: "What actually gets built is shaped by what's real — your timeline, your budget, and who signs off. I work within those constraints, not around them." },
+  { number: '04', title: 'Refine', description: "I refine the work against what's actually in front of us — but what passes and what doesn't is always your call, not mine." },
+  { number: '05', title: 'Launch', description: "You get to sit back and watch it live for a while — before we decide together what's worth improving next." },
 ];
 
 const processStagesMy: Record<string, Partial<ProcessStage>> = {
   '01': { title: 'နားထောင်ခြင်း', description: 'သင့်ရဲ့ တကယ့် ရည်မှန်းချက်ကနေ စတင်ပါတယ် — ပြီးရင် ဘတ်ဂျက်နဲ့ အချိန်ဇယားအကြောင်း ရိုးသားစွာ ဆွေးနွေးပါတယ်၊ ဆိုက်ကို ဘယ်မှာ hosting လုပ်မလဲဆိုတာပါ အပါအဝင်ပေါ့ — ဈေးချိုတာနဲ့ မြန်တာက အမြဲတမ်း တူညီတာ မဟုတ်လို့ပါ။' },
-  '02': { title: 'ပုံဖော်ခြင်း', description: 'အတူတကွ သင့်နှင့် အကိုက်ညီဆုံး ခံစားရသော အယူအဆ၊ အသံနှင့် ဦးတည်ချက်ကို ရှာဖွေပါသည်။' },
-  '03': { title: 'ပြုလုပ်ခြင်း', description: 'ထိုဦးတည်ချက်ကို ဂရုတစိုက် တွေးထားသော၊ တုံ့ပြန်မှုကောင်းသော ဒစ်ဂျစ်တယ် အတွေ့အကြုံအဖြစ် ပြောင်းလဲပေးသည်။' },
-  '04': { title: 'ပြန်လည် သုတ်သင်ခြင်း', description: 'သေချာစွာ ကြည့်ရှုပြီး ပိုမိုကောင်းမွန်အောင် ပြင်ဆင်ကာ၊ လက်တွေ့ကမ္ဘာတွင် အလုပ်ဖြစ်ကြောင်း သေချာအောင် လုပ်ဆောင်သည်။' },
-  '05': { title: 'စတင်ဖွင့်လှစ်ခြင်း', description: 'အသုံးဝင်၍ သင်ပိုင်ဆိုင်နိုင်သော၊ နောက်ထပ်ဆက်လက်ဖြစ်ပေါ်မည့်အရာအတွက် အသင့်ဖြစ်နေသော အရာတစ်ခုနှင့် live ဖြစ်သွားသည်။' },
+  '02': { title: 'ပုံဖော်ခြင်း', description: 'နေရောင်နာရီနဲ့ စမတ်နာရီ ဟာ တူညီတဲ့ မေးခွန်းကို ဖြေဆိုနေကြပါတယ် — အချိန်ဘယ်လောက်ရှိပြီလဲဆိုတာပါ။ သင့် idea ဟာ မပြောင်းလဲတဲ့ မေးခွန်းဖြစ်ပြီး၊ ဒါက ဘယ်လိုပုံစံနဲ့ ပေါ်လာမလဲဆိုတာက ယနေ့ရရှိနိုင်တဲ့ tool တွေအပေါ် မူတည်ပါတယ်။ အတူတကွ အခြေခံကို သတ်မှတ်ပြီး၊ ကျွန်တော်က ပုံစံဖော်ပေးပါမယ်။' },
+  '03': { title: 'ပြုလုပ်ခြင်း', description: 'ဘာတွေ တကယ်တည်ဆောက်နိုင်မလဲဆိုတာဟာ တကယ်ရရှိနိုင်တဲ့ အရာတွေအပေါ် မူတည်ပါတယ် — သင့်အချိန်ဇယား၊ ဘတ်ဂျက်နဲ့ ဆုံးဖြတ်ချက်ချမည့်သူ။ ကျွန်တော်က ဒီလက်တွေ့ကန့်သတ်ချက်တွေအတွင်းမှာ လုပ်ဆောင်ပါတယ်၊ ဒါတွေမပါဘဲ မဟုတ်ပါ။' },
+  '04': { title: 'ပြန်လည် သုတ်သင်ခြင်း', description: 'ကျွန်တော့် အလုပ်ကို လက်ရှိအခြေအနေအတိုင်း ပြန်လည် ချောမွေ့အောင် လုပ်ပေမယ့် — ဘာအောင်မြင်၊ ဘာမအောင်မြင်ဆိုတာကတော့ အမြဲတမ်း သင့်ရဲ့ ဆုံးဖြတ်ချက်ပါ၊ ကျွန်တော့်ဟာ မဟုတ်ပါ။' },
+  '05': { title: 'စတင်ဖွင့်လှစ်ခြင်း', description: 'ခဏနားပြီး live ဖြစ်နေတာကို ကြည့်ရှုနိုင်ပါတယ် — ဘာကို ဆက်လက် တိုးတက်အောင် လုပ်သင့်လဲဆိုတာ အတူတကွ ဆုံးဖြတ်ခြင်းမပြုမီပေါ့။' },
 };
 
 export function localizedProcessStages(lang: Lang): ProcessStage[] {
@@ -267,13 +267,13 @@ export type Principle = {
 
 export const principles: Principle[] = [
   { number: '01', title: 'Start ugly. Just start.', description: "Don't be afraid of shipping something rough — be afraid of never shipping at all because you're worried what people will think. Start first, improve after." },
-  { number: '02', title: 'Details do the talking.', description: 'The small decisions are often the ones people remember. Nothing is too minor to care about.' },
+  { number: '02', title: 'Even the best started rough.', description: "Every great site — yes, even the big corporate ones — began as something ugly and unfinished. Your part is describing the idea, the goal, the situation. My part is shaping that into something real, together." },
   { number: '03', title: 'Build for the long run.', description: "A website should earn its keep, not sit as a finished monument. I'd rather ship something real and improve it through actual use than keep polishing something no one's tried yet." },
 ];
 
 const principlesMy: Record<string, Partial<Principle>> = {
   '01': { title: 'အရင်ဆုံး စတင်ပါ။ လှချောနေဖို့ မလို။', description: 'အကုန်လုံး မပြီးမီ မစတင်ဖြစ်မှာကို မကြောက်ပါနဲ့ — တခြားသူတွေ ဘာထင်မလဲဆိုတာ စိုးရိမ်ပြီး လုံးဝ မစတင်ဖြစ်မှာကိုသာ ကြောက်ပါ။ အရင်စမ်း၊ နောက်မှ တိုးတက်အောင် လုပ်ပါ။' },
-  '02': { title: 'အသေးစိတ်ချက်များက ပြောပြသည်။', description: 'သေးငယ်သော ဆုံးဖြတ်ချက်များသည် လူများ မှတ်မိလေ့ရှိသော အရာများ ဖြစ်လေ့ရှိသည်။ ဂရုမစိုက်ရန် သိပ်သေးငယ်သည့် အရာဟူ၍ မရှိပါ။' },
+  '02': { title: 'အကောင်းဆုံးတွေတောင် အကြမ်းအားဖြင့်ပဲ စခဲ့ကြတာပါ။', description: 'ကြီးမားသော ကော်ပိုရိတ် site တွေအပါအဝင် ကောင်းမွန်တဲ့ site တိုင်းဟာ အကြမ်းထည်၊ မပြီးစီးသေးတဲ့ အဆင့်ကနေ အစပြုခဲ့ကြပါတယ်။ သင့်ရဲ့ အပိုင်းကတော့ idea၊ ရည်မှန်းချက်နဲ့ အခြေအနေကို ပြောပြရုံပါပဲ။ ကျွန်တော့်အပိုင်းကတော့ အတူတကွ ဆွေးနွေးပြီး ဒါကို တကယ့်အရာတစ်ခု ဖြစ်လာအောင် ပုံဖော်ပေးဖို့ပါ။' },
   '03': { title: 'ကြာရှည်ခံရန် တည်ဆောက်ပါ။', description: 'ဝဘ်ဆိုက်တစ်ခုသည် ပြီးပြည့်စုံသော အထိမ်းအမှတ်တစ်ခု အဖြစ် ရပ်နေမည့်အစား၊ အသုံးဝင်မှုကို သက်သေပြသင့်သည်။ ဘယ်သူမှ မသုံးကြည့်ရသေးတဲ့ အရာကို ဆက်ပြီး ချောမွေ့အောင်လုပ်နေမည့်အစား၊ တကယ့်အရာတစ်ခုကို စတင်ပြီး တကယ့်အသုံးပြုမှုမှတဆင့် တိုးတက်အောင် လုပ်ချင်ပါတယ်။' },
 };
 
