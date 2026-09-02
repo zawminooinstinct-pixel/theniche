@@ -45,7 +45,7 @@ function ProjectItem({ project, lang }: { project: Project; lang: Lang }) {
         ) : (
           <div className="browser-bar">
             <span><i /><i /><i /></span>
-            <b>{project.confidential ? (lang === 'my' ? 'လျှို့ဝှက် — NDA' : 'Confidential — NDA') : `${project.title.toLowerCase().replace(/ /g, '')}.com`}</b>
+            <b>{project.confidential ? (lang === 'my' ? 'လျှို့ဝှက် — NDA' : 'Confidential — NDA') : project.status}</b>
           </div>
         )}
         <img src={project.visual} alt={`${project.title} project visual`} loading="lazy" />
@@ -79,8 +79,8 @@ export default function HomePage() {
           <p className="eyebrow"><span className="orange-dot" /> {lang === 'my' ? 'ကိုယ်ပိုင် ဝဘ်စတူဒီယို · ရန်ကုန် / အဝေးမှ' : 'Independent web studio · Yangon / Remote'}</p>
           <h1>
             {lang === 'my'
-              ? <>ဝဘ်ပေါ်တွင် သင့် <em>အသာစီး</em><br />ရှာဖွေပါ။</>
-              : <>Find your <em>edge</em><br />on the web.</>}
+              ? <>စတူဒီယိုငယ်တစ်ခု။ လူတစ်ဦးတည်း။<br />ဒါက <em>အလုပ်</em> သက်သက်ပါ — TheNiche။</>
+              : <>A small studio. One person.<br />Just the <em>work</em> — that's TheNiche.</>}
           </h1>
           <p className="hero-intro">
             {lang === 'my'
@@ -112,7 +112,7 @@ export default function HomePage() {
         <SectionHeading
           number="01"
           label={lang === 'my' ? 'ရွေးချယ်ထားသော လက်ရာများ' : 'Selected work'}
-          intro={lang === 'my' ? 'ကျွန်တော် ပြုလုပ်ခွင့်ရခဲ့သော အရာအချို့။' : "A few things I've had the pleasure of making."}
+          intro={lang === 'my' ? 'ရိုးသားသော အလုပ်၊ ဖုံးကွယ်စရာမလို။' : 'Just honest work, out in the open.'}
         />
         <div className="project-list">{projects.map((project) => <ProjectItem key={project.number} project={project} lang={lang} />)}</div>
       </section>
@@ -159,7 +159,7 @@ export default function HomePage() {
         <SectionHeading
           number="04"
           label={lang === 'my' ? 'အလုပ်လုပ်ပုံ' : 'How it works'}
-          intro={lang === 'my' ? 'ပြခန်းအကြောင်းအရာမပါဘဲ ဂရုတစိုက် ရှိသော လုပ်ငန်းစဉ်တစ်ခု။' : 'A considered process, without the theatre.'}
+          intro={lang === 'my' ? 'တခြားအရာမစခင် ကျွန်တော် လုပ်လေ့ရှိတဲ့ အဆင့်များ။' : 'The steps I take before anything else.'}
         />
         <div className="process-grid">
           {processStages.map((stage) => (

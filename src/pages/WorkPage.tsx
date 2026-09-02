@@ -41,7 +41,7 @@ export default function WorkPage() {
                 ) : (
                   <div className="browser-bar">
                     <span><i /><i /><i /></span>
-                    <b>{project.confidential ? (lang === 'my' ? 'လျှို့ဝှက် — NDA' : 'Confidential — NDA') : `${project.title.toLowerCase().replace(/ /g, '')}.com`}</b>
+                    <b>{project.confidential ? (lang === 'my' ? 'လျှို့ဝှက် — NDA' : 'Confidential — NDA') : project.status}</b>
                   </div>
                 )}
                 <img src={project.visual} alt={`${project.title} project visual`} loading="lazy" />
