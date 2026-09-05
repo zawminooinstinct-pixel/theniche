@@ -80,7 +80,7 @@ export default function HomePage() {
           <h1>
             {lang === 'my'
               ? <>စတူဒီယိုငယ်တစ်ခု။ လူတစ်ဦးတည်း။<br />ဒါက <em>အလုပ်</em> သက်သက်ပါ — TheNiche။</>
-              : <>A small studio. One person.<br />Just the <em>work</em> — that's TheNiche.</>}
+              : <>A small studio. One person.<br />Just the <em>work</em>, that's TheNiche.</>}
           </h1>
           <p className="hero-intro">
             {lang === 'my'

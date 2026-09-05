@@ -26,7 +26,7 @@ export default function WorkPage() {
         <SectionHeading
           number="01"
           label={lang === 'my' ? 'ရွေးချယ်ထားသော လက်ရာများ' : 'Selected work'}
-          intro={lang === 'my' ? 'ကျွန်တော် ပြုလုပ်ခွင့်ရခဲ့သော အရာအချို့။' : "A few things I've had the pleasure of making."}
+          intro={lang === 'my' ? 'ရိုးသားသော အလုပ်၊ ဖုံးကွယ်စရာမလို။' : 'Just honest work, out in the open.'}
         />
         <div className="project-list">
           {projects.map((project) => (
