@@ -1,0 +1,666 @@
+{
+  "code": "A2",
+  "name": "A2 — Elementary",
+  "parts": [
+    {
+      "num": 1,
+      "title": "Simple Past Tense",
+      "questions": [
+        {
+          "q": "Complete: 'We ___ to the cinema yesterday.'",
+          "options": ["went", "goed", "gone", "were go"],
+          "correct": 0,
+          "explanation": "'Go' is irregular: go – went – gone. The past simple is 'went'."
+        },
+        {
+          "q": "Complete: 'She ___ her homework last night.'",
+          "options": ["did", "made", "done", "does"],
+          "correct": 0,
+          "explanation": "We 'do' homework, and the past of 'do' is 'did'. 'Made' is the wrong verb here."
+        },
+        {
+          "q": "Complete: 'I ___ very tired, so I went to bed early.'",
+          "options": ["was", "were", "been", "am"],
+          "correct": 0,
+          "explanation": "In the past, 'I / he / she / it' take 'was'; 'you / we / they' take 'were'."
+        },
+        {
+          "q": "Choose the correct sentence.",
+          "options": ["They didn't watch the film.", "They didn't watched the film.", "They don't watched the film.", "They no watched the film."],
+          "correct": 0,
+          "explanation": "After 'didn't' we use the base verb, not the past form: 'didn't watch'."
+        },
+        {
+          "q": "Complete: '___ you enjoy the party?'",
+          "options": ["Did", "Do", "Was", "Were"],
+          "correct": 0,
+          "explanation": "Past simple questions use 'Did' + subject + base verb: 'Did you enjoy...?'"
+        },
+        {
+          "q": "What is the past simple of 'buy'?",
+          "options": ["bought", "buyed", "boughted", "buy"],
+          "correct": 0,
+          "explanation": "'Buy' is irregular: buy – bought – bought."
+        },
+        {
+          "q": "Complete: 'He ___ up at six and caught the early train.'",
+          "options": ["got", "getted", "gets", "was get"],
+          "correct": 0,
+          "explanation": "'Get' is irregular: get – got – got."
+        },
+        {
+          "q": "Complete: 'We ___ at home all weekend because it rained.'",
+          "options": ["stayed", "staid", "stay", "were stay"],
+          "correct": 0,
+          "explanation": "'Stay' is a regular verb, so add '-ed': stayed."
+        },
+        {
+          "q": "Complete: 'My parents ___ in a small village when they were young.'",
+          "options": ["lived", "lifed", "live", "was living"],
+          "correct": 0,
+          "explanation": "'Live' is regular: live → lived. 'When they were young' shows past time."
+        },
+        {
+          "q": "Complete: 'I ___ my keys yesterday, but I found them this morning.'",
+          "options": ["lost", "losed", "lose", "was lost"],
+          "correct": 0,
+          "explanation": "'Lose' is irregular: lose – lost – lost."
+        }
+      ]
+    },
+    {
+      "num": 2,
+      "title": "Daily Routines & Frequency Adverbs",
+      "questions": [
+        {
+          "q": "Choose the correct sentence.",
+          "options": ["She always gets up early.", "She gets up always early.", "She gets always up early.", "Always she get up early."],
+          "correct": 0,
+          "explanation": "Frequency adverbs like 'always' go before the main verb: 'always gets up'."
+        },
+        {
+          "q": "Complete: 'I ___ have coffee — maybe once a month.'",
+          "options": ["rarely", "always", "usually", "often"],
+          "correct": 0,
+          "explanation": "'Once a month' is very infrequent, so 'rarely' (almost never) fits."
+        },
+        {
+          "q": "Complete: '___ do you go to the gym?' — 'Twice a week.'",
+          "options": ["How often", "How many", "How long", "How much"],
+          "correct": 0,
+          "explanation": "'How often' asks about frequency; 'twice a week' is a frequency."
+        },
+        {
+          "q": "Which sentence describes a daily routine?",
+          "options": ["He leaves for work at eight every day.", "He is leaving for work now.", "He left for work an hour ago.", "He has just left for work."],
+          "correct": 0,
+          "explanation": "Routines and habits use the present simple: 'leaves ... every day'."
+        },
+        {
+          "q": "Complete: 'We ___ eat out; we prefer cooking at home.'",
+          "options": ["hardly ever", "always", "usually", "normally"],
+          "correct": 0,
+          "explanation": "Preferring to cook at home means eating out is very rare — 'hardly ever'."
+        },
+        {
+          "q": "Put the words in order: 'is / never / she / late'.",
+          "options": ["She is never late.", "She never is late.", "She is late never.", "Never she is late."],
+          "correct": 0,
+          "explanation": "With the verb 'be', the frequency adverb goes after it: 'is never late'."
+        },
+        {
+          "q": "Complete: 'I ___ dressed before breakfast.'",
+          "options": ["get", "make", "do", "take"],
+          "correct": 0,
+          "explanation": "The fixed expression is 'get dressed'."
+        },
+        {
+          "q": "Complete: 'My father ___ works at the weekend — only on very busy days.'",
+          "options": ["occasionally", "never", "every day", "always"],
+          "correct": 0,
+          "explanation": "'Only on very busy days' means sometimes but not often — 'occasionally'."
+        },
+        {
+          "q": "Which one is NOT a frequency expression?",
+          "options": ["at the moment", "every day", "once a week", "from time to time"],
+          "correct": 0,
+          "explanation": "'At the moment' means 'now'. The others all say how often something happens."
+        },
+        {
+          "q": "Complete: 'Checking her email is the first thing she does, so she ___ does it before anything else.'",
+          "options": ["always", "seldom", "rarely", "never"],
+          "correct": 0,
+          "explanation": "If it is 'the first thing she does' every morning, she 'always' does it first."
+        }
+      ]
+    },
+    {
+      "num": 3,
+      "title": "Common Vocabulary – Home & Work",
+      "questions": [
+        {
+          "q": "You cook meals in the ___.",
+          "options": ["kitchen", "bathroom", "bedroom", "hallway"],
+          "correct": 0,
+          "explanation": "The kitchen is the room where you prepare and cook food."
+        },
+        {
+          "q": "A person who does office admin — typing, filing, answering calls — is a ___.",
+          "options": ["secretary", "surgeon", "plumber", "chef"],
+          "correct": 0,
+          "explanation": "A secretary or office assistant does this kind of work."
+        },
+        {
+          "q": "Complete: 'I ___ from home two days a week.'",
+          "options": ["work", "job", "make", "do"],
+          "correct": 0,
+          "explanation": "'Work from home' is the fixed phrase. 'Job' is a noun, not a verb."
+        },
+        {
+          "q": "The money you receive every month for your job is your ___.",
+          "options": ["salary", "rent", "bill", "fine"],
+          "correct": 0,
+          "explanation": "A salary is regular pay for a job. Rent is what you pay to live somewhere."
+        },
+        {
+          "q": "Which of these is a piece of furniture?",
+          "options": ["a wardrobe", "a kettle", "a towel", "a saucepan"],
+          "correct": 0,
+          "explanation": "A wardrobe (for hanging clothes) is furniture. The others are objects or appliances."
+        },
+        {
+          "q": "Complete: 'We ___ a flat in the city centre; it isn't ours.'",
+          "options": ["rent", "own", "lend", "sell"],
+          "correct": 0,
+          "explanation": "You 'rent' a home that you live in but do not own."
+        },
+        {
+          "q": "You keep milk and fresh food cold in the ___.",
+          "options": ["fridge", "oven", "cupboard", "sink"],
+          "correct": 0,
+          "explanation": "The fridge keeps food cold. The oven makes food hot."
+        },
+        {
+          "q": "Complete: 'Could you ___ the table? Dinner is nearly ready.'",
+          "options": ["lay", "make", "build", "cook"],
+          "correct": 0,
+          "explanation": "'Lay the table' means put out the plates, knives and forks."
+        },
+        {
+          "q": "A meeting that starts 'at nine sharp' starts ___.",
+          "options": ["exactly at nine", "a little after nine", "before nine", "at about nine"],
+          "correct": 0,
+          "explanation": "'Sharp' after a time means exactly that time."
+        },
+        {
+          "q": "Which word is a job?",
+          "options": ["an electrician", "a workshop", "a uniform", "a shift"],
+          "correct": 0,
+          "explanation": "An electrician is a person and a job. The others are things connected with work."
+        }
+      ]
+    },
+    {
+      "num": 4,
+      "title": "Comparative & Superlative Adjectives",
+      "questions": [
+        {
+          "q": "Complete: 'This bag is ___ than that one.'",
+          "options": ["heavier", "more heavy", "heaviest", "heavy"],
+          "correct": 0,
+          "explanation": "Short adjectives add '-er': heavy → heavier. 'Than' needs a comparative."
+        },
+        {
+          "q": "Complete: 'It's ___ film I've ever seen.'",
+          "options": ["the most boring", "the more boring", "the boringest", "most boring"],
+          "correct": 0,
+          "explanation": "Longer adjectives use 'the most' for the superlative: 'the most boring'."
+        },
+        {
+          "q": "Complete: 'Today is ___ than yesterday.'",
+          "options": ["warmer", "more warm", "the warmest", "warm"],
+          "correct": 0,
+          "explanation": "'Warm' is short, so the comparative is 'warmer'."
+        },
+        {
+          "q": "What is the superlative of 'good'?",
+          "options": ["best", "goodest", "most good", "better"],
+          "correct": 0,
+          "explanation": "'Good' is irregular: good – better – best."
+        },
+        {
+          "q": "Complete: 'She's ___ student in the class.'",
+          "options": ["the best", "the better", "best", "a best"],
+          "correct": 0,
+          "explanation": "Superlatives take 'the': 'the best student in the class'."
+        },
+        {
+          "q": "Complete: 'This restaurant is just ___ good ___ the other one.'",
+          "options": ["as / as", "so / as", "more / than", "as / than"],
+          "correct": 0,
+          "explanation": "'as + adjective + as' shows that two things are equal."
+        },
+        {
+          "q": "Choose the correct sentence.",
+          "options": ["He drives more carefully than his brother.", "He drives more careful than his brother.", "He drives carefullier than his brother.", "He drives carefuller than his brother."],
+          "correct": 0,
+          "explanation": "Adverbs ending in '-ly' form the comparative with 'more': 'more carefully'."
+        },
+        {
+          "q": "Complete: 'Of the three routes, this one is ___.'",
+          "options": ["the shortest", "shorter", "the most short", "short"],
+          "correct": 0,
+          "explanation": "When you compare three or more things, use the superlative: 'the shortest'."
+        },
+        {
+          "q": "Complete: 'This exercise is ___ difficult than the last one — it's easier.'",
+          "options": ["less", "least", "fewer", "not so"],
+          "correct": 0,
+          "explanation": "'less + adjective + than' means 'not as ... as'."
+        },
+        {
+          "q": "Complete: 'Boxing is ___ dangerous ___ chess.'",
+          "options": ["more / than", "as / than", "the most / of", "more / as"],
+          "correct": 0,
+          "explanation": "Longer adjective: 'more dangerous than'."
+        }
+      ]
+    },
+    {
+      "num": 5,
+      "title": "Shopping & Money",
+      "questions": [
+        {
+          "q": "Complete: 'How much ___ these boots?' — 'They're £45.'",
+          "options": ["are", "is", "do", "does"],
+          "correct": 0,
+          "explanation": "'Boots' is plural, so the question is 'How much are these boots?'"
+        },
+        {
+          "q": "The paper that shows what you bought and how much you paid is a ___.",
+          "options": ["receipt", "recipe", "label", "menu"],
+          "correct": 0,
+          "explanation": "A receipt is your proof of payment. A recipe tells you how to cook something."
+        },
+        {
+          "q": "Complete: 'These shoes don't ___ me — they're too small.'",
+          "options": ["fit", "suit", "match", "wear"],
+          "correct": 0,
+          "explanation": "'Fit' is about the right size. 'Suit' is about whether something looks good on you."
+        },
+        {
+          "q": "'The trousers are 30% off this week.' This means they are ___.",
+          "options": ["on sale at a lower price", "sold out", "free today", "the last pair"],
+          "correct": 0,
+          "explanation": "'30% off' means the price is reduced — they are on sale."
+        },
+        {
+          "q": "Complete: 'Can I pay ___ card?'",
+          "options": ["by", "with", "in", "on"],
+          "correct": 0,
+          "explanation": "We say 'pay by card' / 'pay by cheque', but 'pay in cash'."
+        },
+        {
+          "q": "If an item is 'out of stock', it means ___.",
+          "options": ["the shop has none at the moment", "it is very cheap", "it is on the top shelf", "it is the display model"],
+          "correct": 0,
+          "explanation": "'Out of stock' means there are none available to buy right now."
+        },
+        {
+          "q": "You buy something for £8 and pay with a £20 note. Your change is ___.",
+          "options": ["£12", "£8", "£20", "£28"],
+          "correct": 0,
+          "explanation": "20 − 8 = 12. Your change is £12."
+        },
+        {
+          "q": "Complete: 'I'd like to ___ this shirt for a larger size, please.'",
+          "options": ["exchange", "change over", "turn back", "pay off"],
+          "correct": 0,
+          "explanation": "To 'exchange' something is to return it and get a different one."
+        },
+        {
+          "q": "Where do you pay for your shopping in a supermarket?",
+          "options": ["at the checkout", "at the entrance", "in the aisle", "on the shelf"],
+          "correct": 0,
+          "explanation": "The checkout (or till) is where you pay before leaving."
+        },
+        {
+          "q": "Complete: 'It's a bit expensive. I can't really ___ it this month.'",
+          "options": ["afford", "cost", "spend", "owe"],
+          "correct": 0,
+          "explanation": "To 'afford' something is to have enough money for it."
+        }
+      ]
+    },
+    {
+      "num": 6,
+      "title": "Travel & Transport",
+      "questions": [
+        {
+          "q": "You wait for a train on the ___.",
+          "options": ["platform", "runway", "pavement", "crossing"],
+          "correct": 0,
+          "explanation": "Trains arrive at a platform in a station. Runways are for aeroplanes."
+        },
+        {
+          "q": "Complete: 'We travelled ___ train from London to Bath.'",
+          "options": ["by", "on", "with", "in"],
+          "correct": 0,
+          "explanation": "'by + transport': by train, by car, by plane. (But 'on the train' when you are inside it.)"
+        },
+        {
+          "q": "Complete: 'Hurry up, or we'll ___ the bus!'",
+          "options": ["miss", "lose", "fail", "drop"],
+          "correct": 0,
+          "explanation": "To 'miss' a bus or train means to be too late to catch it."
+        },
+        {
+          "q": "The official document you need to travel to another country is a ___.",
+          "options": ["passport", "licence", "receipt", "timetable"],
+          "correct": 0,
+          "explanation": "A passport is your official identity document for international travel."
+        },
+        {
+          "q": "Complete: 'The train ___ at 6.15, so let's be there by six.'",
+          "options": ["leaves", "is leaving", "left", "has left"],
+          "correct": 0,
+          "explanation": "Timetables and schedules use the present simple: 'the train leaves at 6.15'."
+        },
+        {
+          "q": "'A direct flight' is one that ___.",
+          "options": ["does not stop anywhere on the way", "is always cheap", "has no return ticket", "leaves early in the morning"],
+          "correct": 0,
+          "explanation": "'Direct' means there are no stops or changes between the start and the end."
+        },
+        {
+          "q": "Complete: 'We need to ___ at the next station and take a different line.'",
+          "options": ["change", "turn", "move", "cross"],
+          "correct": 0,
+          "explanation": "To 'change' (trains) means to get off one train and onto another."
+        },
+        {
+          "q": "Your bags and suitcases when you travel are your ___.",
+          "options": ["luggage", "furniture", "equipment", "parcels"],
+          "correct": 0,
+          "explanation": "'Luggage' is the general word for the bags you take on a journey. It is uncountable."
+        },
+        {
+          "q": "Complete: 'The flight was ___ by two hours because of the storm.'",
+          "options": ["delayed", "late", "slow", "stopped"],
+          "correct": 0,
+          "explanation": "'Delayed' means made to happen later than planned."
+        },
+        {
+          "q": "Choose the correct sentence.",
+          "options": ["What time does the coach get to Manchester?", "What time the coach gets to Manchester?", "What time does get the coach to Manchester?", "What time the coach does get to Manchester?"],
+          "correct": 0,
+          "explanation": "Question form: question word + 'does' + subject + base verb: 'does the coach get'."
+        }
+      ]
+    },
+    {
+      "num": 7,
+      "title": "Health & the Body",
+      "questions": [
+        {
+          "q": "You have a pain in your head. You have a ___.",
+          "options": ["headache", "stomach ache", "sore throat", "temperature"],
+          "correct": 0,
+          "explanation": "A pain in the head is a headache."
+        },
+        {
+          "q": "Complete: 'I don't feel well. I think I've ___ a cold.'",
+          "options": ["caught", "taken", "made", "got ill"],
+          "correct": 0,
+          "explanation": "You 'catch' a cold or the flu: catch – caught – caught."
+        },
+        {
+          "q": "The part of the body you hear with is your ___.",
+          "options": ["ear", "eye", "nose", "tongue"],
+          "correct": 0,
+          "explanation": "You hear with your ears."
+        },
+        {
+          "q": "Complete: 'You look pale. ___ you all right?'",
+          "options": ["Are", "Do", "Have", "Is"],
+          "correct": 0,
+          "explanation": "'All right' is an adjective, so we use 'be': 'Are you all right?'"
+        },
+        {
+          "q": "In the UK, the local family doctor you normally see is your ___.",
+          "options": ["GP", "vet", "chemist", "optician"],
+          "correct": 0,
+          "explanation": "GP means 'general practitioner'. A vet treats animals; a chemist sells medicine."
+        },
+        {
+          "q": "A ___ is a paper from the doctor that lets you get medicine from the chemist.",
+          "options": ["prescription", "receipt", "certificate", "label"],
+          "correct": 0,
+          "explanation": "A prescription is the doctor's written order for your medicine."
+        },
+        {
+          "q": "Complete: 'My back really ___. I can't bend down.'",
+          "options": ["hurts", "hurt", "hurting", "is hurt"],
+          "correct": 0,
+          "explanation": "We say 'my back hurts' (present simple). 'hurt' would be past; 'is hurt' is passive."
+        },
+        {
+          "q": "'I'm allergic to nuts' means that nuts ___.",
+          "options": ["make me ill", "are my favourite food", "are good for me", "help me sleep"],
+          "correct": 0,
+          "explanation": "An allergy is a bad physical reaction to something."
+        },
+        {
+          "q": "Complete: 'Take one tablet three times a ___, after meals.'",
+          "options": ["day", "time", "clock", "hour"],
+          "correct": 0,
+          "explanation": "'Three times a day' — here 'a' means 'per'."
+        },
+        {
+          "q": "Which is good advice for someone with a bad cold?",
+          "options": ["You should rest and drink plenty of water.", "You should do a lot of exercise.", "You must go to hospital immediately.", "You shouldn't sleep at all."],
+          "correct": 0,
+          "explanation": "Rest and fluids are the usual advice for a cold. 'Should' is used to give advice."
+        }
+      ]
+    },
+    {
+      "num": 8,
+      "title": "Future with 'going to' and 'will'",
+      "questions": [
+        {
+          "q": "Complete: 'Look at those dark clouds! It ___ rain.'",
+          "options": ["'s going to", "will", "would", "goes to"],
+          "correct": 0,
+          "explanation": "Use 'going to' for a prediction based on what you can see now."
+        },
+        {
+          "q": "The phone rings. You say: 'I ___ answer it.'",
+          "options": ["'ll", "'m going to", "would", "answer"],
+          "correct": 0,
+          "explanation": "Use 'will' for a decision made at the moment of speaking."
+        },
+        {
+          "q": "Complete: 'We ___ visit my grandparents next weekend. We've already booked the train.'",
+          "options": ["'re going to", "will", "would", "go to"],
+          "correct": 0,
+          "explanation": "Use 'going to' for a plan you have already made."
+        },
+        {
+          "q": "Complete: 'I promise I ___ tell anyone your secret.'",
+          "options": ["won't", "don't will", "am not will", "willn't"],
+          "correct": 0,
+          "explanation": "The negative of 'will' is 'won't' (will not)."
+        },
+        {
+          "q": "Choose the correct sentence.",
+          "options": ["She's going to start a new job on Monday.", "She's going to starts a new job on Monday.", "She going to start a new job on Monday.", "She's go to start a new job on Monday."],
+          "correct": 0,
+          "explanation": "'be going to' + base verb: 'is going to start'."
+        },
+        {
+          "q": "Complete: 'Don't worry about the washing-up — I ___ it later.'",
+          "options": ["'ll do", "'m going to did", "will to do", "do"],
+          "correct": 0,
+          "explanation": "An offer decided at the moment of speaking uses 'will': 'I'll do it'."
+        },
+        {
+          "q": "Which sentence is a prediction about the future?",
+          "options": ["I think it'll be warmer tomorrow.", "It's warm today.", "It was warm yesterday.", "It's getting warm now."],
+          "correct": 0,
+          "explanation": "'I think ... will ...' expresses a prediction about the future."
+        },
+        {
+          "q": "Complete: 'What ___ do after the exams?' — 'I'm going to travel around Europe.'",
+          "options": ["are you going to", "will you going to", "you are going to", "do you going to"],
+          "correct": 0,
+          "explanation": "Question form of 'be going to': 'are you going to' + base verb."
+        },
+        {
+          "q": "A: 'I haven't got any money for lunch.'  B: '___'",
+          "options": ["Don't worry, I'll lend you some.", "Don't worry, I lend you some.", "Don't worry, I'm going to lend you some.", "Don't worry, I lending you some."],
+          "correct": 0,
+          "explanation": "A spontaneous offer to help uses 'will': 'I'll lend you some'."
+        },
+        {
+          "q": "Which sentence shows a plan the speaker made before now?",
+          "options": ["I'm going to paint the kitchen this weekend.", "I'll paint the kitchen this weekend.", "I paint the kitchen this weekend.", "I'm painting to the kitchen this weekend."],
+          "correct": 0,
+          "explanation": "'going to' expresses an intention or plan decided before the moment of speaking."
+        }
+      ]
+    },
+    {
+      "num": 9,
+      "title": "Prepositions & Conjunctions",
+      "questions": [
+        {
+          "q": "Complete: 'The keys are ___ the drawer.'",
+          "options": ["in", "on", "at", "to"],
+          "correct": 0,
+          "explanation": "'In' is used for something inside a container or enclosed space, like a drawer."
+        },
+        {
+          "q": "Complete: 'I've lived here ___ 2015.'",
+          "options": ["since", "for", "from", "during"],
+          "correct": 0,
+          "explanation": "'Since' + a point in time (2015). 'For' + a length of time (five years)."
+        },
+        {
+          "q": "Complete: 'She was tired, ___ she went to bed early.'",
+          "options": ["so", "because", "but", "although"],
+          "correct": 0,
+          "explanation": "'So' introduces a result: tired → (result) went to bed early."
+        },
+        {
+          "q": "Complete: 'We stayed inside ___ it was raining.'",
+          "options": ["because", "so", "but", "therefore"],
+          "correct": 0,
+          "explanation": "'Because' introduces a reason: (reason) it was raining."
+        },
+        {
+          "q": "Complete: 'The meeting is ___ Tuesday morning.'",
+          "options": ["on", "in", "at", "by"],
+          "correct": 0,
+          "explanation": "'On' is used with days and dates: on Tuesday, on 5 May."
+        },
+        {
+          "q": "Complete: 'I like tea, ___ I don't like coffee.'",
+          "options": ["but", "so", "because", "and"],
+          "correct": 0,
+          "explanation": "'But' shows a contrast between the two ideas."
+        },
+        {
+          "q": "Complete: 'He waited ___ the bus stop for twenty minutes.'",
+          "options": ["at", "in", "on", "to"],
+          "correct": 0,
+          "explanation": "'At' is used for a specific point or place, like a bus stop."
+        },
+        {
+          "q": "Complete: 'We'll leave ___ the film finishes.'",
+          "options": ["when", "so", "because", "but"],
+          "correct": 0,
+          "explanation": "'When' introduces a point in time."
+        },
+        {
+          "q": "Complete: '___ it was expensive, we decided to buy it.'",
+          "options": ["Although", "Because", "So", "Unless"],
+          "correct": 0,
+          "explanation": "'Although' introduces a contrast: it was expensive, but we bought it anyway."
+        },
+        {
+          "q": "Complete: 'The shop is open ___ 9 a.m. ___ 6 p.m.'",
+          "options": ["from / to", "since / to", "at / at", "in / in"],
+          "correct": 0,
+          "explanation": "'from X to Y' shows a period with a start point and an end point."
+        }
+      ]
+    },
+    {
+      "num": 10,
+      "title": "Countable & Uncountable Nouns / Quantifiers",
+      "questions": [
+        {
+          "q": "Complete: 'How ___ sugar do you take in your tea?'",
+          "options": ["much", "many", "a lot", "few"],
+          "correct": 0,
+          "explanation": "'Sugar' is uncountable, so we ask 'how much'."
+        },
+        {
+          "q": "Complete: 'There aren't ___ eggs left. We need to buy some.'",
+          "options": ["many", "much", "a little", "any much"],
+          "correct": 0,
+          "explanation": "'Eggs' are countable and plural, and this is a negative sentence → 'many'."
+        },
+        {
+          "q": "Complete: 'I only have ___ money, so let's go somewhere cheap.'",
+          "options": ["a little", "a few", "many", "several"],
+          "correct": 0,
+          "explanation": "'Money' is uncountable; a small amount is 'a little'."
+        },
+        {
+          "q": "Complete: 'She has ___ friends in London.'",
+          "options": ["a few", "a little", "much", "a bit of"],
+          "correct": 0,
+          "explanation": "'Friends' are countable; a small number is 'a few'."
+        },
+        {
+          "q": "Which noun is uncountable?",
+          "options": ["information", "suggestion", "idea", "fact"],
+          "correct": 0,
+          "explanation": "'Information' has no plural ('informations' is wrong) and takes 'much'."
+        },
+        {
+          "q": "Complete: 'There is ___ milk in the fridge, but not much.'",
+          "options": ["some", "any", "a few", "many"],
+          "correct": 0,
+          "explanation": "In a positive sentence with an uncountable noun, use 'some'."
+        },
+        {
+          "q": "Choose the correct sentence.",
+          "options": ["I didn't buy any bread.", "I didn't buy some bread.", "I didn't buy no bread.", "I didn't buy many bread."],
+          "correct": 0,
+          "explanation": "Use 'any' in negative sentences. 'Bread' is uncountable, so not 'many'."
+        },
+        {
+          "q": "Complete: 'We've got ___ time before the train — about forty minutes.'",
+          "options": ["plenty of", "a few", "many", "a large number of"],
+          "correct": 0,
+          "explanation": "'Plenty of' means more than enough, and works with uncountable 'time'."
+        },
+        {
+          "q": "Complete: 'How ___ people came to the party?'",
+          "options": ["many", "much", "a lot", "plenty"],
+          "correct": 0,
+          "explanation": "'People' is countable and plural → 'how many'."
+        },
+        {
+          "q": "Complete: 'There's too ___ furniture in this room; it feels crowded.'",
+          "options": ["much", "many", "lots", "several"],
+          "correct": 0,
+          "explanation": "'Furniture' is uncountable → 'too much furniture'."
+        }
+      ]
+    }
+  ]
+}

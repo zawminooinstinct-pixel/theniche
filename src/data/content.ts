@@ -287,6 +287,7 @@ export const navItems: [string, string][] = [
   ['Process', 'process'],
   ['About', 'about'],
   ['Journal', 'journal'],
+  ['Learn', 'learn'],
   ['Contact', 'contact'],
 ];
 
@@ -296,6 +297,7 @@ const navItemsMy: [string, string][] = [
   ['လုပ်ငန်းစဉ်', 'process'],
   ['အကြောင်း', 'about'],
   ['ဂျာနယ်', 'journal'],
+  ['သင်ယူရန်', 'learn'],
   ['ဆက်သွယ်ရန်', 'contact'],
 ];
 

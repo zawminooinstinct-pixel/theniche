@@ -1,0 +1,666 @@
+{
+  "code": "C1",
+  "name": "C1 — Advanced",
+  "parts": [
+    {
+      "num": 1,
+      "title": "Complex Grammar Structures",
+      "questions": [
+        {
+          "q": "Complete: 'I'd rather you ___ that in front of the clients.'",
+          "options": ["didn't say", "don't say", "won't say", "not to say"],
+          "correct": 0,
+          "explanation": "'would rather + subject + past simple' expresses a preference about someone else's behaviour."
+        },
+        {
+          "q": "Complete: 'It's high time we ___ this matter seriously.'",
+          "options": ["took", "take", "have taken", "should take"],
+          "correct": 0,
+          "explanation": "'it's (high) time + subject + past simple' refers to something that should already be happening."
+        },
+        {
+          "q": "Complete: 'The committee recommended that the proposal ___ rejected.'",
+          "options": ["be", "is", "was", "should being"],
+          "correct": 0,
+          "explanation": "The mandative subjunctive: 'recommend / insist / demand that ... be'."
+        },
+        {
+          "q": "Complete: 'Were it not for her support, the project ___ long ago.'",
+          "options": ["would have collapsed", "collapsed", "would collapse", "had collapsed"],
+          "correct": 0,
+          "explanation": "Inverted conditional; 'long ago' points to a past hypothetical: 'would have + past participle'."
+        },
+        {
+          "q": "Complete: 'Hardly ___ the meeting begun when the fire alarm went off.'",
+          "options": ["had", "has", "did", "was"],
+          "correct": 0,
+          "explanation": "'Hardly had + subject + past participle ... when ...'."
+        },
+        {
+          "q": "Complete: 'She's not so much shy ___ reserved.'",
+          "options": ["as", "than", "but", "like"],
+          "correct": 0,
+          "explanation": "The pattern is 'not so much X as Y'."
+        },
+        {
+          "q": "Complete: 'Such ___ the demand that tickets sold out within minutes.'",
+          "options": ["was", "it was", "that was", "had been"],
+          "correct": 0,
+          "explanation": "Fronted 'such' causes inversion: 'Such + be + subject + that ...'."
+        },
+        {
+          "q": "Which sentence uses ellipsis correctly?",
+          "options": ["She can speak French and her brother can too.", "She can speak French and her brother can speak too it.", "She can speak French and also her brother can it.", "She can speak French and her brother also can to."],
+          "correct": 0,
+          "explanation": "After the auxiliary 'can', the repeated verb phrase is left out: 'can too'."
+        },
+        {
+          "q": "Complete: 'No sooner had the announcement been made ___ the complaints began.'",
+          "options": ["than", "when", "that", "then"],
+          "correct": 0,
+          "explanation": "The pattern is 'No sooner ... than ...'."
+        },
+        {
+          "q": "Complete: 'Only by working together ___ solve a problem of this scale.'",
+          "options": ["can we", "we can", "could to", "we could to"],
+          "correct": 0,
+          "explanation": "'Only by + -ing' fronted causes inversion: 'can we solve'."
+        }
+      ]
+    },
+    {
+      "num": 2,
+      "title": "Nuanced Vocabulary",
+      "questions": [
+        {
+          "q": "Which verb expresses the strongest disapproval?",
+          "options": ["condemn", "question", "note", "mention"],
+          "correct": 0,
+          "explanation": "To 'condemn' something is to express strong, public disapproval of it."
+        },
+        {
+          "q": "'A frank discussion' is one that is ___.",
+          "options": ["honest and direct, even about difficult things", "friendly and relaxed", "brief and formal", "kept strictly private"],
+          "correct": 0,
+          "explanation": "'frank' means open and honest, sometimes uncomfortably so."
+        },
+        {
+          "q": "Which word has a clearly negative connotation?",
+          "options": ["obstinate", "determined", "firm", "resolute"],
+          "correct": 0,
+          "explanation": "'obstinate' (like 'stubborn') is negative; the other three praise the same quality."
+        },
+        {
+          "q": "Complete: 'The evidence, while not conclusive, is certainly ___.'",
+          "options": ["suggestive", "decisive", "definitive", "irrefutable"],
+          "correct": 0,
+          "explanation": "'suggestive' means hinting at something without proving it — which fits 'not conclusive'."
+        },
+        {
+          "q": "'To exacerbate a situation' is to ___.",
+          "options": ["make it worse", "bring it to an end", "examine it closely", "calm it down"],
+          "correct": 0,
+          "explanation": "'exacerbate' means to aggravate or worsen."
+        },
+        {
+          "q": "Which is the most tentative way to introduce an opinion?",
+          "options": ["It could be argued that ...", "It is obvious that ...", "Everyone knows that ...", "The plain fact is that ..."],
+          "correct": 0,
+          "explanation": "'It could be argued that' hedges the claim and signals that it is open to debate."
+        },
+        {
+          "q": "'A candid photograph' is one taken ___.",
+          "options": ["without the subject posing or being aware", "by a professional in a studio", "in black and white", "with the subject's written permission"],
+          "correct": 0,
+          "explanation": "'candid' here means natural and unposed."
+        },
+        {
+          "q": "Complete: 'His comments were widely seen as ___ rather than genuinely helpful.'",
+          "options": ["patronising", "supportive", "constructive", "considerate"],
+          "correct": 0,
+          "explanation": "'patronising' means treating someone as though they were less intelligent — a negative term."
+        },
+        {
+          "q": "Which verb implies the least certainty?",
+          "options": ["speculate", "confirm", "establish", "demonstrate"],
+          "correct": 0,
+          "explanation": "To 'speculate' is to form a view without firm evidence."
+        },
+        {
+          "q": "If you have 'an ambivalent attitude' towards something, you ___.",
+          "options": ["have mixed feelings about it", "are strongly opposed to it", "are entirely in favour of it", "don't understand it"],
+          "correct": 0,
+          "explanation": "'ambivalent' means holding two opposing feelings at the same time."
+        }
+      ]
+    },
+    {
+      "num": 3,
+      "title": "Advanced Word Formation & Affixation",
+      "questions": [
+        {
+          "q": "STRENGTH — Complete: 'The new evidence ___ their case considerably.'",
+          "options": ["strengthens", "strengthful", "strengthy", "stronged"],
+          "correct": 0,
+          "explanation": "The verb is formed with '-en': 'strengthen'."
+        },
+        {
+          "q": "Form a compound adjective: 'a decision made at the last minute' → 'a ___ decision'.",
+          "options": ["last-minute", "last-minuted", "lastly-minute", "minute-last"],
+          "correct": 0,
+          "explanation": "A compound adjective before a noun is hyphenated and keeps the noun singular: 'last-minute'."
+        },
+        {
+          "q": "LIKELY — Complete: 'In all ___, the meeting will be postponed.'",
+          "options": ["likelihood", "likeliness", "likelihoodness", "likeliment"],
+          "correct": 0,
+          "explanation": "The noun is 'likelihood' — the fixed phrase is 'in all likelihood'."
+        },
+        {
+          "q": "Which prefix carries the meaning 'wrongly' or 'badly' (as in 'misjudge', 'misinform')?",
+          "options": ["mis-", "re-", "over-", "inter-"],
+          "correct": 0,
+          "explanation": "'mis-' adds the meaning 'wrongly' or 'badly'. 're-' = again, 'over-' = too much, 'inter-' = between."
+        },
+        {
+          "q": "NEGOTIATE — Complete: 'The terms of the contract are still ___.'",
+          "options": ["negotiable", "negotiational", "negotiatory", "negotiatable"],
+          "correct": 0,
+          "explanation": "The adjective is formed with '-able': 'negotiable'."
+        },
+        {
+          "q": "DECIDE — Rewrite 'They decided quickly, which surprised us' as a noun phrase: 'Their ___ surprised us.'",
+          "options": ["quick decision", "quick deciding", "decide quickly", "quickly decision"],
+          "correct": 0,
+          "explanation": "Nominalisation turns the verb into the noun 'decision', modified by the adjective 'quick'."
+        },
+        {
+          "q": "SENSE — Complete: 'It would be ___ to check the figures again before we publish.'",
+          "options": ["sensible", "sensitive", "sensory", "senseless"],
+          "correct": 0,
+          "explanation": "'sensible' means showing good judgement. 'sensitive' is a common false friend."
+        },
+        {
+          "q": "COHERENT — Complete: 'His argument was ___ — it was full of holes.'",
+          "options": ["incoherent", "uncoherent", "discoherent", "non-coherent"],
+          "correct": 0,
+          "explanation": "The negative form uses the prefix 'in-': 'incoherent'."
+        },
+        {
+          "q": "Which word contains a suffix meaning 'the state or quality of being'?",
+          "options": ["reliability", "reliable", "reliably", "rely"],
+          "correct": 0,
+          "explanation": "'-ity' forms an abstract noun meaning the state or quality of something."
+        },
+        {
+          "q": "INEXTRICABLE — Complete: 'The two problems are ___ linked.'",
+          "options": ["inextricably", "inextricable", "inextricability", "extricably"],
+          "correct": 0,
+          "explanation": "An adverb is needed to modify 'linked': 'inextricably linked' is a fixed collocation."
+        }
+      ]
+    },
+    {
+      "num": 4,
+      "title": "Register & Style",
+      "questions": [
+        {
+          "q": "Which sentence is appropriate for an academic essay?",
+          "options": ["The data suggest a correlation between the two variables.", "The data pretty clearly show they're linked.", "Basically, one goes up when the other does.", "You can obviously see they're connected."],
+          "correct": 0,
+          "explanation": "Cautious, precise and impersonal — 'suggest', 'correlation', no informal fillers."
+        },
+        {
+          "q": "'Kids these days spend too long on their phones.' For a formal report, 'kids' should become ___.",
+          "options": ["young people", "youngsters", "the little ones", "kids and teens"],
+          "correct": 0,
+          "explanation": "'young people' is the neutral, formal term."
+        },
+        {
+          "q": "Which feature is typical of informal speech rather than formal writing?",
+          "options": ["contractions and phrasal verbs", "nominalisation", "the passive voice", "subordinate clauses"],
+          "correct": 0,
+          "explanation": "Contractions and phrasal verbs are markers of an informal register."
+        },
+        {
+          "q": "Rewrite in a more academic register: 'Loads of studies have looked at this.'",
+          "options": ["A considerable body of research has examined this.", "Tons of research has checked this out.", "Lots of studies have looked into it.", "A whole load of studies have covered this."],
+          "correct": 0,
+          "explanation": "'a considerable body of research', 'examined' — formal, precise phrasing."
+        },
+        {
+          "q": "A headline such as 'PM to face grilling over leak' relies on ___.",
+          "options": ["informal, vivid vocabulary for impact", "the passive voice for objectivity", "technical jargon", "deliberately archaic language"],
+          "correct": 0,
+          "explanation": "'grilling' is informal and vivid — a typical feature of headline style."
+        },
+        {
+          "q": "Which tone is most effective and appropriate for a letter of complaint?",
+          "options": ["firm but polite and factual", "angry and sarcastic", "casual and chatty", "vague and over-apologetic"],
+          "correct": 0,
+          "explanation": "A firm, polite, factual tone is both appropriate and most likely to succeed."
+        },
+        {
+          "q": "'Whom' rather than 'who' is most expected in ___.",
+          "options": ["formal writing, especially after a preposition", "everyday conversation", "text messages", "advertising slogans"],
+          "correct": 0,
+          "explanation": "'to whom', 'for whom' etc. survive mainly in formal registers."
+        },
+        {
+          "q": "Which sentence is stylistically the most concise?",
+          "options": ["We must act now.", "At this moment in time, we must take action without any further delay.", "It is necessary that we should now proceed to take action.", "The taking of action is something that we must now do."],
+          "correct": 0,
+          "explanation": "It states the point with no padding or redundancy."
+        },
+        {
+          "q": "An opening such as 'Once upon a time, in a kingdom far away ...' signals the genre of ___.",
+          "options": ["a traditional story or fairy tale", "a news report", "a legal contract", "a scientific abstract"],
+          "correct": 0,
+          "explanation": "This is a conventional narrative opening for a folk tale."
+        },
+        {
+          "q": "Which phrase is too informal for a business email?",
+          "options": ["a heads-up", "advance notice", "prior warning", "early notification"],
+          "correct": 0,
+          "explanation": "'a heads-up' is informal; the others are neutral or formal equivalents."
+        }
+      ]
+    },
+    {
+      "num": 5,
+      "title": "Idiomatic & Figurative Language",
+      "questions": [
+        {
+          "q": "'The negotiations have reached a stalemate.' A 'stalemate' is ___.",
+          "options": ["a position where no progress is possible", "a surprising breakthrough", "a friendly compromise", "a short adjournment"],
+          "correct": 0,
+          "explanation": "'stalemate' (from chess) means a deadlock in which neither side can move forward."
+        },
+        {
+          "q": "If someone 'has a chip on their shoulder', they ___.",
+          "options": ["feel resentful, as if they've been treated unfairly", "are unusually generous", "have a minor injury", "are very easily amused"],
+          "correct": 0,
+          "explanation": "'a chip on your shoulder' is a lasting sense of grievance."
+        },
+        {
+          "q": "'We'll just have to play it by ear.' This means we'll ___.",
+          "options": ["decide what to do as the situation develops", "rehearse it thoroughly first", "follow the instructions exactly", "ask someone else to decide"],
+          "correct": 0,
+          "explanation": "'play it by ear' means to improvise rather than plan in advance."
+        },
+        {
+          "q": "'Her promotion ruffled a few feathers.' This means it ___.",
+          "options": ["annoyed or upset some people", "pleased absolutely everyone", "proved very expensive", "took a long time to arrange"],
+          "correct": 0,
+          "explanation": "'ruffle feathers' means to irritate or offend people."
+        },
+        {
+          "q": "Complete the fixed expression: '___ and large, the response has been positive.'",
+          "options": ["By", "At", "In", "On"],
+          "correct": 0,
+          "explanation": "'by and large' is a fixed phrase meaning 'in general, mostly'."
+        },
+        {
+          "q": "'It turned out to be a blessing in disguise.' This means it ___.",
+          "options": ["seemed bad at first but had a good outcome", "was a well-hidden gift", "was good luck that didn't last", "was a religious ceremony"],
+          "correct": 0,
+          "explanation": "'a blessing in disguise' is a misfortune that ends up being beneficial."
+        },
+        {
+          "q": "If a plan 'goes belly up', it ___.",
+          "options": ["fails completely", "succeeds beyond expectations", "is merely delayed", "becomes far more expensive"],
+          "correct": 0,
+          "explanation": "'go belly up' means to fail (the image is of a dead fish)."
+        },
+        {
+          "q": "'They were left to pick up the pieces.' This means they had to ___.",
+          "options": ["deal with the mess left by a bad situation", "physically tidy a broken object", "choose only the best parts", "start an entirely new project"],
+          "correct": 0,
+          "explanation": "The phrase is figurative: restore order after something has gone badly wrong."
+        },
+        {
+          "q": "'He merely paid lip service to the idea of reform.' This means he ___.",
+          "options": ["said he supported it but did nothing", "argued strongly against it", "worked hard to bring it about", "never mentioned it at all"],
+          "correct": 0,
+          "explanation": "'pay lip service' means to express support without acting on it."
+        },
+        {
+          "q": "Which of these is a simile rather than a metaphor?",
+          "options": ["as dry as dust", "a sea of troubles", "time is money", "the heart of the city"],
+          "correct": 0,
+          "explanation": "A simile makes an explicit comparison with 'as' or 'like'; the others are metaphors."
+        }
+      ]
+    },
+    {
+      "num": 6,
+      "title": "Discourse & Cohesion",
+      "questions": [
+        {
+          "q": "Complete: 'Two candidates impressed us. The ___ had more experience; the latter interviewed better.'",
+          "options": ["former", "first one", "earlier", "older"],
+          "correct": 0,
+          "explanation": "'the former ... the latter' — 'former' refers to the first of two things mentioned."
+        },
+        {
+          "q": "In 'She didn't apologise. This annoyed everyone.', what does 'This' refer to?",
+          "options": ["the fact that she didn't apologise", "a specific physical object", "a particular person", "the word 'apologise'"],
+          "correct": 0,
+          "explanation": "'This' can refer back to a whole idea or clause, not just a single noun."
+        },
+        {
+          "q": "Which discourse marker signals that a contrasting point is coming?",
+          "options": ["That said, ...", "What's more, ...", "To that end, ...", "In short, ..."],
+          "correct": 0,
+          "explanation": "'That said' concedes the previous point and then introduces a contrast."
+        },
+        {
+          "q": "Complete: 'The scheme is expensive. ___, it may be the only realistic option.'",
+          "options": ["Even so", "Thereby", "Hence", "Likewise"],
+          "correct": 0,
+          "explanation": "'Even so' means 'despite that' — it introduces a concessive contrast."
+        },
+        {
+          "q": "'To sum up' and 'In conclusion' are used to ___.",
+          "options": ["signal the end and a summary of the argument", "introduce a brand-new topic", "give a specific example", "express personal doubt"],
+          "correct": 0,
+          "explanation": "They are closing markers that introduce a summary."
+        },
+        {
+          "q": "Which sentence has clear reference (no ambiguity about 'she')?",
+          "options": ["When Sara met Jane, Sara was nervous.", "When Sara met Jane, she was nervous.", "Sara met Jane and she was nervous.", "She was nervous when Sara met Jane."],
+          "correct": 0,
+          "explanation": "Repeating the name removes any doubt about which person 'she' would refer to."
+        },
+        {
+          "q": "Complete: 'The first section outlines the theory. The ___ section applies it to real cases.'",
+          "options": ["subsequent", "previous", "former", "preceding"],
+          "correct": 0,
+          "explanation": "'subsequent' means coming after; 'previous' and 'preceding' mean coming before."
+        },
+        {
+          "q": "Which sentence uses substitution with 'one' correctly?",
+          "options": ["I've lost my umbrella. I need to buy a new one.", "I've lost my umbrella. I need to buy a new umbrella one.", "I've lost my umbrella. I need to buy new.", "I've lost my umbrella. I need a new it."],
+          "correct": 0,
+          "explanation": "'one' substitutes for the countable noun 'umbrella' to avoid repeating it."
+        },
+        {
+          "q": "Complete: 'The results were disappointing. ___, the team learned a great deal.'",
+          "options": ["Nonetheless", "Accordingly", "Furthermore", "Namely"],
+          "correct": 0,
+          "explanation": "'Nonetheless' introduces a contrast — something positive despite the negative."
+        },
+        {
+          "q": "What is the function of 'namely' in 'Only one option remains, namely to cancel'?",
+          "options": ["to introduce a precise specification of what was just said", "to add a separate new point", "to express a result", "to signal a contrast"],
+          "correct": 0,
+          "explanation": "'namely' introduces an exact clarification or specification."
+        }
+      ]
+    },
+    {
+      "num": 7,
+      "title": "Error Correction (Advanced)",
+      "questions": [
+        {
+          "q": "Which sentence is correct?",
+          "options": ["I look forward to hearing from you.", "I look forward to hear from you.", "I am looking forward to hear from you.", "I look forward hearing from you."],
+          "correct": 0,
+          "explanation": "'look forward to' is followed by the '-ing' form."
+        },
+        {
+          "q": "Which sentence is correct?",
+          "options": ["The number of applicants has risen sharply.", "The number of applicants have risen sharply.", "The amount of applicants has risen sharply.", "A number of applicants has risen sharply."],
+          "correct": 0,
+          "explanation": "'The number of + plural noun' takes a singular verb; countable nouns use 'number', not 'amount'."
+        },
+        {
+          "q": "Which sentence is correct?",
+          "options": ["Despite the delay, we still arrived on time.", "Despite of the delay, we still arrived on time.", "Despite the delay, but we still arrived on time.", "Although the delay, we still arrived on time."],
+          "correct": 0,
+          "explanation": "'despite + noun' (no 'of', no following 'but'); 'although' needs a full clause."
+        },
+        {
+          "q": "Which sentence is correct?",
+          "options": ["She suggested that he apply early.", "She suggested him to apply early.", "She suggested to apply early.", "She suggested him applying early."],
+          "correct": 0,
+          "explanation": "'suggest that + subject + base form'; 'suggest' does not take 'object + to-infinitive'."
+        },
+        {
+          "q": "Which sentence is correct?",
+          "options": ["There are fewer cars on the road at weekends.", "There are less cars on the road at weekends.", "There is fewer cars on the road at weekends.", "There are lesser cars on the road at weekends."],
+          "correct": 0,
+          "explanation": "'fewer' + countable plural, and the verb agrees with the plural 'cars'."
+        },
+        {
+          "q": "Which sentence is correct?",
+          "options": ["It's one of the best books I've ever read.", "It's one of the best book I've ever read.", "It's one of the best books I've never read.", "It's one of the better books I've ever read."],
+          "correct": 0,
+          "explanation": "'one of the + superlative + plural noun', with 'ever' (not 'never') after the present perfect."
+        },
+        {
+          "q": "Which sentence is correct?",
+          "options": ["Had I known, I would have acted differently.", "If I would have known, I would have acted differently.", "Had I have known, I would have acted differently.", "If I had have known, I would act differently."],
+          "correct": 0,
+          "explanation": "Inverted third conditional: 'Had I known, I would have + past participle'."
+        },
+        {
+          "q": "Which sentence is correct?",
+          "options": ["The information you gave me was very helpful.", "The informations you gave me were very helpful.", "The information you gave me were very helpful.", "An information you gave me was very helpful."],
+          "correct": 0,
+          "explanation": "'information' is uncountable: no plural, no 'an', and it takes a singular verb."
+        },
+        {
+          "q": "Which sentence is correct?",
+          "options": ["Neither of the options is acceptable.", "Neither of the options are acceptable.", "None of the option is acceptable.", "Neither of the option is acceptable."],
+          "correct": 0,
+          "explanation": "'neither of the + plural noun'; in formal usage it takes a singular verb."
+        },
+        {
+          "q": "Which sentence is correct?",
+          "options": ["This is the man whose son won the prize.", "This is the man who's son won the prize.", "This is the man which son won the prize.", "This is the man that his son won the prize."],
+          "correct": 0,
+          "explanation": "'whose' is the possessive relative pronoun. 'who's' means 'who is'."
+        }
+      ]
+    },
+    {
+      "num": 8,
+      "title": "Collocations & Lexical Chunks",
+      "questions": [
+        {
+          "q": "Complete: 'The findings ___ serious doubt ___ the original theory.'",
+          "options": ["cast / on", "cast / in", "put / at", "throw / to"],
+          "correct": 0,
+          "explanation": "The collocation is 'cast doubt on something'."
+        },
+        {
+          "q": "Which adjective collocates with 'rain'?",
+          "options": ["torrential", "severe", "strong", "intense"],
+          "correct": 0,
+          "explanation": "'torrential rain' is the established collocation."
+        },
+        {
+          "q": "Complete: 'She ___ a strong case for extra funding.'",
+          "options": ["made", "did", "took", "gave"],
+          "correct": 0,
+          "explanation": "The collocation is 'make a case for something'."
+        },
+        {
+          "q": "Complete the formal chunk: 'With ___ to your recent enquiry, ...'",
+          "options": ["regard", "regard of", "regarding of", "respect of"],
+          "correct": 0,
+          "explanation": "The standard formal chunk is 'with regard to'."
+        },
+        {
+          "q": "Which verb collocates with 'a conclusion'?",
+          "options": ["reach", "achieve", "gain", "win"],
+          "correct": 0,
+          "explanation": "'reach a conclusion' (also 'come to' or 'draw' a conclusion)."
+        },
+        {
+          "q": "Complete: 'The proposal ___ widespread criticism.'",
+          "options": ["drew", "pulled", "caught", "took"],
+          "correct": 0,
+          "explanation": "'draw criticism' means to attract criticism."
+        },
+        {
+          "q": "Complete the chunk: 'It goes ___ saying that safety comes first.'",
+          "options": ["without", "beyond", "short of", "past"],
+          "correct": 0,
+          "explanation": "'it goes without saying' means 'it is so obvious it need not be stated'."
+        },
+        {
+          "q": "Which is the correct academic hedging chunk?",
+          "options": ["to some extent", "to some extend", "in some extent", "at some extent"],
+          "correct": 0,
+          "explanation": "'to some extent' — note the noun 'extent' and the preposition 'to'."
+        },
+        {
+          "q": "Complete: 'The two events are not ___ connected.'",
+          "options": ["directly", "heavily", "sharply", "widely"],
+          "correct": 0,
+          "explanation": "'directly connected' is the natural collocation here."
+        },
+        {
+          "q": "Complete: 'The report ___ light ___ several previously unknown problems.'",
+          "options": ["shed / on", "shed / to", "put / on", "gave / in"],
+          "correct": 0,
+          "explanation": "'shed light on something' means to make it clearer or reveal it."
+        }
+      ]
+    },
+    {
+      "num": 9,
+      "title": "Inference & Implied Meaning",
+      "questions": [
+        {
+          "q": "'I wouldn't say she's the friendliest person I've ever met.' The speaker implies that she is ___.",
+          "options": ["not very friendly", "extremely friendly", "friendly only to close friends", "very popular"],
+          "correct": 0,
+          "explanation": "Understatement (litotes): saying less than is meant in order to imply a negative."
+        },
+        {
+          "q": "A: 'Are you coming to the party?'  B: 'I've got a lot of work on.'  B is implying that ___.",
+          "options": ["they probably won't come", "they will definitely come", "they haven't heard about it", "they would like a lift there"],
+          "correct": 0,
+          "explanation": "Offering a reason instead of a direct 'no' is an indirect way of declining."
+        },
+        {
+          "q": "'The food was ... interesting.' The pause and the word 'interesting' suggest the speaker ___.",
+          "options": ["did not really like it but is trying to be polite", "genuinely enjoyed it and found it memorable", "had never come across that particular dish before", "thought it was far too heavily spiced"],
+          "correct": 0,
+          "explanation": "A hesitant 'interesting' is a common polite way to avoid saying something negative."
+        },
+        {
+          "q": "'Even the critics admitted the film had a few good moments.' This implies that ___.",
+          "options": ["the critics were generally negative about it", "the critics loved the film", "there were exactly three good scenes", "the film won several awards"],
+          "correct": 0,
+          "explanation": "'Even ... admitted' plus 'a few' signals grudging, very limited praise."
+        },
+        {
+          "q": "'She's certainly not short of confidence.' The speaker most likely thinks she is ___.",
+          "options": ["possibly over-confident", "rather shy", "dishonest", "underqualified"],
+          "correct": 0,
+          "explanation": "Litotes with a faintly critical edge — hinting she has slightly too much confidence."
+        },
+        {
+          "q": "A: 'Did you enjoy the lecture?'  B: 'Well, it finished eventually.'  B implies the lecture was ___.",
+          "options": ["too long or boring", "genuinely fascinating", "cancelled", "moved to another room"],
+          "correct": 0,
+          "explanation": "Commenting only on the fact that it ended implies it dragged on."
+        },
+        {
+          "q": "'To be fair, he did warn us.' This phrase signals that the speaker is ___.",
+          "options": ["conceding a point that works in the other person's favour", "strongly disagreeing with what was just said", "deliberately steering the conversation elsewhere", "saying the opposite of what is meant, as a joke"],
+          "correct": 0,
+          "explanation": "'to be fair' introduces a concession that partly excuses someone."
+        },
+        {
+          "q": "In response to someone's summary, 'That's one way of putting it' suggests the speaker ___.",
+          "options": ["doesn't fully agree with how it was expressed", "completely agrees with it", "didn't hear it clearly", "wants far more detail"],
+          "correct": 0,
+          "explanation": "It implies that a more accurate — or less flattering — version exists."
+        },
+        {
+          "q": "'I'm not saying it's your fault, but the problems started when you took over.' The speaker is ___.",
+          "options": ["implying that it is at least partly the listener's fault", "clearing the listener of any blame", "asking a genuine question", "praising the listener's work"],
+          "correct": 0,
+          "explanation": "'I'm not saying X, but [evidence for X]' is a standard way of implying X."
+        },
+        {
+          "q": "'You could have told me!' Here the speaker is expressing ___.",
+          "options": ["annoyance at not having been told earlier", "genuine uncertainty about what happened", "a polite request for information", "gratitude for having been informed"],
+          "correct": 0,
+          "explanation": "'could have + past participle' is used here as a reproach about something not done."
+        }
+      ]
+    },
+    {
+      "num": 10,
+      "title": "Verb Patterns & Complementation",
+      "questions": [
+        {
+          "q": "Complete: 'They accused him ___ the documents.'",
+          "options": ["of leaking", "to leak", "for leaking", "with leaking"],
+          "correct": 0,
+          "explanation": "'accuse someone of + -ing'."
+        },
+        {
+          "q": "Complete: 'She reminded me ___ the report before Friday.'",
+          "options": ["to send", "sending", "of send", "that send"],
+          "correct": 0,
+          "explanation": "'remind someone to do something'."
+        },
+        {
+          "q": "Complete: 'I can't help ___ that something is wrong.'",
+          "options": ["feeling", "to feel", "feel", "felt"],
+          "correct": 0,
+          "explanation": "'can't help + -ing' means 'be unable to stop yourself'."
+        },
+        {
+          "q": "Complete: 'He denied ___ anything about the plan.'",
+          "options": ["knowing", "to know", "that know", "of knowing"],
+          "correct": 0,
+          "explanation": "'deny' is followed by the '-ing' form."
+        },
+        {
+          "q": "Complete: 'We are looking to the government ___ a solution.'",
+          "options": ["to provide", "providing", "for provide", "that provides"],
+          "correct": 0,
+          "explanation": "'look to someone to do something' = rely on them to do it."
+        },
+        {
+          "q": "Complete: 'The manager had us ___ overtime all week.'",
+          "options": ["work", "to work", "working", "worked"],
+          "correct": 0,
+          "explanation": "Causative 'have someone do something' takes the bare infinitive."
+        },
+        {
+          "q": "Complete: 'I'd advise ___ until the results are confirmed.'",
+          "options": ["waiting", "to wait", "that wait", "for waiting"],
+          "correct": 0,
+          "explanation": "'advise + -ing' when there is no object ('advise someone to wait' when there is one)."
+        },
+        {
+          "q": "Complete: 'It's no good pretending ___ surprised.'",
+          "options": ["to be", "being", "be", "that be"],
+          "correct": 0,
+          "explanation": "'pretend' is followed by 'to + infinitive'."
+        },
+        {
+          "q": "Complete: 'The new rules ___ every member of staff to log their calls.'",
+          "options": ["require", "demand", "insist", "suggest"],
+          "correct": 0,
+          "explanation": "'require someone to do something'. 'demand / insist / suggest' take 'that + clause'."
+        },
+        {
+          "q": "Complete: 'I resent ___ to explain myself every time.'",
+          "options": ["having", "to have", "that have", "for having"],
+          "correct": 0,
+          "explanation": "'resent + -ing' (here, 'resent having to ...')."
+        }
+      ]
+    }
+  ]
+}

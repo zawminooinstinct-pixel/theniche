@@ -7,6 +7,9 @@
     "dev": "vite",
     "build": "vite build",
     "lint": "eslint .",
+    "check:quiz": "node scripts/check-quiz.mjs",
+    "learn:apply": "node scripts/apply-level.mjs",
+    "learn:review": "node scripts/review-doc.mjs",
     "preview": "vite preview",
     "typecheck": "tsc --noEmit -p tsconfig.app.json"
   },

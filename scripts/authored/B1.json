@@ -1,0 +1,666 @@
+{
+  "code": "B1",
+  "name": "B1 — Intermediate",
+  "parts": [
+    {
+      "num": 1,
+      "title": "Present Perfect Tense",
+      "questions": [
+        {
+          "q": "Complete: 'I ___ this film before, so I know the ending.'",
+          "options": ["'ve seen", "saw", "see", "'m seeing"],
+          "correct": 0,
+          "explanation": "Present perfect for a past experience that matters now (I know the ending)."
+        },
+        {
+          "q": "Complete: 'She ___ in Berlin since 2019.'",
+          "options": ["has lived", "lives", "lived", "is living"],
+          "correct": 0,
+          "explanation": "'Since 2019' with a situation continuing up to now needs the present perfect."
+        },
+        {
+          "q": "Choose the correct sentence.",
+          "options": ["Have you ever been to Japan?", "Have you ever gone to Japan?", "Did you ever been to Japan?", "Have you ever be to Japan?"],
+          "correct": 0,
+          "explanation": "'been to' = visited and returned. 'gone to' means the person is still there."
+        },
+        {
+          "q": "Complete: 'We haven't finished the report ___.'",
+          "options": ["yet", "already", "just", "still"],
+          "correct": 0,
+          "explanation": "'Yet' goes at the end of negatives and questions, meaning 'up to now'."
+        },
+        {
+          "q": "Complete: 'He ___ his keys, so he can't get into the flat.'",
+          "options": ["has lost", "lost", "loses", "is losing"],
+          "correct": 0,
+          "explanation": "Present perfect: a past action with a result that matters now."
+        },
+        {
+          "q": "A: 'Shall we watch this?'  B: 'No, I ___ it.'",
+          "options": ["'ve already seen", "already saw", "'m already seeing", "already see"],
+          "correct": 0,
+          "explanation": "'already' with the present perfect: it was completed before now."
+        },
+        {
+          "q": "Choose the correct sentence.",
+          "options": ["I've known her for ten years.", "I know her for ten years.", "I've known her since ten years.", "I'm knowing her for ten years."],
+          "correct": 0,
+          "explanation": "'for' + a period of time. 'Know' is a state verb, so no continuous form."
+        },
+        {
+          "q": "Complete: 'They ___ heard the news.'",
+          "options": ["have just", "just have", "are just", "just are"],
+          "correct": 0,
+          "explanation": "'just' goes between 'have' and the past participle: 'have just heard'."
+        },
+        {
+          "q": "Complete: 'I ___ to Paris last year.'",
+          "options": ["went", "have gone", "have been going", "go"],
+          "correct": 0,
+          "explanation": "A finished past time ('last year') needs the past simple, not the present perfect."
+        },
+        {
+          "q": "Complete: 'This is the best meal I ___ eaten in a long time.'",
+          "options": ["'ve", "had", "did", "was"],
+          "correct": 0,
+          "explanation": "'the best ... (that) I have ever eaten' — present perfect with a superlative."
+        }
+      ]
+    },
+    {
+      "num": 2,
+      "title": "Modal Verbs",
+      "questions": [
+        {
+          "q": "Complete: 'You ___ smoke in here — it's a hospital.'",
+          "options": ["mustn't", "don't have to", "needn't", "wouldn't"],
+          "correct": 0,
+          "explanation": "'mustn't' means it is prohibited / not allowed."
+        },
+        {
+          "q": "Complete: 'It's a holiday tomorrow, so we ___ get up early.'",
+          "options": ["don't have to", "mustn't", "can't", "shouldn't"],
+          "correct": 0,
+          "explanation": "'don't have to' means it isn't necessary. 'mustn't' would mean it's forbidden."
+        },
+        {
+          "q": "Complete: 'That ___ be John at the door — he's still at work.'",
+          "options": ["can't", "mustn't", "shouldn't", "wouldn't"],
+          "correct": 0,
+          "explanation": "'can't' expresses a confident negative deduction (it's impossible)."
+        },
+        {
+          "q": "Complete: 'She's not answering. She ___ be asleep.'",
+          "options": ["might", "can", "must not", "should"],
+          "correct": 0,
+          "explanation": "'might' expresses a possibility that you are not sure about."
+        },
+        {
+          "q": "Complete: 'When I was younger, I ___ run 10 km without stopping.'",
+          "options": ["could", "can", "was able", "manage to"],
+          "correct": 0,
+          "explanation": "'could' expresses general ability in the past."
+        },
+        {
+          "q": "Complete: 'You ___ see a doctor about that cough.'",
+          "options": ["should", "must to", "had to", "can"],
+          "correct": 0,
+          "explanation": "'should' + base verb is used to give advice."
+        },
+        {
+          "q": "Choose the correct sentence.",
+          "options": ["You must have a ticket to enter.", "You must to have a ticket to enter.", "You must having a ticket to enter.", "You have must a ticket to enter."],
+          "correct": 0,
+          "explanation": "Modal + bare infinitive: 'must have' (no 'to', no '-ing')."
+        },
+        {
+          "q": "Complete: 'The deadline is Friday, so we ___ finish it all today.'",
+          "options": ["don't have to", "mustn't", "can't", "haven't to"],
+          "correct": 0,
+          "explanation": "There's still time, so finishing today isn't necessary — 'don't have to'."
+        },
+        {
+          "q": "Complete: 'He ___ be very rich — look at that car.'",
+          "options": ["must", "can't", "needn't", "shouldn't"],
+          "correct": 0,
+          "explanation": "'must' expresses a confident positive deduction based on evidence."
+        },
+        {
+          "q": "Complete: '___ I use your phone for a moment?'",
+          "options": ["Could", "Should", "Must", "Would"],
+          "correct": 0,
+          "explanation": "'Could I ...?' is a polite way of asking permission."
+        }
+      ]
+    },
+    {
+      "num": 3,
+      "title": "Intermediate Vocabulary",
+      "questions": [
+        {
+          "q": "'Reluctant' means ___.",
+          "options": ["unwilling to do something", "very tired", "extremely happy", "careless"],
+          "correct": 0,
+          "explanation": "If you are reluctant, you do not want to do something."
+        },
+        {
+          "q": "Complete: 'She ___ her train because the traffic was terrible.'",
+          "options": ["missed", "lost", "failed", "escaped"],
+          "correct": 0,
+          "explanation": "To 'miss' a train means to fail to catch it."
+        },
+        {
+          "q": "The verb meaning 'to travel regularly between home and work' is ___.",
+          "options": ["commute", "migrate", "wander", "tour"],
+          "correct": 0,
+          "explanation": "To commute is to make the regular daily journey to and from work."
+        },
+        {
+          "q": "Complete: 'The project was a huge ___; everyone was proud of it.'",
+          "options": ["success", "succeed", "successful", "successfully"],
+          "correct": 0,
+          "explanation": "After 'a huge' we need a noun: 'success'."
+        },
+        {
+          "q": "'Sustainable' development is development that ___.",
+          "options": ["can continue over time without harming the future", "produces results as quickly as possible", "requires a great deal of money to begin", "brings benefits only to large cities"],
+          "correct": 0,
+          "explanation": "'Sustainable' means able to continue over time without causing damage."
+        },
+        {
+          "q": "Complete: 'I was ___ with the film — I'd expected it to be much better.'",
+          "options": ["disappointed", "disappointing", "disappoint", "disappointment"],
+          "correct": 0,
+          "explanation": "People feel 'disappointed' (-ed). A thing that causes the feeling is 'disappointing' (-ing)."
+        },
+        {
+          "q": "Which word is the opposite of 'temporary'?",
+          "options": ["permanent", "modern", "possible", "regular"],
+          "correct": 0,
+          "explanation": "'Temporary' means for a short time; 'permanent' means lasting or for ever."
+        },
+        {
+          "q": "Complete: 'Prices have risen ___ over the past year — a little each month.'",
+          "options": ["gradually", "suddenly", "rarely", "hardly"],
+          "correct": 0,
+          "explanation": "'Gradually' means slowly and steadily, step by step."
+        },
+        {
+          "q": "'An urban area' is ___.",
+          "options": ["a town or city", "a farming area", "a forest", "a desert"],
+          "correct": 0,
+          "explanation": "'Urban' relates to a town or city. Its opposite is 'rural'."
+        },
+        {
+          "q": "Complete: 'You should ___ advice from a lawyer before you sign.'",
+          "options": ["seek", "search", "look", "research"],
+          "correct": 0,
+          "explanation": "'seek advice' is the standard collocation (a more formal way to say 'ask for')."
+        }
+      ]
+    },
+    {
+      "num": 4,
+      "title": "Reported Speech",
+      "questions": [
+        {
+          "q": "Direct: 'I am tired.'  →  'She said she ___ tired.'",
+          "options": ["was", "is", "were", "has been"],
+          "correct": 0,
+          "explanation": "When reporting, the present ('am') usually shifts back to the past ('was')."
+        },
+        {
+          "q": "Direct: 'I'll call you tomorrow.'  →  'He said he ___ call me the next day.'",
+          "options": ["would", "will", "had", "is going to"],
+          "correct": 0,
+          "explanation": "'will' shifts to 'would' in reported speech."
+        },
+        {
+          "q": "Direct: 'Do you speak French?'  →  'She asked me ___ French.'",
+          "options": ["if I spoke", "do I speak", "if did I speak", "that I speak"],
+          "correct": 0,
+          "explanation": "Reported yes/no questions use 'if/whether' + normal word order, with backshift."
+        },
+        {
+          "q": "Direct: 'Don't touch it!'  →  'He told me ___ it.'",
+          "options": ["not to touch", "don't touch", "not touching", "to not touched"],
+          "correct": 0,
+          "explanation": "Reported negative commands: 'told + object + not to + infinitive'."
+        },
+        {
+          "q": "Choose the correct sentence.",
+          "options": ["She said that she felt ill.", "She said me that she felt ill.", "She told that she felt ill.", "She said to feel ill."],
+          "correct": 0,
+          "explanation": "'say' takes no personal object here. 'tell' needs one: 'told me that ...'."
+        },
+        {
+          "q": "Direct: 'I have finished.'  →  'He said he ___ finished.'",
+          "options": ["had", "has", "have", "was"],
+          "correct": 0,
+          "explanation": "Present perfect ('have finished') shifts to past perfect ('had finished')."
+        },
+        {
+          "q": "Direct: 'Where do you live?'  →  'They asked me where I ___.'",
+          "options": ["lived", "do I live", "did I live", "live"],
+          "correct": 0,
+          "explanation": "Reported wh-questions: question word + subject + verb (backshifted), no 'do'."
+        },
+        {
+          "q": "Direct: 'We can help.'  →  'They said they ___ help.'",
+          "options": ["could", "can", "would can", "had can"],
+          "correct": 0,
+          "explanation": "'can' shifts to 'could' in reported speech."
+        },
+        {
+          "q": "Direct: 'Please open the window.'  →  'She asked me ___ the window.'",
+          "options": ["to open", "open", "opening", "that I open"],
+          "correct": 0,
+          "explanation": "Reported requests: 'asked + object + to + infinitive'."
+        },
+        {
+          "q": "Direct: 'I saw him yesterday.'  →  'She said she ___ him the day before.'",
+          "options": ["had seen", "has seen", "saw", "was seeing"],
+          "correct": 0,
+          "explanation": "Past simple often shifts to past perfect, and 'yesterday' becomes 'the day before'."
+        }
+      ]
+    },
+    {
+      "num": 5,
+      "title": "Common Idioms & Fixed Expressions",
+      "questions": [
+        {
+          "q": "If a task is 'a piece of cake', it is ___.",
+          "options": ["very easy", "very tasty", "very expensive", "a celebration"],
+          "correct": 0,
+          "explanation": "'a piece of cake' means something very easy to do."
+        },
+        {
+          "q": "Someone who is 'under the weather' is ___.",
+          "options": ["feeling slightly ill", "very angry", "extremely busy", "caught in the rain"],
+          "correct": 0,
+          "explanation": "'under the weather' means not feeling well."
+        },
+        {
+          "q": "To 'break the ice' when you meet new people means to ___.",
+          "options": ["say or do something to get people talking and relaxed", "make a bad first impression by being rude", "refuse to speak to anyone in the room", "start a heated argument about something"],
+          "correct": 0,
+          "explanation": "'break the ice' = ease the awkward feeling between people who don't know each other."
+        },
+        {
+          "q": "If something 'costs an arm and a leg', it is ___.",
+          "options": ["very expensive", "dangerous", "illegal", "broken"],
+          "correct": 0,
+          "explanation": "'cost an arm and a leg' = be very expensive."
+        },
+        {
+          "q": "Complete the collocation: 'to ___ a decision'.",
+          "options": ["make", "do", "take", "have"],
+          "correct": 0,
+          "explanation": "The standard collocation is 'make a decision'."
+        },
+        {
+          "q": "Complete the collocation: 'to ___ your homework'.",
+          "options": ["do", "make", "take", "have"],
+          "correct": 0,
+          "explanation": "The standard collocation is 'do your homework'."
+        },
+        {
+          "q": "'Let's call it a day' means ___.",
+          "options": ["let's stop working for now", "let's choose a name for the day", "let's take a long holiday", "let's start all over again"],
+          "correct": 0,
+          "explanation": "'call it a day' = decide to stop an activity for the time being."
+        },
+        {
+          "q": "If you 'change your mind', you ___.",
+          "options": ["decide something different from what you decided before", "suddenly become confused about the situation", "forget what you had planned to do", "manage to persuade someone else to agree"],
+          "correct": 0,
+          "explanation": "'change your mind' = decide something different from what you decided earlier."
+        },
+        {
+          "q": "Complete: 'I can't decide. I'm ___ two minds about it.'",
+          "options": ["in", "on", "at", "between"],
+          "correct": 0,
+          "explanation": "The fixed phrase is 'in two minds' — unable to decide."
+        },
+        {
+          "q": "'Once in a blue moon' means ___.",
+          "options": ["very rarely", "every night", "very soon", "only on holidays"],
+          "correct": 0,
+          "explanation": "'once in a blue moon' = almost never, very seldom."
+        }
+      ]
+    },
+    {
+      "num": 6,
+      "title": "Conditional Sentences (Zero & First)",
+      "questions": [
+        {
+          "q": "Complete: 'If you heat water to 100°C, it ___.'",
+          "options": ["boils", "will boil", "would boil", "boiled"],
+          "correct": 0,
+          "explanation": "Zero conditional (general truths): 'if' + present simple, present simple."
+        },
+        {
+          "q": "Complete: 'If it ___ tomorrow, we'll stay at home.'",
+          "options": ["rains", "will rain", "rained", "is going to rain"],
+          "correct": 0,
+          "explanation": "First conditional: 'if' + present simple, 'will' + verb. No 'will' after 'if'."
+        },
+        {
+          "q": "Complete: 'You won't pass the exam ___ you study harder.'",
+          "options": ["unless", "if", "when", "as"],
+          "correct": 0,
+          "explanation": "'unless' means 'if ... not': 'if you don't study harder'."
+        },
+        {
+          "q": "Choose the correct sentence.",
+          "options": ["If I see her, I'll tell her.", "If I'll see her, I'll tell her.", "If I see her, I tell her.", "When I'll see her, I tell her."],
+          "correct": 0,
+          "explanation": "First conditional: present simple in the 'if' clause, 'will' in the result clause."
+        },
+        {
+          "q": "Complete: 'If I ___ tired, I go to bed early.'",
+          "options": ["am", "will be", "would be", "was"],
+          "correct": 0,
+          "explanation": "Zero conditional uses the present simple in both clauses."
+        },
+        {
+          "q": "Complete: 'If we don't leave now, we ___ the start of the film.'",
+          "options": ["'ll miss", "miss", "missed", "would miss"],
+          "correct": 0,
+          "explanation": "First conditional result clause uses 'will': 'we'll miss'."
+        },
+        {
+          "q": "Complete: 'I'll give her the message ___ I see her — I'm meeting her at two.'",
+          "options": ["when", "unless", "if only", "in case"],
+          "correct": 0,
+          "explanation": "'when' — you are sure it will happen. 'if' would suggest you're not sure."
+        },
+        {
+          "q": "Complete: 'Take an umbrella ___ it rains later.'",
+          "options": ["in case", "if", "unless", "when"],
+          "correct": 0,
+          "explanation": "'in case' = as a precaution against a possible future situation."
+        },
+        {
+          "q": "'Unless you hurry' means ___.",
+          "options": ["if you don't hurry", "because you hurry", "when you hurry", "although you hurry"],
+          "correct": 0,
+          "explanation": "'unless' = 'if ... not'."
+        },
+        {
+          "q": "Complete: 'If the bus ___ late, we'll get a taxi.'",
+          "options": ["is", "will be", "would be", "was"],
+          "correct": 0,
+          "explanation": "Present simple after 'if' in the first conditional."
+        }
+      ]
+    },
+    {
+      "num": 7,
+      "title": "Gerunds & Infinitives",
+      "questions": [
+        {
+          "q": "Complete: 'I enjoy ___ to music in the evening.'",
+          "options": ["listening", "to listen", "listen", "listened"],
+          "correct": 0,
+          "explanation": "'enjoy' is always followed by the '-ing' form."
+        },
+        {
+          "q": "Complete: 'She decided ___ a new car.'",
+          "options": ["to buy", "buying", "buy", "bought"],
+          "correct": 0,
+          "explanation": "'decide' is followed by 'to + infinitive'."
+        },
+        {
+          "q": "Complete: 'He's very good at ___ problems.'",
+          "options": ["solving", "to solve", "solve", "solved"],
+          "correct": 0,
+          "explanation": "After a preposition ('at'), use the '-ing' form."
+        },
+        {
+          "q": "Complete: 'They want ___ early tomorrow morning.'",
+          "options": ["to leave", "leaving", "leave", "left"],
+          "correct": 0,
+          "explanation": "'want' is followed by 'to + infinitive'."
+        },
+        {
+          "q": "Complete: 'Would you mind ___ the door?'",
+          "options": ["closing", "to close", "close", "closed"],
+          "correct": 0,
+          "explanation": "'mind' is followed by the '-ing' form."
+        },
+        {
+          "q": "Complete: 'We stopped ___ a coffee on the way here.' (= we stopped in order to have one)",
+          "options": ["to have", "having", "have", "had"],
+          "correct": 0,
+          "explanation": "'stop + to + infinitive' = pause one activity in order to do another. 'stop + -ing' means quit."
+        },
+        {
+          "q": "Complete: 'I'm looking forward to ___ you again soon.'",
+          "options": ["seeing", "see", "to see", "saw"],
+          "correct": 0,
+          "explanation": "In 'look forward to', 'to' is a preposition, so it's followed by '-ing'."
+        },
+        {
+          "q": "Choose the correct sentence.",
+          "options": ["It's difficult to learn a language.", "It's difficult learning a language for me.", "Is difficult to learn a language.", "It's difficult learn a language."],
+          "correct": 0,
+          "explanation": "The pattern is 'It's + adjective + to + infinitive'."
+        },
+        {
+          "q": "Complete: 'He promised ___ late again.'",
+          "options": ["not to be", "to not be", "not being", "don't be"],
+          "correct": 0,
+          "explanation": "The negative infinitive is 'not to be' ('not' comes before 'to')."
+        },
+        {
+          "q": "Complete: 'I went to the shop ___ some milk.'",
+          "options": ["to buy", "for buy", "for buying", "buy"],
+          "correct": 0,
+          "explanation": "'to + infinitive' expresses purpose — it answers 'why?'."
+        }
+      ]
+    },
+    {
+      "num": 8,
+      "title": "Linking Words & Discourse Markers",
+      "questions": [
+        {
+          "q": "Complete: 'It was raining hard. ___, we decided to go for a walk.'",
+          "options": ["However", "Therefore", "Because", "So"],
+          "correct": 0,
+          "explanation": "'However' introduces a contrast with the previous idea."
+        },
+        {
+          "q": "Complete: 'She studied hard all year. ___, she passed the exam easily.'",
+          "options": ["Therefore", "However", "Although", "Despite"],
+          "correct": 0,
+          "explanation": "'Therefore' introduces a result or consequence."
+        },
+        {
+          "q": "Complete: '___ the bad weather, the match went ahead.'",
+          "options": ["Despite", "Although", "However", "Because"],
+          "correct": 0,
+          "explanation": "'Despite' + noun phrase shows contrast: bad weather, but the match happened."
+        },
+        {
+          "q": "Complete: '___ it was expensive, we decided to buy it.'",
+          "options": ["Although", "Despite", "However", "Therefore"],
+          "correct": 0,
+          "explanation": "'Although' + clause (subject + verb) shows contrast."
+        },
+        {
+          "q": "Complete: 'The city has wonderful museums. ___, the food is excellent.'",
+          "options": ["In addition", "However", "Otherwise", "Instead"],
+          "correct": 0,
+          "explanation": "'In addition' adds a further supporting point."
+        },
+        {
+          "q": "Choose the correct sentence.",
+          "options": ["Despite the rain, we enjoyed the day.", "Despite of the rain, we enjoyed the day.", "Despite it was raining, we enjoyed the day.", "Despite to rain, we enjoyed the day."],
+          "correct": 0,
+          "explanation": "'despite' is followed by a noun phrase — no 'of', and not a full clause."
+        },
+        {
+          "q": "Complete: 'Hurry up, ___ we'll miss the train.'",
+          "options": ["otherwise", "however", "therefore", "although"],
+          "correct": 0,
+          "explanation": "'otherwise' means 'if you don't' / 'if not'."
+        },
+        {
+          "q": "Complete: 'He's very experienced. His brother, ___, has only just started.'",
+          "options": ["on the other hand", "therefore", "as a result", "in addition"],
+          "correct": 0,
+          "explanation": "'on the other hand' introduces a contrasting point of view or situation."
+        },
+        {
+          "q": "Complete: 'The plan has real risks. ___, it could bring big rewards.'",
+          "options": ["Nevertheless", "Therefore", "Similarly", "Consequently"],
+          "correct": 0,
+          "explanation": "'Nevertheless' means 'in spite of that' — it introduces a contrast."
+        },
+        {
+          "q": "Complete: 'We need to cut costs. ___, we'll start by reducing travel.'",
+          "options": ["For example", "However", "On the contrary", "Even so"],
+          "correct": 0,
+          "explanation": "'For example' introduces a specific case of the general point."
+        }
+      ]
+    },
+    {
+      "num": 9,
+      "title": "Passive Voice (Introduction)",
+      "questions": [
+        {
+          "q": "Change to passive: 'Someone cleans the office every day.'",
+          "options": ["The office is cleaned every day.", "The office cleans every day.", "The office is cleaning every day.", "The office has cleaned every day."],
+          "correct": 0,
+          "explanation": "Present simple passive: 'is/are + past participle'."
+        },
+        {
+          "q": "Complete: 'This bridge ___ in 1932.'",
+          "options": ["was built", "was build", "built", "is built"],
+          "correct": 0,
+          "explanation": "Past simple passive: 'was + past participle' (build → built)."
+        },
+        {
+          "q": "Which sentence is in the passive voice?",
+          "options": ["The window was broken by the storm.", "The storm broke the window.", "The window broke suddenly.", "The storm was breaking things."],
+          "correct": 0,
+          "explanation": "In the passive, the subject receives the action: 'was broken by the storm'."
+        },
+        {
+          "q": "Complete: 'English ___ in many countries around the world.'",
+          "options": ["is spoken", "speaks", "is speaking", "spoken"],
+          "correct": 0,
+          "explanation": "Present simple passive: 'is spoken'."
+        },
+        {
+          "q": "Change to passive: 'They will announce the results tomorrow.'",
+          "options": ["The results will be announced tomorrow.", "The results will announce tomorrow.", "The results are announced tomorrow.", "The results will been announced tomorrow."],
+          "correct": 0,
+          "explanation": "Future passive: 'will be + past participle'."
+        },
+        {
+          "q": "Complete: 'The Mona Lisa ___ by Leonardo da Vinci.'",
+          "options": ["was painted", "painted", "was paint", "is painting"],
+          "correct": 0,
+          "explanation": "Past passive with a known agent: 'was painted by ...'."
+        },
+        {
+          "q": "Why do we often choose the passive?",
+          "options": ["when the doer is unknown or not important", "to make the sentence longer", "because it is only used in questions", "because it can only describe the past"],
+          "correct": 0,
+          "explanation": "The passive puts the focus on the action or its receiver, not on who did it."
+        },
+        {
+          "q": "Complete: 'My car ___ at the moment, so I came by bus.'",
+          "options": ["is being repaired", "is repairing", "repairs", "was repaired"],
+          "correct": 0,
+          "explanation": "Present continuous passive: 'is being + past participle'."
+        },
+        {
+          "q": "Choose the correct sentence.",
+          "options": ["These shoes were made in Italy.", "These shoes were make in Italy.", "These shoes are make in Italy.", "These shoes made in Italy."],
+          "correct": 0,
+          "explanation": "Past passive: 'were made' (make → made)."
+        },
+        {
+          "q": "Complete: 'Millions of trees ___ every year to make paper.'",
+          "options": ["are cut down", "cut down", "is cut down", "are cutting down"],
+          "correct": 0,
+          "explanation": "Present simple passive with a plural subject: 'are cut down'."
+        }
+      ]
+    },
+    {
+      "num": 10,
+      "title": "Vocabulary in Context",
+      "questions": [
+        {
+          "q": "Complete: 'Can you ___ me your pen? I'll give it back in a minute.'",
+          "options": ["lend", "borrow", "rent", "owe"],
+          "correct": 0,
+          "explanation": "You 'lend' something to someone; you 'borrow' something from someone."
+        },
+        {
+          "q": "Complete: 'I need to ___ some money from the bank.'",
+          "options": ["borrow", "lend", "earn", "give"],
+          "correct": 0,
+          "explanation": "You 'borrow' money from a bank and pay it back later."
+        },
+        {
+          "q": "Complete: 'Remember to ___ your umbrella when you leave the house.'",
+          "options": ["take", "bring", "fetch", "carry off"],
+          "correct": 0,
+          "explanation": "'take' = move something away from here. 'bring' = move it towards the speaker."
+        },
+        {
+          "q": "Which word means 'to say that you are sorry'?",
+          "options": ["apologise", "complain", "criticise", "argue"],
+          "correct": 0,
+          "explanation": "To apologise is to say sorry for something."
+        },
+        {
+          "q": "The word 'unhappy' is formed by adding the prefix ___.",
+          "options": ["un-", "-ness", "re-", "-ful"],
+          "correct": 0,
+          "explanation": "'un-' is a negative prefix added to the front of a word."
+        },
+        {
+          "q": "Complete: 'She's very ___. She'll help anyone who asks.'",
+          "options": ["helpful", "helpless", "helping", "helped"],
+          "correct": 0,
+          "explanation": "'-ful' means 'full of': 'helpful' = giving help."
+        },
+        {
+          "q": "Complete: 'It was a hard choice, but in the ___ we picked the cheaper option.'",
+          "options": ["end", "finish", "final", "closing"],
+          "correct": 0,
+          "explanation": "'in the end' means finally, after some time or difficulty."
+        },
+        {
+          "q": "Complete: 'The medicine had no ___ on the pain at all.'",
+          "options": ["effect", "affect", "effort", "outcome"],
+          "correct": 0,
+          "explanation": "'effect' is the noun: 'an effect on something'. 'affect' is the verb."
+        },
+        {
+          "q": "Complete: 'These two words are often ___: \"lose\" and \"loose\".'",
+          "options": ["confused", "confusing", "confuse", "confusion"],
+          "correct": 0,
+          "explanation": "Passive: the words 'are confused' (mixed up) by people."
+        },
+        {
+          "q": "Complete: 'Prices went up, so people had ___ money to spend.'",
+          "options": ["less", "fewer", "lesser", "little"],
+          "correct": 0,
+          "explanation": "'money' is uncountable, so use 'less'. 'fewer' is for countable nouns."
+        }
+      ]
+    }
+  ]
+}
