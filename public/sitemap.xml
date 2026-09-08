@@ -10,4 +10,11 @@
   <url><loc>https://theniche.dev/process</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://theniche.dev/about</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://theniche.dev/contact</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://theniche.dev/learn</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://theniche.dev/learn/a1</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://theniche.dev/learn/a2</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://theniche.dev/learn/b1</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://theniche.dev/learn/b2</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://theniche.dev/learn/c1</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://theniche.dev/learn/c2</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
 </urlset>

@@ -1,0 +1,666 @@
+{
+  "code": "B2",
+  "name": "B2 — Upper-Intermediate",
+  "parts": [
+    {
+      "num": 1,
+      "title": "Advanced Conditionals (2nd, 3rd & Mixed)",
+      "questions": [
+        {
+          "q": "Complete: 'If I ___ you, I'd accept the offer.'",
+          "options": ["were", "was", "am", "would be"],
+          "correct": 0,
+          "explanation": "Second conditional; 'were' is used for all persons, especially in 'If I were you'."
+        },
+        {
+          "q": "Complete: 'If she ___ harder, she would have passed the exam.'",
+          "options": ["had studied", "studied", "would study", "has studied"],
+          "correct": 0,
+          "explanation": "Third conditional: 'if' + past perfect, 'would have' + past participle."
+        },
+        {
+          "q": "Complete: 'If we ___ left earlier, we wouldn't be stuck in this traffic now.'",
+          "options": ["had", "have", "would have", "did"],
+          "correct": 0,
+          "explanation": "Mixed conditional: past condition ('had left'), present result ('wouldn't be')."
+        },
+        {
+          "q": "Complete: 'I wish I ___ more time to finish this properly.'",
+          "options": ["had", "have", "would have", "will have"],
+          "correct": 0,
+          "explanation": "'wish' + past simple expresses a wish about a present situation."
+        },
+        {
+          "q": "Complete: 'If only I ___ him what I really thought at the time!'",
+          "options": ["had told", "told", "would tell", "have told"],
+          "correct": 0,
+          "explanation": "'if only' + past perfect expresses a regret about the past."
+        },
+        {
+          "q": "Complete: '___ I known about the delay, I'd have caught a later train.'",
+          "options": ["Had", "If had", "Would", "Should"],
+          "correct": 0,
+          "explanation": "Formal inversion of 'If I had known' is 'Had I known'."
+        },
+        {
+          "q": "Complete: 'She'd help you if she ___, but she's away all week.'",
+          "options": ["could", "can", "would", "will"],
+          "correct": 0,
+          "explanation": "Second conditional; 'could' works as the past/hypothetical form of 'can'."
+        },
+        {
+          "q": "Choose the correct sentence.",
+          "options": ["If he hadn't warned us, we would have got lost.", "If he wouldn't have warned us, we would have got lost.", "If he didn't warn us, we would have got lost.", "If he hadn't warned us, we would got lost."],
+          "correct": 0,
+          "explanation": "Third conditional: past perfect in the 'if' clause, 'would have' + participle in the result."
+        },
+        {
+          "q": "Complete: 'Suppose you ___ the lottery — what would you do with the money?'",
+          "options": ["won", "win", "would win", "had won"],
+          "correct": 0,
+          "explanation": "For a hypothetical present/future situation, use the past simple after 'suppose'."
+        },
+        {
+          "q": "Complete: 'He talks as if he ___ everything, but he really doesn't.'",
+          "options": ["knew", "knows", "has known", "would know"],
+          "correct": 0,
+          "explanation": "'as if' + past simple describes an unreal present situation."
+        }
+      ]
+    },
+    {
+      "num": 2,
+      "title": "Passive Voice (Advanced)",
+      "questions": [
+        {
+          "q": "Complete: 'The report ___ by the time you arrive tomorrow.'",
+          "options": ["will have been finished", "will be finishing", "is finished", "has been finished"],
+          "correct": 0,
+          "explanation": "Future perfect passive: 'will have been + past participle'."
+        },
+        {
+          "q": "Complete: 'It ___ that the talks will resume next week.'",
+          "options": ["is expected", "expects", "is expecting", "has expected"],
+          "correct": 0,
+          "explanation": "Impersonal reporting passive: 'It is expected/said/believed that ...'."
+        },
+        {
+          "q": "Complete: 'He ___ to be one of the best surgeons in the country.'",
+          "options": ["is said", "says", "is saying", "said"],
+          "correct": 0,
+          "explanation": "Personal reporting passive: 'He is said to be ...'."
+        },
+        {
+          "q": "Complete: 'We're having the kitchen ___ next month.'",
+          "options": ["painted", "paint", "painting", "to paint"],
+          "correct": 0,
+          "explanation": "Causative: 'have + object + past participle' = arrange for someone else to do it."
+        },
+        {
+          "q": "Complete: 'The building ___ when the alarm went off.'",
+          "options": ["was being renovated", "was renovated", "renovated", "had renovated"],
+          "correct": 0,
+          "explanation": "Past continuous passive: 'was being + past participle' for an action in progress."
+        },
+        {
+          "q": "Complete: 'I don't like ___ at when I make a mistake.'",
+          "options": ["being shouted", "to shout", "shouting", "to being shouted"],
+          "correct": 0,
+          "explanation": "Passive gerund after 'like': 'being + past participle'."
+        },
+        {
+          "q": "Change to passive, keeping the focus on the children: 'A neighbour looked after the children.'",
+          "options": ["The children were looked after by a neighbour.", "The children were looked after by a neighbour to.", "The children looked after by a neighbour.", "The children was looked after by a neighbour."],
+          "correct": 0,
+          "explanation": "Phrasal-verb passive keeps the particle: 'were looked after'."
+        },
+        {
+          "q": "Complete: 'Nothing ___ about the problem so far.'",
+          "options": ["has been done", "has done", "was doing", "is doing"],
+          "correct": 0,
+          "explanation": "Present perfect passive: 'has been + past participle'."
+        },
+        {
+          "q": "Complete: 'The new policy is expected ___ next month.'",
+          "options": ["to be introduced", "to introduce", "introducing", "be introduced"],
+          "correct": 0,
+          "explanation": "Passive infinitive: 'to be + past participle'."
+        },
+        {
+          "q": "Choose the correct sentence.",
+          "options": ["She's thought to have left the country.", "She's thought to have been left the country.", "She thinks to have left the country.", "It's thought her to have left the country."],
+          "correct": 0,
+          "explanation": "'be thought to have + past participle' reports a past action from the present."
+        }
+      ]
+    },
+    {
+      "num": 3,
+      "title": "Advanced Vocabulary",
+      "questions": [
+        {
+          "q": "'Ambiguous' means ___.",
+          "options": ["open to more than one possible interpretation", "completely clear and impossible to misread", "showing a strong desire to succeed", "rather dull and lacking in interest"],
+          "correct": 0,
+          "explanation": "Something ambiguous can be understood in more than one way. (Note: 'ambitious' is a different word.)"
+        },
+        {
+          "q": "Complete: 'The government introduced measures to ___ the effects of the crisis.'",
+          "options": ["mitigate", "aggravate", "celebrate", "imitate"],
+          "correct": 0,
+          "explanation": "'mitigate' means to make something less severe or harmful."
+        },
+        {
+          "q": "'A prerequisite' for a course is ___.",
+          "options": ["something you must have or do before you can start", "an optional extra module", "the final exam", "a recommended reading list"],
+          "correct": 0,
+          "explanation": "A prerequisite is a condition that must be met beforehand."
+        },
+        {
+          "q": "Complete: 'Her argument was ___; nobody could find a single flaw in it.'",
+          "options": ["compelling", "tedious", "vague", "questionable"],
+          "correct": 0,
+          "explanation": "'compelling' means convincing or persuasive."
+        },
+        {
+          "q": "'Detrimental' means ___.",
+          "options": ["harmful", "helpful", "temporary", "costly"],
+          "correct": 0,
+          "explanation": "Something detrimental causes harm or damage."
+        },
+        {
+          "q": "Complete: 'The two firms decided to ___ and operate as a single company.'",
+          "options": ["merge", "diverge", "withdraw", "collapse"],
+          "correct": 0,
+          "explanation": "To 'merge' is to combine into one."
+        },
+        {
+          "q": "Complete: 'The evidence was purely ___ — nobody actually saw it happen.'",
+          "options": ["circumstantial", "substantial", "confidential", "influential"],
+          "correct": 0,
+          "explanation": "'circumstantial' evidence points to a conclusion without directly proving it."
+        },
+        {
+          "q": "'To scrutinise' a document is to ___.",
+          "options": ["examine it very carefully", "sign it quickly", "translate it", "throw it away"],
+          "correct": 0,
+          "explanation": "'scrutinise' means to look at something closely and critically."
+        },
+        {
+          "q": "Complete: 'The budget was ___ across the three departments.'",
+          "options": ["allocated", "dedicated", "located", "relocated"],
+          "correct": 0,
+          "explanation": "To 'allocate' is to give out an official share of resources."
+        },
+        {
+          "q": "'A negligible amount' is an amount that is ___.",
+          "options": ["so small it can be ignored", "far too large", "exactly right", "impossible to measure"],
+          "correct": 0,
+          "explanation": "'negligible' means too small or unimportant to be worth considering."
+        }
+      ]
+    },
+    {
+      "num": 4,
+      "title": "Relative Clauses",
+      "questions": [
+        {
+          "q": "Complete: 'The woman ___ car was stolen has reported it to the police.'",
+          "options": ["whose", "who", "which", "who's"],
+          "correct": 0,
+          "explanation": "'whose' shows possession (the car belongs to the woman)."
+        },
+        {
+          "q": "Complete: 'My brother, ___ lives in Canada, is visiting next week.'",
+          "options": ["who", "that", "which", "what"],
+          "correct": 0,
+          "explanation": "Non-defining clauses about people use 'who' (not 'that'), between commas."
+        },
+        {
+          "q": "Complete: 'That's the café ___ we first met.'",
+          "options": ["where", "which", "that", "when"],
+          "correct": 0,
+          "explanation": "'where' refers to a place."
+        },
+        {
+          "q": "Which sentence has a correctly reduced relative clause?",
+          "options": ["The man standing by the door is my boss.", "The man who standing by the door is my boss.", "The man is standing by the door is my boss.", "The man stood by the door which is my boss."],
+          "correct": 0,
+          "explanation": "'who is standing' can be reduced to 'standing'."
+        },
+        {
+          "q": "Complete: 'She gave me some advice, ___ I found very useful.'",
+          "options": ["which", "that", "what", "it"],
+          "correct": 0,
+          "explanation": "'which' can refer to a whole clause; 'that' is not used in non-defining clauses."
+        },
+        {
+          "q": "Complete: 'The candidate ___ we offered the job has turned it down.'",
+          "options": ["to whom", "to who", "whose", "which"],
+          "correct": 0,
+          "explanation": "Formal object relative with a preposition: 'to whom we offered the job'."
+        },
+        {
+          "q": "Choose the correct sentence.",
+          "options": ["This is the book (that) I told you about.", "This is the book about that I told you.", "This is the book what I told you about.", "This is the book I told you about it."],
+          "correct": 0,
+          "explanation": "The preposition can go to the end; no resumptive 'it'; 'what' is not a relative pronoun here."
+        },
+        {
+          "q": "Complete: 'There are several reasons ___ the plan failed.'",
+          "options": ["why", "which", "what", "how"],
+          "correct": 0,
+          "explanation": "'why' (or 'that' / 'for which') follows 'reason'."
+        },
+        {
+          "q": "When do you use commas around a relative clause?",
+          "options": ["when the information is extra and not needed to identify the noun", "when the clause tells you which one is meant", "always, before 'who' and 'which'", "never — commas are not used in relative clauses"],
+          "correct": 0,
+          "explanation": "Commas mark a non-defining clause, which adds extra, non-essential information."
+        },
+        {
+          "q": "Complete: 'The results, ___ were published yesterday, surprised everyone.'",
+          "options": ["which", "that", "who", "what"],
+          "correct": 0,
+          "explanation": "Non-defining clause referring to a thing uses 'which' with commas."
+        }
+      ]
+    },
+    {
+      "num": 5,
+      "title": "Phrasal Verbs",
+      "questions": [
+        {
+          "q": "'She brought up an interesting point in the meeting.' Here, 'bring up' means ___.",
+          "options": ["raise / mention", "lower the volume of", "cancel", "finish early"],
+          "correct": 0,
+          "explanation": "To 'bring up' a subject is to introduce it into a conversation."
+        },
+        {
+          "q": "Complete: 'I need to ___ the meeting until Friday.'",
+          "options": ["put off", "put away", "put on", "put up"],
+          "correct": 0,
+          "explanation": "'put off' means to postpone to a later time."
+        },
+        {
+          "q": "'I came across an old diary while I was tidying up.' 'Come across' means ___.",
+          "options": ["find by chance", "search hard for", "throw away", "read slowly"],
+          "correct": 0,
+          "explanation": "'come across' means to find something unexpectedly."
+        },
+        {
+          "q": "Which sentence places the pronoun object correctly?",
+          "options": ["Turn it off, please.", "Turn off it, please.", "Turn off it now, please.", "Turn it off it, please."],
+          "correct": 0,
+          "explanation": "With separable phrasal verbs, a pronoun object goes between the verb and the particle."
+        },
+        {
+          "q": "Complete: 'We've ___ milk. Can you buy some on your way home?'",
+          "options": ["run out of", "run out", "run off with", "run down"],
+          "correct": 0,
+          "explanation": "'run out of something' = have none of it left."
+        },
+        {
+          "q": "'The meeting has been put back to next week.' This means it will now happen ___.",
+          "options": ["later than planned", "earlier than planned", "in a different room", "by video call"],
+          "correct": 0,
+          "explanation": "'put back' means to move to a later time."
+        },
+        {
+          "q": "Complete: 'She takes ___ her mother — same eyes, same laugh.'",
+          "options": ["after", "up", "on", "over"],
+          "correct": 0,
+          "explanation": "'take after someone' = resemble an older member of your family."
+        },
+        {
+          "q": "'The company had to lay off 200 workers.' 'Lay off' means ___.",
+          "options": ["make redundant", "promote", "retrain", "relocate"],
+          "correct": 0,
+          "explanation": "To 'lay someone off' is to end their job because there isn't enough work."
+        },
+        {
+          "q": "Complete: 'Please ___ the form ___ in block capitals.'",
+          "options": ["fill / in", "fill / up", "fill / on", "fill / over"],
+          "correct": 0,
+          "explanation": "'fill in a form' (British English) = complete it."
+        },
+        {
+          "q": "'I can't put up with this noise any longer.' 'Put up with' means ___.",
+          "options": ["tolerate", "enjoy", "cause", "repair"],
+          "correct": 0,
+          "explanation": "'put up with' = accept something unpleasant without complaining."
+        }
+      ]
+    },
+    {
+      "num": 6,
+      "title": "Formal & Informal Language",
+      "questions": [
+        {
+          "q": "Which is the appropriate opening for an email to someone whose name you don't know?",
+          "options": ["Dear Sir or Madam,", "Hi there,", "Hey,", "Hello you,"],
+          "correct": 0,
+          "explanation": "'Dear Sir or Madam' is the standard formal opening for an unknown recipient."
+        },
+        {
+          "q": "A more formal alternative to 'get in touch with' is ___.",
+          "options": ["contact", "reach out to", "drop a line to", "catch up with"],
+          "correct": 0,
+          "explanation": "'contact' is neutral and formal; the others are informal."
+        },
+        {
+          "q": "Rewrite formally: 'We need to sort out the problem ASAP.'",
+          "options": ["We need to resolve the problem as soon as possible.", "We gotta fix the problem right away.", "We need to sort the problem, and quick.", "The problem needs sorting ASAP."],
+          "correct": 0,
+          "explanation": "'resolve' and 'as soon as possible' are formal; abbreviations and slang are avoided."
+        },
+        {
+          "q": "Which sentence is appropriately formal for a written report?",
+          "options": ["The results indicate a significant improvement.", "The results show things got way better.", "Basically the numbers went up loads.", "Stuff improved quite a bit."],
+          "correct": 0,
+          "explanation": "Precise, neutral vocabulary with no slang or vague words like 'stuff'."
+        },
+        {
+          "q": "A formal way to say 'Sorry for the late reply' is ___.",
+          "options": ["I apologise for the delay in responding.", "Sorry this is so late!", "My bad for the slow reply.", "Oops — took me ages to get back to you."],
+          "correct": 0,
+          "explanation": "'I apologise for the delay in responding' uses formal, nominalised phrasing."
+        },
+        {
+          "q": "If an email begins 'Dear Mr Harris,', the correct formal ending is ___.",
+          "options": ["Yours sincerely,", "Yours faithfully,", "Cheers,", "Speak soon,"],
+          "correct": 0,
+          "explanation": "Named recipient → 'Yours sincerely'. Unknown recipient ('Dear Sir/Madam') → 'Yours faithfully'."
+        },
+        {
+          "q": "Which is a suitably polite, hedged request?",
+          "options": ["I was wondering whether you might be able to help.", "Help me with this.", "You need to help me with this.", "Can you help — yes or no?"],
+          "correct": 0,
+          "explanation": "'I was wondering whether you might ...' softens the request and sounds polite."
+        },
+        {
+          "q": "'The aforementioned issues' are issues that ___.",
+          "options": ["were mentioned earlier in the text", "will be discussed later", "are the most serious", "nobody has raised yet"],
+          "correct": 0,
+          "explanation": "'aforementioned' means previously mentioned."
+        },
+        {
+          "q": "Choose the more formal verb: 'The study aims to ___ the causes of the decline.'",
+          "options": ["investigate", "look into", "dig up", "check out"],
+          "correct": 0,
+          "explanation": "'investigate' is the formal single-word verb; the others are informal phrasal verbs."
+        },
+        {
+          "q": "Which closing is too informal for a job application email?",
+          "options": ["Cheers, Sam", "Yours sincerely, Sam Reed", "Kind regards, Sam Reed", "Best regards, Sam Reed"],
+          "correct": 0,
+          "explanation": "'Cheers' is casual and not appropriate for a formal application."
+        }
+      ]
+    },
+    {
+      "num": 7,
+      "title": "Gerunds, Infinitives & Participle Clauses",
+      "questions": [
+        {
+          "q": "Complete: 'I regret ___ you that your application was unsuccessful.'",
+          "options": ["to inform", "informing", "inform", "informed"],
+          "correct": 0,
+          "explanation": "'regret to inform/tell/say' is a formal way to give bad news at the moment of speaking."
+        },
+        {
+          "q": "Complete: 'I don't remember ___ the door — I must have forgotten.'",
+          "options": ["locking", "to lock", "lock", "locked"],
+          "correct": 0,
+          "explanation": "'remember + -ing' means to recall a past action."
+        },
+        {
+          "q": "Complete: 'She stopped ___ emails and concentrated on the report.'",
+          "options": ["answering", "to answer", "answer", "answered"],
+          "correct": 0,
+          "explanation": "'stop + -ing' means to end that activity."
+        },
+        {
+          "q": "Complete: 'He went on ___ long after everyone had stopped listening.'",
+          "options": ["talking", "to talk", "talk", "talked"],
+          "correct": 0,
+          "explanation": "'go on + -ing' means to continue the same activity."
+        },
+        {
+          "q": "Complete: '___ the letter, she sat down and cried.'",
+          "options": ["Having read", "Reading", "Read", "To read"],
+          "correct": 0,
+          "explanation": "'Having + past participle' shows the first action was completed before the second."
+        },
+        {
+          "q": "Complete: '___ by the noise, the baby began to cry.'",
+          "options": ["Woken", "Waking", "Having woken", "To wake"],
+          "correct": 0,
+          "explanation": "A past-participle clause has a passive meaning: 'Woken by the noise' = 'Because it was woken'."
+        },
+        {
+          "q": "Complete: 'The report, ___ last week, is already out of date.'",
+          "options": ["written", "writing", "having written", "to write"],
+          "correct": 0,
+          "explanation": "An '-ed' participle clause means 'which was written'."
+        },
+        {
+          "q": "Complete: 'I'd rather ___ at home this evening, if that's all right.'",
+          "options": ["stay", "to stay", "staying", "stayed"],
+          "correct": 0,
+          "explanation": "'would rather' is followed by the bare infinitive."
+        },
+        {
+          "q": "Complete: 'It's no use ___ about it now — the decision has been made.'",
+          "options": ["worrying", "to worry", "worry", "worried"],
+          "correct": 0,
+          "explanation": "The pattern is 'It's no use + -ing'."
+        },
+        {
+          "q": "Choose the correct sentence.",
+          "options": ["Not knowing the way, we asked a local for directions.", "Not knew the way, we asked a local for directions.", "Don't knowing the way, we asked a local.", "Not to know the way, we asked a local."],
+          "correct": 0,
+          "explanation": "A negative participle clause is formed with 'Not + -ing'."
+        }
+      ]
+    },
+    {
+      "num": 8,
+      "title": "Word Formation",
+      "questions": [
+        {
+          "q": "AGREE — Complete: 'They finally reached an ___ after hours of talks.'",
+          "options": ["agreement", "agreeable", "agreeably", "agreeing"],
+          "correct": 0,
+          "explanation": "Verb + '-ment' forms the noun: 'agreement'."
+        },
+        {
+          "q": "ECONOMY — Complete: 'We need a more ___ way of doing this; it wastes money.'",
+          "options": ["economical", "economic", "economist", "economically"],
+          "correct": 0,
+          "explanation": "'economical' = not wasteful. 'economic' relates to the economy or trade."
+        },
+        {
+          "q": "HONEST — Complete: 'It would be ___ to say I wasn't nervous.'",
+          "options": ["dishonest", "unhonest", "inhonest", "non-honest"],
+          "correct": 0,
+          "explanation": "The negative prefix for 'honest' is 'dis-': 'dishonest'."
+        },
+        {
+          "q": "STRONG — Complete: 'Her main ___ is her attention to detail.'",
+          "options": ["strength", "strongness", "strongth", "strengthen"],
+          "correct": 0,
+          "explanation": "The noun from 'strong' is the irregular form 'strength'."
+        },
+        {
+          "q": "RESPONSE — Complete: 'The team was quick and ___ to customer needs.'",
+          "options": ["responsive", "responsible", "responsibly", "responsiveness"],
+          "correct": 0,
+          "explanation": "'responsive' = reacting quickly and positively. 'responsible' has a different meaning."
+        },
+        {
+          "q": "ADVERTISE — Complete: 'They spent millions on ___ last year.'",
+          "options": ["advertising", "advertise", "advertised", "advertisingly"],
+          "correct": 0,
+          "explanation": "After the preposition 'on', a noun/gerund is needed: 'advertising'."
+        },
+        {
+          "q": "SUCCESS — Complete: 'The project was ___ completed on time and on budget.'",
+          "options": ["successfully", "successful", "succeed", "success"],
+          "correct": 0,
+          "explanation": "An adverb is needed to modify 'completed': 'successfully'."
+        },
+        {
+          "q": "CONSISTENT — Complete: 'The two accounts of events are ___.'",
+          "options": ["inconsistent", "unconsistent", "disconsistent", "non-consistent"],
+          "correct": 0,
+          "explanation": "The negative form is 'inconsistent' (prefix 'in-')."
+        },
+        {
+          "q": "INTERPRET — Complete: 'She works as a translator and ___ at the UN.'",
+          "options": ["interpreter", "interpretation", "interpretive", "interpreting"],
+          "correct": 0,
+          "explanation": "'-er' forms the person: 'interpreter'. 'interpretation' is the result, not the person."
+        },
+        {
+          "q": "ACCEPT — Complete: 'His behaviour at the meeting was completely ___.'",
+          "options": ["unacceptable", "disacceptable", "inacceptable", "non-acceptable"],
+          "correct": 0,
+          "explanation": "The negative form is 'unacceptable' (prefix 'un-')."
+        }
+      ]
+    },
+    {
+      "num": 9,
+      "title": "Inversion & Emphasis",
+      "questions": [
+        {
+          "q": "Rewrite with inversion: 'I have never seen such a mess.'",
+          "options": ["Never have I seen such a mess.", "Never I have seen such a mess.", "Never saw I such a mess.", "Never I saw such a mess."],
+          "correct": 0,
+          "explanation": "A negative adverbial at the front triggers auxiliary + subject inversion."
+        },
+        {
+          "q": "Complete: 'Not only ___ late, but he also forgot the tickets.'",
+          "options": ["was he", "he was", "did he", "he did"],
+          "correct": 0,
+          "explanation": "'Not only' at the front of a clause causes inversion: 'was he late'."
+        },
+        {
+          "q": "Complete: '___ do you see a sunset as beautiful as that.'",
+          "options": ["Rarely", "Rare", "A rare thing", "It's rare that"],
+          "correct": 0,
+          "explanation": "The negative adverb 'Rarely' fronted causes inversion: 'do you see'."
+        },
+        {
+          "q": "Complete: 'It ___ John who broke it, not Mark.'",
+          "options": ["was", "is", "has", "did"],
+          "correct": 0,
+          "explanation": "'It was John who ...' is a cleft sentence emphasising the subject; past tense because 'broke'."
+        },
+        {
+          "q": "Complete: 'What I ___ is a decent night's sleep.'",
+          "options": ["need", "needing", "to need", "am need"],
+          "correct": 0,
+          "explanation": "'What I need is ...' is a 'what'-cleft used for emphasis."
+        },
+        {
+          "q": "Complete: '___ had we sat down than the phone rang.'",
+          "options": ["No sooner", "Hardly", "Scarcely when", "As soon"],
+          "correct": 0,
+          "explanation": "'No sooner ... than'. ('Hardly/Scarcely ... when' is the alternative pattern.)"
+        },
+        {
+          "q": "Choose the correct sentence.",
+          "options": ["Only after the meeting did I realise my mistake.", "Only after the meeting I realised my mistake.", "Only after the meeting realised I my mistake.", "Only after the meeting I did realise my mistake."],
+          "correct": 0,
+          "explanation": "'Only after ...' fronted causes inversion: 'did I realise'."
+        },
+        {
+          "q": "Complete: 'So ___ was the film that several people walked out.'",
+          "options": ["boring", "bored", "boringly", "a bore"],
+          "correct": 0,
+          "explanation": "'So + adjective + be + subject + that ...': 'So boring was the film that ...'."
+        },
+        {
+          "q": "Complete: 'Little ___ that his life was about to change completely.'",
+          "options": ["did he know", "he knew", "knew he", "he did know"],
+          "correct": 0,
+          "explanation": "'Little' has a negative sense when fronted, so it causes inversion: 'did he know'."
+        },
+        {
+          "q": "Complete: 'Under no circumstances ___ the door be left unlocked.'",
+          "options": ["should", "the door should", "it should", "should to"],
+          "correct": 0,
+          "explanation": "'Under no circumstances' fronted causes inversion: 'should the door be left'."
+        }
+      ]
+    },
+    {
+      "num": 10,
+      "title": "Collocations & Dependent Prepositions",
+      "questions": [
+        {
+          "q": "Complete: 'She's very good ___ dealing with difficult customers.'",
+          "options": ["at", "in", "with", "for"],
+          "correct": 0,
+          "explanation": "'good at + -ing'."
+        },
+        {
+          "q": "Complete: 'They apologised ___ the delay.'",
+          "options": ["for", "about", "of", "on"],
+          "correct": 0,
+          "explanation": "'apologise for something'."
+        },
+        {
+          "q": "Complete: 'The result depends ___ how much effort you put in.'",
+          "options": ["on", "of", "from", "to"],
+          "correct": 0,
+          "explanation": "'depend on something'."
+        },
+        {
+          "q": "Which verb collocates with 'a mistake'?",
+          "options": ["make", "do", "take", "have"],
+          "correct": 0,
+          "explanation": "The collocation is 'make a mistake'."
+        },
+        {
+          "q": "Complete: 'He's not really interested ___ politics.'",
+          "options": ["in", "on", "about", "for"],
+          "correct": 0,
+          "explanation": "'interested in something'."
+        },
+        {
+          "q": "Which adjective + preposition pair is correct?",
+          "options": ["aware of", "aware about", "aware on", "aware for"],
+          "correct": 0,
+          "explanation": "'be aware of something'."
+        },
+        {
+          "q": "Complete: 'The company is fully committed ___ reducing waste.'",
+          "options": ["to", "with", "on", "for"],
+          "correct": 0,
+          "explanation": "'committed to + -ing' — here 'to' is a preposition, so it takes '-ing'."
+        },
+        {
+          "q": "Which noun collocates with 'heavy'?",
+          "options": ["traffic", "weather", "price", "population"],
+          "correct": 0,
+          "explanation": "'heavy traffic' (also 'heavy rain'). We don't say 'heavy weather/price' in this sense."
+        },
+        {
+          "q": "Complete: 'There's no need to worry ___ the exam; you're well prepared.'",
+          "options": ["about", "for", "of", "on"],
+          "correct": 0,
+          "explanation": "'worry about something'."
+        },
+        {
+          "q": "Complete: 'Prices rose ___ 5% last month.'",
+          "options": ["by", "with", "on", "at"],
+          "correct": 0,
+          "explanation": "'rise / increase / fall by + amount'."
+        }
+      ]
+    }
+  ]
+}

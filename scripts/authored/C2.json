@@ -1,0 +1,666 @@
+{
+  "code": "C2",
+  "name": "C2 — Mastery",
+  "parts": [
+    {
+      "num": 1,
+      "title": "Sophisticated Grammar & Syntax",
+      "questions": [
+        {
+          "q": "Complete: 'Rarely ___ such a consensus emerge from a first meeting.'",
+          "options": ["does", "it does", "has", "that"],
+          "correct": 0,
+          "explanation": "Fronted 'Rarely' forces inversion; a general truth takes the present: 'does ... emerge'."
+        },
+        {
+          "q": "Complete: 'The proposal, ambitious ___ it is, lacks a realistic budget.'",
+          "options": ["as", "so", "that", "while"],
+          "correct": 0,
+          "explanation": "'adjective + as + subject + verb' is a concessive structure ('although it is ambitious')."
+        },
+        {
+          "q": "Complete: 'Not for one moment ___ that the plan would succeed.'",
+          "options": ["did she believe", "she believed", "she did believe", "believed she"],
+          "correct": 0,
+          "explanation": "A fronted negative adverbial triggers inversion: 'did she believe'."
+        },
+        {
+          "q": "Which sentence is grammatical?",
+          "options": ["What surprised me was how calmly she took the news.", "What surprised me was how calm she took the news.", "That surprised me was how calmly she took the news.", "What did surprise me was how calmly she took the news, it."],
+          "correct": 0,
+          "explanation": "Pseudo-cleft 'What ... was ...'; the adverb 'calmly' modifies the verb 'took'."
+        },
+        {
+          "q": "Complete: 'He objected to ___ consulted before the decision was made.'",
+          "options": ["not having been", "not to have been", "not being had", "having not been"],
+          "correct": 0,
+          "explanation": "Perfect passive gerund, negated: 'not having been consulted'."
+        },
+        {
+          "q": "Complete: 'Such was the force of the argument ___ few dared to disagree.'",
+          "options": ["that", "as", "which", "so"],
+          "correct": 0,
+          "explanation": "'Such + be + subject ... that + result'."
+        },
+        {
+          "q": "Complete: '___ we finish the analysis by Wednesday, there will be time to revise the report.'",
+          "options": ["Provided that", "Unless", "Lest", "Whereas"],
+          "correct": 0,
+          "explanation": "'provided that' means 'on condition that'."
+        },
+        {
+          "q": "Complete: 'I'd sooner resign ___ compromise on this point.'",
+          "options": ["than", "that", "as", "to"],
+          "correct": 0,
+          "explanation": "'would sooner X than Y', both bare infinitives."
+        },
+        {
+          "q": "Complete: 'Central to his argument ___ the assumption that markets self-correct.'",
+          "options": ["is", "are", "being", "which is"],
+          "correct": 0,
+          "explanation": "A fronted complement inverts with 'be'; the subject 'the assumption' is singular."
+        },
+        {
+          "q": "Which sentence correctly uses a fronted participle for cohesion?",
+          "options": ["Compounding the problem was a sudden drop in funding.", "Compounding the problem, a sudden drop in funding was.", "A sudden drop in funding was compounding the problem it.", "Compounded the problem was a sudden drop in funding."],
+          "correct": 0,
+          "explanation": "A fronted '-ing' participle inverts with 'be' and its subject."
+        }
+      ]
+    },
+    {
+      "num": 2,
+      "title": "Literary & Professional Vocabulary",
+      "questions": [
+        {
+          "q": "'A pyrrhic victory' is one that ___.",
+          "options": ["is won at so great a cost that it is hardly worth winning", "is so one-sided that the loser barely resists", "is achieved through negotiation rather than force", "is reversed soon afterwards by the other side"],
+          "correct": 0,
+          "explanation": "From King Pyrrhus, whose costly wins ruined his army."
+        },
+        {
+          "q": "In legal English, 'to waive a right' means to ___.",
+          "options": ["voluntarily give it up", "firmly insist on it", "transfer it to a third party", "have it removed by a court"],
+          "correct": 0,
+          "explanation": "'waive' = choose not to exercise or claim a right."
+        },
+        {
+          "q": "'A perfunctory apology' is one that is ___.",
+          "options": ["given as a mere formality, with no real feeling behind it", "long, detailed and clearly deeply felt", "put in writing rather than delivered in person", "made publicly so that everyone can hear it"],
+          "correct": 0,
+          "explanation": "'perfunctory' = carried out with the minimum of effort or care."
+        },
+        {
+          "q": "'The prose was limpid.' Here 'limpid' means ___.",
+          "options": ["clear and easy to follow", "dense and obscure", "excessively ornate", "emotionally detached"],
+          "correct": 0,
+          "explanation": "Of writing, 'limpid' means transparently clear."
+        },
+        {
+          "q": "In an organisation, the 'incumbent' is ___.",
+          "options": ["the person who currently holds a particular post", "a candidate hoping to be appointed to the post", "an external adviser brought in to review the post", "someone covering the post on a temporary basis"],
+          "correct": 0,
+          "explanation": "'incumbent' = the current holder of an office or position."
+        },
+        {
+          "q": "'His account of events was disingenuous.' This means it was ___.",
+          "options": ["less sincere or honest than it was made to appear", "unusually blunt and direct, to the point of rudeness", "carelessly put together and poorly researched", "deliberately kept vague so as to avoid commitment"],
+          "correct": 0,
+          "explanation": "'disingenuous' = insincere; pretending to know or believe less than one really does."
+        },
+        {
+          "q": "In general use, 'to parse' a statement has come to mean ___.",
+          "options": ["analyse it closely to work out exactly what it means", "read it out loud clearly for an audience", "render it accurately into another language", "reduce it to a short, faithful summary"],
+          "correct": 0,
+          "explanation": "An extended sense of the grammatical term 'parse'."
+        },
+        {
+          "q": "A 'moot point' is one that is ___.",
+          "options": ["open to debate, or else no longer of any practical relevance", "already settled beyond any possible dispute", "far more important than any other under discussion", "raised in confidence and strictly off the record"],
+          "correct": 0,
+          "explanation": "'moot' carries both senses: 'debatable' and 'of no practical significance'."
+        },
+        {
+          "q": "'The 1962 paper proved seminal.' 'Seminal' means ___.",
+          "options": ["strongly shaping the direction of later work in the field", "preliminary and later shown to be incomplete", "controversial and widely disputed at the time", "of interest only to a small local readership"],
+          "correct": 0,
+          "explanation": "A 'seminal' work is highly original and shapes what follows."
+        },
+        {
+          "q": "'An egregious error' is one that is ___.",
+          "options": ["outstandingly bad, in a way that is hard to excuse", "so minor that it can be corrected in moments", "made in good faith and entirely understandable", "so subtle that almost no one would notice it"],
+          "correct": 0,
+          "explanation": "'egregious' = conspicuously and shockingly bad."
+        }
+      ]
+    },
+    {
+      "num": 3,
+      "title": "Complex Idioms & Proverbs",
+      "questions": [
+        {
+          "q": "'Don't count your chickens before they hatch' warns against ___.",
+          "options": ["assuming success before it is certain", "spending money too cautiously", "trusting strangers", "working without help"],
+          "correct": 0,
+          "explanation": "A proverb about premature confidence."
+        },
+        {
+          "q": "'The proof of the pudding is in the eating' means ___.",
+          "options": ["you can only judge something properly by trying it", "good results take time", "appearances are often deceptive", "practice makes perfect"],
+          "correct": 0,
+          "explanation": "Something's value is shown by experience and results, not description."
+        },
+        {
+          "q": "If a decision is made 'by fiat', it is made ___.",
+          "options": ["by an authority's order alone, without any consultation", "by a straightforward majority vote of those involved", "gradually, after long and careful negotiation", "at random, for example by drawing lots"],
+          "correct": 0,
+          "explanation": "'by fiat' = by arbitrary decree."
+        },
+        {
+          "q": "'To cut the Gordian knot' means to ___.",
+          "options": ["solve a hard problem with one bold, decisive action", "avoid a problem completely", "make a situation more tangled", "reach a careful compromise"],
+          "correct": 0,
+          "explanation": "An allusion to Alexander the Great slicing through an impossible knot."
+        },
+        {
+          "q": "'People who live in glass houses shouldn't throw stones' advises against ___.",
+          "options": ["criticising others for faults you share", "taking unnecessary risks", "living beyond your means", "trusting first impressions"],
+          "correct": 0,
+          "explanation": "A proverb about hypocrisy."
+        },
+        {
+          "q": "'He was hoist with his own petard.' This means he was ___.",
+          "options": ["harmed by his own scheme against others", "promoted beyond his competence", "publicly and unfairly praised", "caught completely by surprise"],
+          "correct": 0,
+          "explanation": "A Shakespearean phrase: destroyed by one's own device (a 'petard' was a bomb)."
+        },
+        {
+          "q": "'A rising tide lifts all boats' expresses the idea that ___.",
+          "options": ["general improvement benefits everyone", "competition is unavoidable", "small efforts eventually add up", "only the strongest survive"],
+          "correct": 0,
+          "explanation": "Often used of the effects of economic growth."
+        },
+        {
+          "q": "'To damn someone with faint praise' is to ___.",
+          "options": ["criticise them by praising them only weakly", "insult them openly", "flatter them excessively", "ignore them entirely"],
+          "correct": 0,
+          "explanation": "Praise so lukewarm that it functions as criticism."
+        },
+        {
+          "q": "'Discretion is the better part of valour' suggests that ___.",
+          "options": ["it is often wiser to be cautious than reckless", "courage should be shown quietly", "secrets are best kept", "leaders must act decisively"],
+          "correct": 0,
+          "explanation": "A proverb favouring prudence over rash bravery."
+        },
+        {
+          "q": "'The campaign was a textbook case of overreach.' 'Overreach' here means ___.",
+          "options": ["trying to achieve more than was prudent or actually possible", "unusually careful and thorough advance preparation", "a willingness to settle for a fair compromise", "moving far too cautiously and slowly to succeed"],
+          "correct": 0,
+          "explanation": "'overreach' = to extend beyond one's capacity, resources or authority."
+        }
+      ]
+    },
+    {
+      "num": 4,
+      "title": "Rhetoric & Argumentation",
+      "questions": [
+        {
+          "q": "'Ask not what your country can do for you — ask what you can do for your country.' The main device is ___.",
+          "options": ["antithesis", "hyperbole", "understatement", "alliteration"],
+          "correct": 0,
+          "explanation": "Antithesis sets two contrasting ideas in balanced, mirror-image structures."
+        },
+        {
+          "q": "'We shall fight on the beaches, we shall fight on the landing grounds, we shall fight in the fields ...' The repetition at the start of each clause is ___.",
+          "options": ["anaphora", "epistrophe", "assonance", "zeugma"],
+          "correct": 0,
+          "explanation": "'anaphora' is repetition at the beginning of successive clauses."
+        },
+        {
+          "q": "'Government of the people, by the people, for the people' is an example of ___.",
+          "options": ["a tricolon", "a rhetorical question", "an oxymoron", "a euphemism"],
+          "correct": 0,
+          "explanation": "A tricolon is a group of three parallel elements, used for rhythm and emphasis."
+        },
+        {
+          "q": "'Is this really the kind of society we want to become?' — a question asked for effect, not for an answer — is ___.",
+          "options": ["a rhetorical question", "a hypothesis", "a disclaimer", "a concession"],
+          "correct": 0,
+          "explanation": "A rhetorical question makes a point rather than seeking information."
+        },
+        {
+          "q": "Calling budget cuts 'a fiscal recalibration' is an example of ___.",
+          "options": ["euphemism", "hyperbole", "verbal irony", "metaphor"],
+          "correct": 0,
+          "explanation": "A euphemism substitutes a mild or vague term for a blunt one."
+        },
+        {
+          "q": "In an argument, a 'concession' is when a speaker ___.",
+          "options": ["admits a point that favours the opposing side", "forcefully restates their own main claim", "attacks the opponent's character directly", "declines to continue the discussion"],
+          "correct": 0,
+          "explanation": "Conceding a point, then rebutting it, is a standard persuasive move."
+        },
+        {
+          "q": "'This measure will save literally millions of lives' — if the figure is exaggerated for effect — uses ___.",
+          "options": ["hyperbole", "litotes", "metonymy", "synecdoche"],
+          "correct": 0,
+          "explanation": "'hyperbole' is deliberate overstatement for emphasis."
+        },
+        {
+          "q": "Using 'the Crown' to mean the monarchy or the state is an example of ___.",
+          "options": ["metonymy", "simile", "personification", "hyperbole"],
+          "correct": 0,
+          "explanation": "'metonymy' refers to something by the name of an associated thing."
+        },
+        {
+          "q": "'It was the best of times, it was the worst of times.' Setting opposite ideas in parallel structures is ___.",
+          "options": ["antithesis", "anaphora", "ellipsis", "apposition"],
+          "correct": 0,
+          "explanation": "'antithesis' is a contrast expressed in balanced, parallel form."
+        },
+        {
+          "q": "A speaker who says 'Now, I'm no expert, but ...' before a confident claim is using ___.",
+          "options": ["a modesty disclaimer that pre-empts objections", "an appeal to expert authority", "a false dilemma between two options", "circular reasoning that assumes its point"],
+          "correct": 0,
+          "explanation": "A rhetorical show of modesty that disarms criticism before it can be made."
+        }
+      ]
+    },
+    {
+      "num": 5,
+      "title": "Literary Technique & Analysis",
+      "questions": [
+        {
+          "q": "'The fog comes on little cat feet.' The fog is described as though it were a cat, with no 'like' or 'as'. This is ___.",
+          "options": ["metaphor", "simile", "hyperbole", "verbal irony"],
+          "correct": 0,
+          "explanation": "An implied comparison without 'like' or 'as' is a metaphor."
+        },
+        {
+          "q": "'I wandered lonely as a cloud.' The phrase 'as a cloud' makes this ___.",
+          "options": ["a simile", "a metaphor", "metonymy", "personification"],
+          "correct": 0,
+          "explanation": "An explicit comparison using 'as' (or 'like') is a simile."
+        },
+        {
+          "q": "'The wind whispered through the trees.' Giving the wind the human ability to whisper is ___.",
+          "options": ["personification", "hyperbole", "oxymoron", "synecdoche"],
+          "correct": 0,
+          "explanation": "'personification' attributes human qualities to something non-human."
+        },
+        {
+          "q": "'What lovely weather,' she said, gazing out at the storm. This is ___.",
+          "options": ["verbal irony", "dramatic irony", "situational irony", "understatement"],
+          "correct": 0,
+          "explanation": "'verbal irony' is saying the opposite of what is meant."
+        },
+        {
+          "q": "The repeated vowel sounds in 'the mellow wedding bells' are an example of ___.",
+          "options": ["assonance", "consonance", "alliteration", "onomatopoeia"],
+          "correct": 0,
+          "explanation": "'assonance' is the repetition of vowel sounds within nearby words."
+        },
+        {
+          "q": "'O Death, where is thy sting?' Addressing an absent or abstract thing directly is ___.",
+          "options": ["apostrophe", "soliloquy", "an aside", "an epithet"],
+          "correct": 0,
+          "explanation": "In its rhetorical sense, 'apostrophe' is a direct address to something absent or abstract."
+        },
+        {
+          "q": "'A deafening silence' places two contradictory ideas side by side. This is ___.",
+          "options": ["an oxymoron", "a pun", "a malapropism", "a spoonerism"],
+          "correct": 0,
+          "explanation": "An 'oxymoron' is a compact contradiction, usually of two words."
+        },
+        {
+          "q": "When a narrator knows and reports the private thoughts of every character, the point of view is ___.",
+          "options": ["third-person omniscient", "first-person", "second-person", "third-person limited"],
+          "correct": 0,
+          "explanation": "'omniscient' means all-knowing; a limited narrator follows only one character's mind."
+        },
+        {
+          "q": "'The pen is mightier than the sword.' 'The pen' and 'the sword' stand for larger ideas (writing vs force). This use is ___.",
+          "options": ["metonymy", "allusion", "caesura", "enjambment"],
+          "correct": 0,
+          "explanation": "An associated object stands in for the wider concept."
+        },
+        {
+          "q": "A distinct pause or break within a line of verse is called ___.",
+          "options": ["a caesura", "an enjambment", "a stanza", "a couplet"],
+          "correct": 0,
+          "explanation": "A 'caesura' is a mid-line pause; 'enjambment' runs a sentence over the line break."
+        }
+      ]
+    },
+    {
+      "num": 6,
+      "title": "Academic & Formal Style (Mastery)",
+      "questions": [
+        {
+          "q": "Which opening is most appropriate for the abstract of a research paper?",
+          "options": ["This paper examines the extent to which ...", "In this paper I'm going to talk about ...", "Here's what we found out about ...", "This paper is basically all about ..."],
+          "correct": 0,
+          "explanation": "Impersonal and precise, stating the paper's aim in formal terms."
+        },
+        {
+          "q": "Rewrite without the informal intensifier: 'The effect was really big.'",
+          "options": ["The effect was substantial.", "The effect was super big.", "The effect was pretty large.", "The effect was a really big one."],
+          "correct": 0,
+          "explanation": "'substantial' is precise and formal; 'really' and 'pretty' are informal hedges."
+        },
+        {
+          "q": "Which sentence hedges its claim appropriately for academic writing?",
+          "options": ["The results appear to indicate a modest improvement.", "The results prove there is a huge improvement.", "The results obviously show a big improvement.", "Anyone can see the results improved a lot."],
+          "correct": 0,
+          "explanation": "'appear to indicate' and 'modest' express suitable caution; 'prove' and 'obviously' overclaim."
+        },
+        {
+          "q": "Choose the most formal verb: 'The researchers ___ that the sample size was a limitation.'",
+          "options": ["acknowledge", "own up", "fess up", "come clean"],
+          "correct": 0,
+          "explanation": "'acknowledge' fits an academic register; the others are informal."
+        },
+        {
+          "q": "Which is the best formal equivalent of 'This shows the theory is wrong'?",
+          "options": ["This finding calls the theory into question.", "This basically kills the theory.", "This blows a hole in the theory.", "This means the theory is rubbish."],
+          "correct": 0,
+          "explanation": "Measured and formal; the others are colloquial and overstated."
+        },
+        {
+          "q": "In academic prose, the first-person 'I' is often avoided by using ___.",
+          "options": ["the passive, or 'this study' as the subject", "contractions", "rhetorical questions", "exclamation marks"],
+          "correct": 0,
+          "explanation": "Impersonal constructions keep the focus on the research rather than the researcher."
+        },
+        {
+          "q": "Which phrase signals a limitation without undermining the whole study?",
+          "options": ["These findings should be interpreted with some caution.", "These findings are probably meaningless.", "These findings cannot really be trusted.", "These findings might be completely wrong."],
+          "correct": 0,
+          "explanation": "Professional hedging notes a caveat while keeping the work credible."
+        },
+        {
+          "q": "Choose the most precise, neutral verb: 'Most of the participants ___ the task.'",
+          "options": ["completed", "did", "got through", "wrapped up"],
+          "correct": 0,
+          "explanation": "'completed' is precise and register-neutral."
+        },
+        {
+          "q": "Which sentence uses nominalisation, typical of formal academic style?",
+          "options": ["The introduction of the policy led to a reduction in waste.", "After they brought in the policy, there was less waste.", "They introduced the policy and waste went down.", "Once the policy came in, waste dropped."],
+          "correct": 0,
+          "explanation": "'the introduction of ...' and 'a reduction in ...' turn processes into noun phrases."
+        },
+        {
+          "q": "Which phrase is appropriate for opening a literature review?",
+          "options": ["Prior research has established that ...", "Everybody already knows that ...", "It is common knowledge that ...", "People have been saying for years that ..."],
+          "correct": 0,
+          "explanation": "It is formal and points to an evidence base rather than to general opinion."
+        }
+      ]
+    },
+    {
+      "num": 7,
+      "title": "Pragmatics & Conversation",
+      "questions": [
+        {
+          "q": "Saying 'Could you possibly open the window?' instead of 'Open the window' is an example of ___.",
+          "options": ["negative politeness", "a rhetorical question", "an indirect answer", "a face-threatening act"],
+          "correct": 0,
+          "explanation": "Negative politeness minimises the imposition a request places on the hearer."
+        },
+        {
+          "q": "In conversation, beginning an answer with 'Well, ...' often signals ___.",
+          "options": ["that the answer is not straightforward or not the one expected", "that the speaker agrees strongly and without reservation", "that the speaker has finished and yields the floor", "that the speaker wants to move to a different topic"],
+          "correct": 0,
+          "explanation": "'Well' is a discourse marker that often prefaces a hesitant or 'dispreferred' response."
+        },
+        {
+          "q": "A: 'This place is a bit pricey, isn't it?'  B: 'Mm.'  B's minimal response most likely signals ___.",
+          "options": ["reluctance to fully agree or engage", "enthusiastic agreement", "that B didn't hear", "a wish to leave immediately"],
+          "correct": 0,
+          "explanation": "A minimal token can imply non-commitment rather than agreement."
+        },
+        {
+          "q": "Trailing off with 'If you could just sign here ...' is a way of ___.",
+          "options": ["softening a directive by leaving the sentence grammatically incomplete", "signalling genuine doubt about what should happen next", "politely correcting something the listener has said", "bringing the conversation to a close"],
+          "correct": 0,
+          "explanation": "The unfinished conditional makes an instruction sound like a tentative suggestion."
+        },
+        {
+          "q": "Grice's 'cooperative principle' assumes that speakers normally try to be ___.",
+          "options": ["truthful, relevant, clear and appropriately informative", "as brief and economical with words as they possibly can", "as entertaining and memorable as the situation allows", "as formal and grammatically correct as possible"],
+          "correct": 0,
+          "explanation": "These correspond to the maxims of quality, relation, manner and quantity."
+        },
+        {
+          "q": "'I hear what you're saying, but ...' typically prefaces ___.",
+          "options": ["a disagreement", "full agreement", "a genuine question", "a compliment"],
+          "correct": 0,
+          "explanation": "An acknowledgement token used to soften the dissent that follows."
+        },
+        {
+          "q": "Answering 'Have you finished the report?' with 'I've been in meetings all day' is a case of ___.",
+          "options": ["conversational implicature: implying 'no' through a relevant excuse", "a topic shift that ignores the original question entirely", "an indirect way of confirming that the report is finished", "an indirect request for help with completing the report"],
+          "correct": 0,
+          "explanation": "The hearer infers the unstated 'no' from the relevance of the reply."
+        },
+        {
+          "q": "In politeness theory, 'face' refers to ___.",
+          "options": ["a person's public self-image, which others are expected to respect", "the facial expressions people use to signal their true feelings", "a person's position and status within a social hierarchy", "the degree to which a person is honest and sincere in speech"],
+          "correct": 0,
+          "explanation": "The term comes from Brown and Levinson's politeness theory."
+        },
+        {
+          "q": "A listener saying 'yeah', 'right', 'mm-hm' while the other person speaks is ___.",
+          "options": ["backchannelling", "interrupting", "taking the turn", "self-repair"],
+          "correct": 0,
+          "explanation": "'Backchannelling' signals attention without claiming the floor."
+        },
+        {
+          "q": "'Sorry, what I meant was ...' is an example of ___.",
+          "options": ["self-repair", "a face-threatening act", "an adjacency pair", "a presupposition"],
+          "correct": 0,
+          "explanation": "The speaker corrects or reformulates their own previous utterance."
+        }
+      ]
+    },
+    {
+      "num": 8,
+      "title": "Advanced Stylistics",
+      "questions": [
+        {
+          "q": "Which revision is more concise without any loss of meaning? 'Due to the fact that it was raining, the event was cancelled.'",
+          "options": ["Because it was raining, the event was cancelled.", "Owing to the fact of the rain, cancellation of the event took place.", "The rain being the reason, cancellation of the event occurred.", "It rained, and due to this fact, the event was cancelled."],
+          "correct": 0,
+          "explanation": "'Because' replaces the padded phrase 'due to the fact that'."
+        },
+        {
+          "q": "Which sentence contains a dangling modifier?",
+          "options": ["Walking to work, the rain soaked my coat.", "Walking to work, I got my coat soaked.", "As I walked to work, the rain soaked my coat.", "The rain soaked my coat as I walked to work."],
+          "correct": 0,
+          "explanation": "'Walking to work' has no logical subject in the main clause — grammatically, the rain is walking."
+        },
+        {
+          "q": "Which sentence is in the active voice and the most direct?",
+          "options": ["The auditors found three discrepancies.", "Three discrepancies were found by the auditors.", "Three discrepancies had been found.", "It was by the auditors that three discrepancies were found."],
+          "correct": 0,
+          "explanation": "Active voice, agent first, no padding."
+        },
+        {
+          "q": "A writer follows several long, complex sentences with a very short one: 'It failed.' The effect is ___.",
+          "options": ["emphasis and finality through contrast in sentence length", "to confuse the reader", "merely to signal informality", "to correct an earlier statement"],
+          "correct": 0,
+          "explanation": "Varying sentence length is a deliberate stylistic device for emphasis."
+        },
+        {
+          "q": "Which sentence best avoids nominalisation for a clearer, more direct style?",
+          "options": ["We decided to postpone the launch.", "A decision was taken regarding the postponement of the launch.", "The making of a decision about the launch's postponement occurred.", "Postponement of the launch was what was decided upon."],
+          "correct": 0,
+          "explanation": "A clear verb ('decided') with a stated agent, rather than abstract noun phrases."
+        },
+        {
+          "q": "In 'The report was thorough, balanced and, frankly, overdue', the word 'frankly' ___.",
+          "options": ["signals the writer's attitude towards the statement", "describes how the report was written", "modifies the degree of 'overdue'", "adds a reference to time"],
+          "correct": 0,
+          "explanation": "'frankly' is a stance (comment) adverb expressing the writer's viewpoint."
+        },
+        {
+          "q": "Which sentence uses parallelism correctly?",
+          "options": ["She enjoys hiking, swimming and cycling.", "She enjoys hiking, to swim and cycling.", "She enjoys to hike, swimming and cycle.", "She enjoys hiking, swim and to cycle."],
+          "correct": 0,
+          "explanation": "The three items in the list take the same grammatical form ('-ing')."
+        },
+        {
+          "q": "In careful formal writing, which is correct?",
+          "options": ["fewer resources and less time", "less resources and less time", "fewer resources and fewer time", "lesser resources and time"],
+          "correct": 0,
+          "explanation": "'fewer' with the countable 'resources', 'less' with the uncountable 'time'."
+        },
+        {
+          "q": "Which opening sentence provides the strongest 'hook' for a feature article?",
+          "options": ["At 3 a.m., the phone rang — and everything changed.", "This article will discuss the topic of unexpected news.", "There are many things that can happen during the night.", "In this piece, several points about phone calls will be made."],
+          "correct": 0,
+          "explanation": "Concrete, immediate and tension-creating, rather than flatly announcing the topic."
+        },
+        {
+          "q": "In traditional formal usage, 'The data were analysed' is preferred to 'The data was analysed' because ___.",
+          "options": ["'data' is treated as a plural (the singular being 'datum')", "'data' is always singular", "'was' can never follow a plural noun", "'were' is only used in questions"],
+          "correct": 0,
+          "explanation": "The prescriptive rule treats 'data' as the plural of Latin 'datum', though 'data was' is now common."
+        }
+      ]
+    },
+    {
+      "num": 9,
+      "title": "Critical Thinking & Argumentation",
+      "questions": [
+        {
+          "q": "'You can't trust his economic argument — he isn't even an economist.' This is ___.",
+          "options": ["an ad hominem fallacy", "a legitimate appeal to evidence", "a straw man", "circular reasoning"],
+          "correct": 0,
+          "explanation": "An ad hominem attacks the person rather than engaging with their argument."
+        },
+        {
+          "q": "'Either we cut spending drastically or the economy collapses.' Offering only two options when more exist is ___.",
+          "options": ["a false dilemma", "a hasty generalisation", "an appeal to authority", "a red herring"],
+          "correct": 0,
+          "explanation": "A 'false dilemma' presents a limited set of choices as though it were exhaustive."
+        },
+        {
+          "q": "'If we allow this one small exception, soon there will be no rules left at all.' This reasoning is ___.",
+          "options": ["a slippery-slope argument", "a sound deduction", "a fair analogy", "a concession"],
+          "correct": 0,
+          "explanation": "It assumes, without support, that one step must lead to an extreme outcome."
+        },
+        {
+          "q": "'My opponent wants to review the defence budget. She wants to leave us defenceless.' Misrepresenting a position in order to attack it is ___.",
+          "options": ["a straw man", "a valid rebuttal", "an appeal to emotion", "begging the question"],
+          "correct": 0,
+          "explanation": "A 'straw man' distorts the opponent's actual position into a weaker one."
+        },
+        {
+          "q": "'This policy must be right — the vast majority of people support it.' This is an appeal to ___.",
+          "options": ["popularity", "authority", "tradition", "consequences"],
+          "correct": 0,
+          "explanation": "This is the bandwagon fallacy: wide support does not make a claim true."
+        },
+        {
+          "q": "In an argument, an 'unstated assumption' is ___.",
+          "options": ["something taken for granted that the conclusion depends on", "the main conclusion itself", "a supporting statistic", "an illustrative example"],
+          "correct": 0,
+          "explanation": "A hidden premise that must be true for the argument to work."
+        },
+        {
+          "q": "'The source is reliable because its reports are accurate, and we know they're accurate because the source is reliable.' This reasoning is ___.",
+          "options": ["circular reasoning", "a valid syllogism", "an inductive generalisation", "a false analogy"],
+          "correct": 0,
+          "explanation": "Circular reasoning ('begging the question') smuggles the conclusion into the premises."
+        },
+        {
+          "q": "Which is the clearest sign that a statement is a claim rather than a fact?",
+          "options": ["it is contestable and would need evidence to support it", "it contains a number", "it is written in formal language", "it appears in a newspaper"],
+          "correct": 0,
+          "explanation": "Claims are disputable and require support; facts can be verified directly."
+        },
+        {
+          "q": "'Crime fell after the new mayor took office, so her policies reduced crime.' The main weakness is ___.",
+          "options": ["treating correlation (or sequence) as proof of causation", "relying on an unnamed source", "attacking the mayor personally", "presenting a false dilemma"],
+          "correct": 0,
+          "explanation": "One thing following another does not establish that it was caused by it (post hoc)."
+        },
+        {
+          "q": "A 'red herring' in an argument is ___.",
+          "options": ["an irrelevant point introduced to distract from the real issue", "a deliberately weakened version of the opponent's view", "an appeal to the audience's emotions", "a simple factual mistake"],
+          "correct": 0,
+          "explanation": "A 'red herring' diverts attention away from the question under discussion."
+        }
+      ]
+    },
+    {
+      "num": 10,
+      "title": "Precision & Concision (Mastery-Level Editing)",
+      "questions": [
+        {
+          "q": "Choose the most precise verb: 'The new evidence ___ their earlier conclusion.' (it shows the conclusion was unsound)",
+          "options": ["undermines", "affects", "changes", "touches on"],
+          "correct": 0,
+          "explanation": "'undermines' means weakens the basis of — exactly the intended meaning."
+        },
+        {
+          "q": "Which version removes the redundancy? 'They collaborated together on a joint project.'",
+          "options": ["They collaborated on a project.", "They worked collaboratively together on it.", "They carried out a joint collaboration together.", "Together, they jointly collaborated."],
+          "correct": 0,
+          "explanation": "'collaborate' already means 'work together', so 'together' and 'joint' are redundant."
+        },
+        {
+          "q": "Which sentence uses the word correctly?",
+          "options": ["The medication had a beneficial effect on recovery.", "The medication had a beneficial affect on recovery.", "The medication effected a beneficial recovery affect.", "The medication was beneficial in its affect."],
+          "correct": 0,
+          "explanation": "'effect' is the noun ('an effect on'); 'affect' is normally the verb."
+        },
+        {
+          "q": "Choose the phrase with exactly the right meaning: 'March sales were ___ February's.' (March was slightly higher)",
+          "options": ["marginally above", "vastly superior to", "roughly on a par with", "well below"],
+          "correct": 0,
+          "explanation": "'marginally above' captures 'slightly higher' precisely."
+        },
+        {
+          "q": "Which sentence is free of a dangling modifier?",
+          "options": ["Having reviewed the file, the manager approved the request.", "Having reviewed the file, the request was approved.", "Having reviewed the file, approval was then given.", "Reviewed in detail, the manager approved it."],
+          "correct": 0,
+          "explanation": "The subject that follows the modifier ('the manager') is the one who reviewed the file."
+        },
+        {
+          "q": "Choose the more precise word: 'The scheme was ___ successful.' (it succeeded only in some respects)",
+          "options": ["partially", "wholly", "hugely", "undeniably"],
+          "correct": 0,
+          "explanation": "'partially' matches 'only in some respects'."
+        },
+        {
+          "q": "Which is the tighter sentence?",
+          "options": ["The main reason for the delay was a shortage of staff.", "The main reason as to why there was a delay was on account of the fact that staff were short.", "What caused the delay to occur was, basically, that staff were in short supply.", "A shortage of staff — that was the thing the delay was caused by."],
+          "correct": 0,
+          "explanation": "Direct subject-verb-complement with no padding."
+        },
+        {
+          "q": "Choose the correct word: 'The two proposals are broadly ___; the differences are minor.'",
+          "options": ["comparable", "comparative", "compatible", "competitive"],
+          "correct": 0,
+          "explanation": "'comparable' = similar enough to be compared. 'compatible' means able to coexist."
+        },
+        {
+          "q": "Which revision best removes vague language? 'The company did some stuff to improve things.'",
+          "options": ["The company cut delivery times and simplified its returns process.", "The company did various things to make stuff better.", "The company undertook some improvements to certain things.", "The company worked on improving several different areas."],
+          "correct": 0,
+          "explanation": "Concrete specifics replace 'stuff' and 'things'."
+        },
+        {
+          "q": "Choose the word that best fits a formal register: 'The findings ___ the need for further research.'",
+          "options": ["underscore", "point up", "flag up", "throw up"],
+          "correct": 0,
+          "explanation": "'underscore' (= emphasise) is formal; the alternatives are informal phrasal verbs."
+        }
+      ]
+    }
+  ]
+}
