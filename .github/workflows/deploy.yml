@@ -10,12 +10,12 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: Setup Node
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v5
         with:
-          node-version: 20
+          node-version: 24
           cache: npm
 
       - name: Install dependencies
@@ -29,7 +29,7 @@ jobs:
       # Try up to 3 times before actually failing the job.
       - name: Deploy to Hostinger via FTP (attempt 1)
         id: deploy1
-        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
+        uses: SamKirkland/FTP-Deploy-Action@v4.4.0
         continue-on-error: true
         with:
           server: ${{ secrets.FTP_SERVER }}
@@ -46,7 +46,7 @@ jobs:
       - name: Deploy to Hostinger via FTP (attempt 2)
         id: deploy2
         if: steps.deploy1.outcome == 'failure'
-        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
+        uses: SamKirkland/FTP-Deploy-Action@v4.4.0
         continue-on-error: true
         with:
           server: ${{ secrets.FTP_SERVER }}
@@ -62,7 +62,7 @@ jobs:
 
       - name: Deploy to Hostinger via FTP (attempt 3, fails the job if this also fails)
         if: steps.deploy1.outcome == 'failure' && steps.deploy2.outcome == 'failure'
-        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
+        uses: SamKirkland/FTP-Deploy-Action@v4.4.0
         with:
           server: ${{ secrets.FTP_SERVER }}
           username: ${{ secrets.FTP_USERNAME }}
