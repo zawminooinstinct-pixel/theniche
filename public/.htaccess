@@ -1,6 +1,17 @@
 
 Options -MultiViews
 RewriteEngine On
+
+# The "Journal" page was renamed to "Notes" — redirect the old URL so
+# existing links/bookmarks still work. This also closes an unrelated but
+# real issue: a directory literally named "journal" exists in this same
+# public_html (journal.theniche.dev's document root, nested here by
+# Hostinger's own subdomain layout, unrelated to this app). Without this
+# rule, requests to /journal would reach that directory directly instead
+# of this app — this redirect fires first and prevents that.
+RewriteRule ^journal/?$ /notes [R=301,L]
+RewriteRule ^journal/(.*)$ /notes/$1 [R=301,L]
+
 RewriteCond %{REQUEST_FILENAME} !-f
 RewriteCond %{REQUEST_FILENAME} !-d
 RewriteRule ^ index.html [QSA,L]

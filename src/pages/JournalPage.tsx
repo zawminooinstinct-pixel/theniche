@@ -9,13 +9,13 @@ import { formatDate } from '@/lib/formatDate';
 type PostSummary = { title: string; slug: string; excerpt: string; lang: 'en' | 'my'; updated_at: string };
 
 export default function JournalPage() {
-  usePageTitle('Journal', 'Notes on web design, development, and building things that last, from TheNiche.');
+  usePageTitle('Notes', 'Notes on web design, development, and building things that last, from TheNiche.');
   const { lang, setLang } = useLanguage();
   const [searchParams, setSearchParams] = useSearchParams();
   const [posts, setPosts] = useState<PostSummary[] | null>(null);
   const [failed, setFailed] = useState(false);
 
-  // A deep link like /journal?lang=my (from the nav, or shared) sets the
+  // A deep link like /notes?lang=my (from the nav, or shared) sets the
   // site-wide language once on arrival, then the URL param is cleared —
   // the nav toggle is the single source of truth from then on.
   useEffect(() => {
@@ -43,7 +43,7 @@ export default function JournalPage() {
   return (
     <>
       <section className="page-hero section-pad">
-        <p className="eyebrow"><span className="orange-dot" /> {lang === 'my' ? 'ဂျာနယ်' : 'Journal'}</p>
+        <p className="eyebrow"><span className="orange-dot" /> {lang === 'my' ? 'မှတ်စုများ' : 'Notes'}</p>
         <h1>{lang === 'my' ? <>စတူဒီယိုမှ<br /><em>မှတ်စုများ။</em></> : <>Notes from<br /><em>the studio.</em></>}</h1>
         <p className="page-intro">
           {lang === 'my'
@@ -55,18 +55,18 @@ export default function JournalPage() {
       <section className="work-section section-pad">
         <SectionHeading
           number="07"
-          label={lang === 'my' ? 'ဂျာနယ်' : 'Journal'}
+          label={lang === 'my' ? 'မှတ်စုများ' : 'Notes'}
           intro={lang === 'my' ? 'ဒီနေရာမှာ ဖြည့်စွက်စာမရှိပါ — ဖတ်ရသင့်သောအရာသာ ပါဝင်ပါသည်။' : "Nothing here is filler — only what's worth reading."}
         />
 
-        {failed && <p className="page-intro">{lang === 'my' ? 'ဂျာနယ်ကို ယခု ဖွင့်၍မရပါ။ ခဏနေ ထပ်စမ်းကြည့်ပါ။' : "Couldn't load the journal right now. Try again shortly."}</p>}
+        {failed && <p className="page-intro">{lang === 'my' ? 'မှတ်စုများကို ယခု ဖွင့်၍မရပါ။ ခဏနေ ထပ်စမ်းကြည့်ပါ။' : "Couldn't load the notes right now. Try again shortly."}</p>}
         {!failed && posts === null && <p className="page-intro">{lang === 'my' ? 'ဖွင့်နေသည်…' : 'Loading…'}</p>}
         {!failed && posts && posts.length === 0 && <p className="page-intro">{lang === 'my' ? 'ဘာမှ မထုတ်ဝေရသေးပါ — ခဏနေမှ ပြန်ကြည့်ပါ။' : 'Nothing published yet — check back soon.'}</p>}
 
         {posts && posts.length > 0 && (
           <div className="journal-list" lang={lang}>
             {posts.map((post, index) => (
-              <Link className="journal-item" key={post.slug} to={`/journal/${post.slug}`}>
+              <Link className="journal-item" key={post.slug} to={`/notes/${post.slug}`}>
                 <span className="journal-item-number">{String(index + 1).padStart(2, '0')}</span>
                 <div>
                   <h3>{post.title}</h3>

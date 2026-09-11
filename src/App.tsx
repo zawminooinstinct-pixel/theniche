@@ -30,8 +30,8 @@ export default function App() {
             <Route path="/services" element={<ServicesPage />} />
             <Route path="/process" element={<ProcessPage />} />
             <Route path="/about" element={<AboutPage />} />
-            <Route path="/journal" element={<JournalPage />} />
-            <Route path="/journal/:slug" element={<JournalPostPage />} />
+            <Route path="/notes" element={<JournalPage />} />
+            <Route path="/notes/:slug" element={<JournalPostPage />} />
             <Route
               path="/learn"
               element={<Suspense fallback={<div className="learn-section section-pad" />}><LearnPage /></Suspense>}
