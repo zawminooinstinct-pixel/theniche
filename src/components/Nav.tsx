@@ -22,6 +22,17 @@ export default function Nav() {
     setMenuOpen(false);
   }, [location.pathname]);
 
+  // .mobile-menu is fixed full-height once open; stop the page behind it
+  // from scrolling so it can't peek through or be interacted with.
+  useEffect(() => {
+    if (!menuOpen) return;
+    const previousOverflow = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
+    return () => {
+      document.body.style.overflow = previousOverflow;
+    };
+  }, [menuOpen]);
+
   return (
     <header className={`site-nav ${scrolled ? 'is-scrolled' : ''}`}>
       <Link className="wordmark" to="/" aria-label="TheNiche home">
