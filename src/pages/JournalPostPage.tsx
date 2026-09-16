@@ -39,11 +39,11 @@ export default function JournalPostPage() {
   // relabeling the surrounding buttons around unchanged content.
   useEffect(() => {
     if (post && post.lang !== lang && post.translation_slug) {
-      navigate(`/journal/${post.translation_slug}`, { replace: true });
+      navigate(`/notes/${post.translation_slug}`, { replace: true });
     }
   }, [lang, post, navigate]);
 
-  usePageTitle(post ? post.title : 'Journal', post ? post.excerpt : undefined);
+  usePageTitle(post ? post.title : 'Notes', post ? post.excerpt : undefined);
 
   if (notFound) {
     return (
@@ -55,7 +55,7 @@ export default function JournalPostPage() {
             ? 'ရွှေ့ပြောင်းသွားခြင်း (သို့) ထုတ်ဝေမှု ရုတ်သိမ်းခံရခြင်း ဖြစ်နိုင်ပါသည်။ ကျွန်တော် ရေးသားခဲ့သော အခြားအရာများကို ကြည့်ရှုပါ။'
             : "It may have moved, or been unpublished. Have a look at everything I've written instead."}
         </p>
-        <Link className="button button-light" to="/journal">{lang === 'my' ? 'ဂျာနယ် ကြည့်ရန်' : 'See the journal'} <ArrowUpRight size={17} /></Link>
+        <Link className="button button-light" to="/notes">{lang === 'my' ? 'မှတ်စုများ ကြည့်ရန်' : 'See the notes'} <ArrowUpRight size={17} /></Link>
       </section>
     );
   }
@@ -63,7 +63,7 @@ export default function JournalPostPage() {
   if (!post) {
     return (
       <section className="page-hero section-pad">
-        <p className="eyebrow"><span className="orange-dot" /> {lang === 'my' ? 'ဂျာနယ်' : 'Journal'}</p>
+        <p className="eyebrow"><span className="orange-dot" /> {lang === 'my' ? 'မှတ်စုများ' : 'Notes'}</p>
         <h1>{lang === 'my' ? 'ဖွင့်နေသည်…' : 'Loading…'}</h1>
       </section>
     );
@@ -77,7 +77,7 @@ export default function JournalPostPage() {
   return (
     <>
       <section className="page-hero section-pad">
-        <p className="eyebrow"><span className="orange-dot" /> {lang === 'my' ? 'ဂျာနယ်' : 'Journal'}</p>
+        <p className="eyebrow"><span className="orange-dot" /> {lang === 'my' ? 'မှတ်စုများ' : 'Notes'}</p>
         <h1 lang={post.lang}>{post.title}</h1>
       </section>
 
@@ -92,7 +92,7 @@ export default function JournalPostPage() {
             <p key={index}>{paragraph}</p>
           ))}
         </div>
-        <Link className="arrow-link" to="/journal">{lang === 'my' ? 'ဂျာနယ်သို့ ပြန်သွားရန်' : 'Back to the journal'} <ArrowUpRight size={17} /></Link>
+        <Link className="arrow-link" to="/notes">{lang === 'my' ? 'မှတ်စုများသို့ ပြန်သွားရန်' : 'Back to the notes'} <ArrowUpRight size={17} /></Link>
       </section>
 
       <section className="contact-cta section-pad">
